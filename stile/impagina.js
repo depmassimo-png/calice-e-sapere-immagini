@@ -167,7 +167,36 @@ function firme(PUB, h) {
   return { h: pezzi.join('<article class="rub-card">'), esito: r };
 }
 
+// "Esplora il sito" chiuso di default su tutte le pagine (28/11/2026, scelta di Massimo).
+// Il blocco resta nell'HTML (link leggibili da Google e dalle AI anche senza JavaScript):
+// cambia solo l'involucro, da titolo + elenco a details/summary chiuso.
+const MS_DA = '<p class="ms-t">Esplora il sito</p><ul>';
+const MS_A = '<details class="ms-det"><summary class="ms-t">Esplora il sito</summary><ul>';
+function mappaChiusa(dir, r) {
+  for (const n of fs.readdirSync(dir)) {
+    const p = path.join(dir, n);
+    const s = fs.statSync(p);
+    if (s.isDirectory()) { if (n !== "_build") mappaChiusa(p, r); continue; }
+    if (!n.endsWith(".html")) continue;
+    const h = fs.readFileSync(p, "utf8");
+    const i = h.indexOf(MS_DA);
+    if (i < 0) { if (h.indexOf("mappa-sito") >= 0 && h.indexOf("ms-det") < 0) r.altro++; continue; }
+    const j = h.indexOf("</ul></div></nav>", i);
+    if (j < 0) { r.altro++; continue; }
+    fs.writeFileSync(p, h.slice(0, i) + MS_A + h.slice(i + MS_DA.length, j) + "</ul></details></div></nav>" + h.slice(j + 17));
+    r.chiuse++;
+  }
+  return r;
+}
+
 module.exports = function (PUB) {
+  let mappa = "";
+  try { const m = mappaChiusa(PUB, { chiuse: 0, altro: 0 }); mappa = "; esplora chiuso " + m.chiuse + (m.altro ? ", non riconosciuto " + m.altro : ""); }
+  catch (e) { mappa = "; esplora: errore " + String(e && e.message || e); }
+  return home(PUB) + mappa;
+};
+
+function home(PUB) {
   const f = path.join(PUB, "index.html");
   if (!fs.existsSync(f)) return "saltata: index.html mancante";
   const h = fs.readFileSync(f, "utf8");
@@ -182,6 +211,6 @@ module.exports = function (PUB) {
   } catch (e) { esito += "; firme: errore " + String(e && e.message || e); }
   if (out !== h) fs.writeFileSync(f, out);
   return esito;
-};
+}
 module.exports.impagina = impagina;
 module.exports.firme = firme;

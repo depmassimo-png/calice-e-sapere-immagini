@@ -317,3 +317,13 @@ html .vis-foto{justify-items:center}
 html .vis-foto img{width:auto;max-width:100%;max-height:75vh;object-fit:contain}
 html .vis-foto figcaption{max-width:820px;justify-self:center;text-align:center}
 }
+
+/* "Esplora il sito" chiuso di default (28/11/2026, scelta di Massimo): una sola riga che si apre con un tocco.
+   I link restano nell'HTML per Google e le AI. L'involucro details/summary lo mette impagina.js su tutte le pagine. */
+html .mappa-sito{padding:16px 0 18px}
+html .mappa-sito summary.ms-t{cursor:pointer;list-style:none;margin:0}
+html .mappa-sito summary.ms-t::-webkit-details-marker{display:none}
+html .mappa-sito summary.ms-t::after{content:" ▸";color:var(--accento);letter-spacing:0;margin-left:.2em}
+html .mappa-sito details[open] summary.ms-t::after{content:" ▾"}
+html .mappa-sito details[open] summary.ms-t{margin-bottom:14px}
+html .mappa-sito summary.ms-t:focus-visible{outline:2px solid var(--accento);outline-offset:3px}
