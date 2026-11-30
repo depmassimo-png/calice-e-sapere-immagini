@@ -90,13 +90,13 @@ function impagina(h) {
   const rubriche = per.rubriche ? per.rubriche.replace('<div class="eyebrow">Le rubriche</div>', '<div class="eyebrow">In evidenza</div>') : "";
   const principale = [rubriche].concat(altre).filter(Boolean).join("");
   const novita = per.novita ? per.novita.split('<a href="/novita">').join('<a class="lato-piu" href="/novita">') : "";
-  const laterale = [novita, per.vino, per.frase, per.invigna, per.cantinapp, per.quiz].filter(Boolean).map(titoloCliccabile).join("");
+  const laterale = [novita, per.vino, per.invigna, per.cantinapp, per.quiz].filter(Boolean).map(titoloCliccabile).join("");
   const blocco = '<div class="home-grid"><div class="home-main">' + principale + '</div><aside class="home-lato" aria-label="In evidenza">' + laterale + "</aside></div>";
   // tolgo le sezioni dalla fine all'inizio, poi metto il blocco al posto della prima
   let out = h;
   for (let j = lista.length - 1; j >= 0; j--) out = out.slice(0, lista[j].s) + (j === 0 ? blocco : "") + out.slice(lista[j].e);
   const usate = Object.keys(per);
-  return { h: out, esito: "ok: principale " + [per.rubriche && "rubriche"].filter(Boolean).join(", ") + " (percorso e strumenti tolti, sostituiti dalle porte)" + (altre.length ? " + " + altre.length + " altre" : "") + "; laterale " + usate.filter(k => ["novita", "vino", "frase", "invigna", "cantinapp", "quiz"].indexOf(k) >= 0).join(", ") };
+  return { h: out, frase: per.frase || "", esito: "ok: principale " + [per.rubriche && "rubriche"].filter(Boolean).join(", ") + " (percorso e strumenti tolti, sostituiti dalle porte)" + (altre.length ? " + " + altre.length + " altre" : "") + "; laterale " + usate.filter(k => ["novita", "vino", "invigna", "cantinapp", "quiz"].indexOf(k) >= 0).join(", ") };
 }
 
 const MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"];
@@ -253,13 +253,51 @@ function apertura(h) {
   return r;
 }
 
-function porte(h) {
+function porte(h, frase) {
   if (h.indexOf('id="porte"') >= 0) return { h: h, esito: "porte gia presenti" };
   const i = h.indexOf('<div class="home-grid">');
   if (i < 0) return { h: h, esito: "porte saltate: home-grid non trovata" };
   const ap = apertura(h);
   const j = ap.h.indexOf('<div class="home-grid">');
-  return { h: ap.h.slice(0, j) + htmlPorte() + ap.h.slice(j), esito: "porte 5; apertura " + (ap.fatto.join(", ") || "non toccata") };
+  const ff = fascia(frase || "");
+  return { h: ap.h.slice(0, j) + htmlPorte() + ff.html + ap.h.slice(j), esito: "porte 5; apertura " + (ap.fatto.join(", ") || "non toccata") + "; frase " + ff.esito };
+}
+
+// Frase della settimana fuori schema (30/11/2026, scelta B di Massimo): fascia a tutta larghezza
+// fra le porte e "In evidenza", parole giganti in Gloock, una parola in corsivo rosso.
+// La parola si sceglie in content/frasi-evidenza.json ({"AAAA-MM-GG del campo dal": "parola"});
+// se manca, la frase esce tutta nera. Testo e autore da content/frasi.json (voce con lo stesso testo),
+// altrimenti dalla sezione costruita da build.js. Corpo in tre misure secondo la lunghezza.
+function testoPiano(t) { return String(t).replace(/<[^>]*>/g, "").replace(/&rsquo;/g, "’").replace(/&amp;/g, "&").trim(); }
+function leggiJson(f) { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch (e) { return null; } }
+function fascia(sez) {
+  if (!sez) return { html: "", esito: "assente" };
+  const m = /<h2[^>]*>([^]*?)<[/]h2>/.exec(sez);
+  let testo = m ? testoPiano(m[1]) : "";
+  testo = testo.replace(/^[«"“]+/, "").replace(/[»"”]+$/, "").trim();
+  if (!testo) return { html: "", esito: "testo non trovato" };
+  const am = /<strong>([^<]+)<[/]strong>/.exec(sez);
+  let autore = am ? testoPiano(am[1]) : "";
+  let dal = "";
+  const archivio = leggiJson(path.join("content", "frasi.json"));
+  if (archivio && Array.isArray(archivio.frasi)) {
+    const v = archivio.frasi.find(x => x && x.testo && testoPiano(x.testo) === testo);
+    if (v) { dal = v.dal || ""; if (v.autore) autore = v.autore; }
+  }
+  const evid = leggiJson(path.join("content", "frasi-evidenza.json")) || {};
+  const parola = dal && evid[dal] ? String(evid[dal]) : "";
+  let corpo = esc(testo);
+  let colorata = false;
+  if (parola) {
+    const k = corpo.indexOf(esc(parola));
+    if (k >= 0) { corpo = corpo.slice(0, k) + '<em class="ff-parola">' + esc(parola) + "</em>" + corpo.slice(k + esc(parola).length); colorata = true; }
+  }
+  const misura = testo.length <= 40 ? "ff-l" : testo.length <= 80 ? "ff-m" : "ff-s";
+  const html = '<section class="blk frase-fascia" id="frase" aria-label="La frase della settimana"><div class="wrap">' +
+    '<p class="ff-testo ' + misura + '">' + corpo + "</p>" +
+    '<div class="ff-piede"><span class="ff-linea" aria-hidden="true"></span><p class="ff-chi">' + esc(autore) + ' <span aria-hidden="true">·</span> la frase della settimana</p>' +
+    '<a class="ff-tutte" href="/frasi">Tutte le frasi</a></div></div></section>';
+  return { html: html, esito: misura + (colorata ? ", parola in rosso" : ", senza parola in rosso") + (dal ? ", dal " + dal : "") };
 }
 
 function home(PUB) {
@@ -271,7 +309,7 @@ function home(PUB) {
   let esito = r.esito;
   let out = r.h;
   try {
-    const pr = porte(out);
+    const pr = porte(out, r.frase);
     out = pr.h;
     esito += "; " + pr.esito;
   } catch (e) { esito += "; porte: errore " + String(e && e.message || e); }

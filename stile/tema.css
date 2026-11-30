@@ -370,3 +370,20 @@ html .home-main .rub-griglia > .rub-card:first-child{grid-column:1/-1;display:gr
 html .home-main .rub-griglia > .rub-card:first-child .rub-tx{padding-top:0}
 html .home-main .rub-griglia > .rub-card:first-child h3{font-size:2.2rem}
 }
+
+/* Frase della settimana fuori schema (30/11/2026, proposta B scelta da Massimo): fascia a tutta larghezza
+   fra le porte e "In evidenza", senza etichetta ne immagine, parole giganti e una parola in corsivo rosso. */
+html .frase-fascia{padding:76px 0 80px;border-top:1px solid #ddd;border-bottom:1px solid #ddd;background:#fff}
+html .ff-testo{font-family:var(--display);color:#111;margin:0;line-height:1;letter-spacing:-.01em;max-width:18em}
+html .ff-testo.ff-l{font-size:clamp(2.6rem,7.2vw,6.4rem)}
+html .ff-testo.ff-m{font-size:clamp(2.2rem,5.2vw,4.6rem);line-height:1.04}
+html .ff-testo.ff-s{font-size:clamp(1.8rem,3.8vw,3.4rem);line-height:1.08}
+html .ff-parola{font-family:var(--body);font-style:italic;font-weight:400;color:var(--accento)}
+html .ff-piede{display:flex;align-items:center;gap:16px;margin-top:30px;flex-wrap:wrap}
+html .ff-linea{flex:0 0 56px;height:1px;background:#111}
+html .ff-chi{font-family:var(--sans);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#555;margin:0}
+html .ff-tutte{margin-left:auto;font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#111;text-decoration:none}
+html .ff-tutte::after{content:" →";color:var(--accento)}
+html .ff-tutte:hover{color:var(--accento)}
+html .frase-fascia + .home-grid .home-lato{padding-top:56px}
+@media (max-width:700px){html .frase-fascia{padding:48px 0 52px}html .ff-tutte{margin-left:0}}
