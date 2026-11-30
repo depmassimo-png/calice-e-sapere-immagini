@@ -387,3 +387,8 @@ html .ff-tutte::after{content:" →";color:var(--accento)}
 html .ff-tutte:hover{color:var(--accento)}
 html .frase-fascia + .home-grid .home-lato{padding-top:56px}
 @media (max-width:700px){html .frase-fascia{padding:48px 0 52px}html .ff-tutte{margin-left:0}}
+html .ff-chi-box{display:grid;gap:4px}
+html .ff-fonte{font-family:var(--body);font-style:italic;font-size:.95rem;color:#555;margin:0}
+html .ff-piede{align-items:flex-start}
+html .ff-linea{margin-top:.5em}
+html .ff-tutte{align-self:center}

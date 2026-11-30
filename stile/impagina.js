@@ -278,11 +278,14 @@ function fascia(sez) {
   if (!testo) return { html: "", esito: "testo non trovato" };
   const am = /<strong>([^<]+)<[/]strong>/.exec(sez);
   let autore = am ? testoPiano(am[1]) : "";
+  // fonte (30/11/2026, richiesta di Massimo): campo "opera" di frasi.json, altrimenti il resto della riga dopo l'autore
+  const fm = /<[/]strong>([^<]*)</.exec(sez);
+  let fonte = fm ? testoPiano(fm[1]).replace(/^[,;:. ]+/, "") : "";
   let dal = "";
   const archivio = leggiJson(path.join("content", "frasi.json"));
   if (archivio && Array.isArray(archivio.frasi)) {
     const v = archivio.frasi.find(x => x && x.testo && testoPiano(x.testo) === testo);
-    if (v) { dal = v.dal || ""; if (v.autore) autore = v.autore; }
+    if (v) { dal = v.dal || ""; if (v.autore) autore = v.autore; if (v.opera) fonte = v.opera; }
   }
   const evid = leggiJson(path.join("content", "frasi-evidenza.json")) || {};
   const parola = dal && evid[dal] ? String(evid[dal]) : "";
@@ -295,9 +298,10 @@ function fascia(sez) {
   const misura = testo.length <= 40 ? "ff-l" : testo.length <= 80 ? "ff-m" : "ff-s";
   const html = '<section class="blk frase-fascia" id="frase" aria-label="La frase della settimana"><div class="wrap">' +
     '<p class="ff-testo ' + misura + '">' + corpo + "</p>" +
-    '<div class="ff-piede"><span class="ff-linea" aria-hidden="true"></span><p class="ff-chi">' + esc(autore) + ' <span aria-hidden="true">·</span> la frase della settimana</p>' +
+    '<div class="ff-piede"><span class="ff-linea" aria-hidden="true"></span><div class="ff-chi-box"><p class="ff-chi">' + esc(autore) + ' <span aria-hidden="true">·</span> la frase della settimana</p>' +
+    (fonte ? '<p class="ff-fonte">' + esc(fonte) + "</p>" : "") + "</div>" +
     '<a class="ff-tutte" href="/frasi">Tutte le frasi</a></div></div></section>';
-  return { html: html, esito: misura + (colorata ? ", parola in rosso" : ", senza parola in rosso") + (dal ? ", dal " + dal : "") };
+  return { html: html, esito: misura + (colorata ? ", parola in rosso" : ", senza parola in rosso") + (dal ? ", dal " + dal : "") + (fonte ? ", con fonte" : ", senza fonte") };
 }
 
 function home(PUB) {
