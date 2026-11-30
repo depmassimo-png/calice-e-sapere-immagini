@@ -327,3 +327,45 @@ html .mappa-sito summary.ms-t::after{content:" ▸";color:var(--accento);letter-
 html .mappa-sito details[open] summary.ms-t::after{content:" ▾"}
 html .mappa-sito details[open] summary.ms-t{margin-bottom:14px}
 html .mappa-sito summary.ms-t:focus-visible{outline:2px solid var(--accento);outline-offset:3px}
+
+/* Home "a porte" (30/11/2026, prova nel laboratorio): cinque porte d'ingresso subito sotto l'apertura,
+   per far capire a colpo d'occhio quanto e ampio il sito. Lo studio e la quinta porta.
+   Immagini gia approvate nello stile B; "Storie e cultura" usa l'apertura della Biblioteca ritagliata a destra.
+   Poi la prima scheda delle rubriche diventa grande ("In evidenza"). */
+html .porte{padding:52px 0 60px;border-top:0;scroll-margin-top:64px}
+html .porte .head{margin-bottom:30px}
+html .porte .head h2{margin:12px 0 0}
+html .porte-griglia{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:36px 26px}
+html .porta{border-top:2px solid #111;padding-top:14px;display:grid;gap:10px;align-content:start}
+html .porta .pimg{display:block;aspect-ratio:4/3;background-color:var(--notte);background-position:center;background-size:cover;background-repeat:no-repeat}
+html .porta .p-territori{background-image:url(/img/tema/italia.avif)}
+html .porta .p-vini{background-image:url(/img/tema/vigna.avif)}
+html .porta .p-cultura{background-image:url(/img/tema/r-biblioteca.avif);background-position:96% 50%}
+html .porta .p-tavola{background-image:url(/img/tema/abbinamento.avif)}
+html .porta .p-studio{background-image:url(/img/tema/quiz.avif)}
+html .porta h3{font-size:1.5rem;line-height:1.1;margin:6px 0 0}
+html .porta h3 a{color:#111;text-decoration:none}
+html .porta h3 a:hover{text-decoration:underline;text-decoration-color:var(--accento);text-underline-offset:5px}
+html .porta p{font-family:var(--sans);font-size:.9rem;line-height:1.5;color:#555;margin:0}
+html .porta ul{list-style:none;padding:0;margin:2px 0 0;display:flex;flex-wrap:wrap;gap:6px 14px}
+html .porta li a{font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#111;text-decoration:none}
+html .porta li a::before{content:"› ";color:var(--accento)}
+html .porta li a:hover{color:var(--accento)}
+html .porte + .home-grid .home-main section.blk:first-child{border-top:1px solid #ddd}
+html .porte + .home-grid .home-lato{border-top:1px solid #ddd}
+@media (max-width:1100px){html .porte-griglia{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:700px){
+html .porte{padding:40px 0 44px}
+html .porte-griglia{grid-template-columns:1fr;gap:26px}
+html .porta{grid-template-columns:118px minmax(0,1fr);column-gap:16px;row-gap:6px}
+html .porta .pimg{grid-row:1/span 3;align-self:start}
+html .porta h3{font-size:1.3rem;margin:0}
+html .porta p{font-size:.86rem}
+}
+
+/* Rubriche in home: la prima scheda e grande, immagine a sinistra e testo a destra (sopra i 900 px) */
+@media (min-width:901px){
+html .home-main .rub-griglia > .rub-card:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);column-gap:32px;align-items:start}
+html .home-main .rub-griglia > .rub-card:first-child .rub-tx{padding-top:0}
+html .home-main .rub-griglia > .rub-card:first-child h3{font-size:2.2rem}
+}

@@ -84,7 +84,10 @@ function impagina(h) {
     if (k === "altro" || per[k]) altre.push(x.t); else per[k] = x.t;
   }
   if (!per.percorso) return { h: h, esito: "saltata: percorso non trovato" };
-  const principale = [per.percorso, per.rubriche, per.strumenti].concat(altre).filter(Boolean).join("");
+  // 30/11/2026 (home "a porte"): prima le rubriche (in evidenza), poi il percorso di studio e gli strumenti.
+  const rubriche = per.rubriche ? per.rubriche.replace('<div class="eyebrow">Le rubriche</div>', '<div class="eyebrow">In evidenza</div>') : "";
+  const percorso = per.percorso.replace("<section ", '<section id="percorso" ').replace('<div class="eyebrow">Il percorso</div>', '<div class="eyebrow">Studiare il vino · Il percorso</div>');
+  const principale = [rubriche, percorso, per.strumenti].concat(altre).filter(Boolean).join("");
   const novita = per.novita ? per.novita.split('<a href="/novita">').join('<a class="lato-piu" href="/novita">') : "";
   const laterale = [novita, per.vino, per.frase, per.invigna, per.cantinapp, per.quiz].filter(Boolean).map(titoloCliccabile).join("");
   const blocco = '<div class="home-grid"><div class="home-main">' + principale + '</div><aside class="home-lato" aria-label="In evidenza">' + laterale + "</aside></div>";
@@ -196,6 +199,68 @@ module.exports = function (PUB) {
   return home(PUB) + mappa;
 };
 
+// Home "a porte" (30/11/2026, prova nel laboratorio su richiesta di Massimo):
+// chi arriva deve capire subito quanto e ampia l'offerta, con lo studio come una delle porte e non l'unica.
+// Le immagini sono quelle gia approvate nello stile B (tessere 4:3 e un'apertura di rubrica ritagliata).
+const PORTE = [
+  { cls: "p-territori", tit: "Territori", href: "/italia",
+    txt: "Le regioni d'Italia e i grandi paesi del vino, le DOCG regione per regione e le cantine che siamo andati a vedere da vicino.",
+    link: [["/italia", "Italia"], ["/docg", "DOCG"], ["/mondo", "Mondo"], ["/visite-in-cantina", "Visite in cantina"]] },
+  { cls: "p-vini", tit: "Vitigni e vini", href: "/vitigni",
+    txt: "Le schede dei vitigni, un vino alla settimana raccontato in breve, i confronti per non confondere vini dal nome simile.",
+    link: [["/vitigni", "Vitigni"], ["/vino-della-settimana", "Vino della settimana"], ["/vitigni-e-vini", "Vitigni e vini"], ["/da-non-confondere", "Da non confondere"]] },
+  { cls: "p-cultura", tit: "Storie e cultura", href: "/biografie",
+    txt: "Le persone, i libri, i film e le parole che raccontano il vino, e le voci di chi lo fa ogni giorno.",
+    link: [["/biografie", "Biografie"], ["/ciak-si-beve", "Ciak, si beve"], ["/biblioteca", "Biblioteca del sommelier"], ["/parole-nel-bicchiere", "Le parole nel bicchiere"], ["/voci-del-vino", "Voci del vino"]] },
+  { cls: "p-tavola", tit: "A tavola", href: "/piatti",
+    txt: "Come si ragiona un abbinamento e, ogni settimana, un piatto con il vino che gli sta meglio, spiegato passo per passo.",
+    link: [["/piatti", "Il piatto e il suo vino"], ["/abbinamento", "L'abbinamento"]] },
+  { cls: "p-studio", tit: "Studiare il vino", href: "/vigna",
+    txt: "Dieci tappe dalla vigna al calice, il glossario, i numeri da ricordare e le app per allenarsi all'esame.",
+    link: [["/vigna", "Il percorso"], ["/glossario", "Glossario"], ["/numeri", "Numeri da ricordare"], ["/quiz", "Quiz"], ["/quiz-sommelier", "Quiz Sommelier"], ["/cantinapp", "CantinApp"]] }
+];
+
+function htmlPorte() {
+  const schede = PORTE.map(function (p) {
+    const voci = p.link.map(l => '<li><a href="' + l[0] + '">' + esc(l[1]).split("'").join("&rsquo;") + "</a></li>").join("");
+    return '<article class="porta"><a class="pimg ' + p.cls + '" href="' + p.href + '" aria-hidden="true" tabindex="-1"></a>' +
+      '<h3><a href="' + p.href + '">' + esc(p.tit) + "</a></h3>" +
+      "<p>" + esc(p.txt).split("'").join("&rsquo;") + "</p><ul>" + voci + "</ul></article>";
+  }).join("");
+  return '<section class="blk porte" id="porte"><div class="wrap"><div class="head"><div class="eyebrow">Che cosa trovi su Calice e Sapere</div>' +
+    '<h2>Cinque modi di entrare nel vino</h2></div><div class="porte-griglia">' + schede + "</div></div></section>";
+}
+
+// Nuova apertura della home: la frase proposta da Massimo; lo studio resta tra i pulsanti.
+const H1_NUOVO = "Il vino &egrave; molto pi&ugrave; di ci&ograve; che trovi nel bicchiere";
+const LEAD_NUOVO = "Storie, territori, persone e cultura per conoscere il vino e goderlo meglio. E, per chi vuole andare a fondo, un percorso di studio dalla vigna al calice.";
+const PULSANTI_NUOVI = '<a class="btn" href="#porte">Esplora il sito</a>' + " " + '<a class="btn ghost" href="/vigna">Inizia a studiare</a>';
+function apertura(h) {
+  const r = { h: h, fatto: [] };
+  const b = h.indexOf('<div class="banner"');
+  if (b < 0) return r;
+  const fine = h.indexOf('<div class="home-grid">', b);
+  if (fine < 0) return r;
+  let t = h.slice(b, fine);
+  const a1 = t.indexOf("<h1>"), a2 = t.indexOf("</h1>");
+  if (a1 >= 0 && a2 > a1) { t = t.slice(0, a1 + 4) + H1_NUOVO + t.slice(a2); r.fatto.push("titolo"); }
+  const l1 = t.indexOf('<p class="lead">'), l2 = l1 >= 0 ? t.indexOf("</p>", l1) : -1;
+  if (l1 >= 0 && l2 > l1) { t = t.slice(0, l1 + 16) + LEAD_NUOVO + t.slice(l2); r.fatto.push("sommario"); }
+  const p1 = t.indexOf('<a class="btn"'), p2 = t.indexOf("</div>", p1);
+  if (p1 >= 0 && p2 > p1) { t = t.slice(0, p1) + PULSANTI_NUOVI + t.slice(p2); r.fatto.push("pulsanti"); }
+  r.h = h.slice(0, b) + t + h.slice(fine);
+  return r;
+}
+
+function porte(h) {
+  if (h.indexOf('id="porte"') >= 0) return { h: h, esito: "porte gia presenti" };
+  const i = h.indexOf('<div class="home-grid">');
+  if (i < 0) return { h: h, esito: "porte saltate: home-grid non trovata" };
+  const ap = apertura(h);
+  const j = ap.h.indexOf('<div class="home-grid">');
+  return { h: ap.h.slice(0, j) + htmlPorte() + ap.h.slice(j), esito: "porte 5; apertura " + (ap.fatto.join(", ") || "non toccata") };
+}
+
 function home(PUB) {
   const f = path.join(PUB, "index.html");
   if (!fs.existsSync(f)) return "saltata: index.html mancante";
@@ -204,6 +269,11 @@ function home(PUB) {
   const r = impagina(h);
   let esito = r.esito;
   let out = r.h;
+  try {
+    const pr = porte(out);
+    out = pr.h;
+    esito += "; " + pr.esito;
+  } catch (e) { esito += "; porte: errore " + String(e && e.message || e); }
   try {
     const fr = firme(PUB, out);
     out = fr.h;
