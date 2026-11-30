@@ -224,9 +224,9 @@ const PORTE = [
     link: [["/glossario", "Glossario"], ["/numeri", "Numeri da ricordare"], ["/in-vigna", "In vigna questo mese"], ["/quiz-sommelier", "Quiz Sommelier"], ["/cantinapp", "CantinApp"]] }
 ];
 
-// Varianti di impaginazione delle porte (30/11/2026, prova nel laboratorio): Massimo trova le cinque colonne
-// uguali "scolastiche". Ogni porta porta con se anche numero, occhiello, titolo e una riga di richiami in corsivo;
-// il foglio di stile mostra solo cio che serve alla variante scelta con ?v=a|b|c (senza parametro: quella attuale).
+// Impaginazione "sommario" (30/11/2026, scelta A di Massimo fra tre prove): la prima porta fa da apertura grande
+// con occhiello e titolo, le altre quattro in colonna con immagine quadrata; richiami in corsivo al posto degli elenchi.
+// La pagina riceve data-porte="a" sul tag html (vedi porte()); il foglio di stile usa quell'attributo.
 const PORTE_TITOLO = {
   "p-territori": "Dalle Alpi all&rsquo;Etna, e oltre: i luoghi che fanno il vino",
   "p-vini": "Un vitigno, cento vini",
@@ -234,7 +234,6 @@ const PORTE_TITOLO = {
   "p-tavola": "Il piatto giusto per ogni bicchiere",
   "p-studio": "Dalla vigna al calice, in dieci tappe"
 };
-const PORTE_SCELTA = '<script>(function(){var v=new URLSearchParams(location.search).get("v");if(v==="a"||v==="b"||v==="c"){document.documentElement.setAttribute("data-porte",v);}})();</script>';
 function htmlPorte() {
   const schede = PORTE.map(function (p, i) {
     const voci = p.link.map(l => '<li><a href="' + l[0] + '">' + esc(l[1]).split("'").join("&rsquo;") + "</a></li>").join("");
@@ -250,9 +249,8 @@ function htmlPorte() {
       "<ul>" + voci + "</ul>" +
       '<p class="prich">' + richiami + "</p></article>";
   }).join("");
-  const prove = '<p class="porte-prove">Prova di impaginazione: <a href="/?v=">attuale</a> · <a href="/?v=a">A, sommario</a> · <a href="/?v=b">B, indice numerato</a> · <a href="/?v=c">C, mosaico</a></p>';
-  return PORTE_SCELTA + '<section class="blk porte" id="porte"><div class="wrap"><div class="head"><div class="eyebrow">Che cosa trovi su Calice e Sapere</div>' +
-    '<h2>Parliamo di…</h2>' + prove + '</div><div class="porte-griglia">' + schede + "</div></div></section>";
+  return '<section class="blk porte" id="porte"><div class="wrap"><div class="head"><div class="eyebrow">Che cosa trovi su Calice e Sapere</div>' +
+    '<h2>Parliamo di…</h2></div><div class="porte-griglia">' + schede + "</div></div></section>";
 }
 
 // Nuova apertura della home: la frase proposta da Massimo; lo studio resta tra i pulsanti.
@@ -283,7 +281,10 @@ function porte(h, frase) {
   const ap = apertura(h);
   const j = ap.h.indexOf('<div class="home-grid">');
   const ff = fascia(frase || "");
-  return { h: ap.h.slice(0, j) + htmlPorte() + ff.html + ap.h.slice(j), esito: "porte 5; apertura " + (ap.fatto.join(", ") || "non toccata") + "; frase " + ff.esito };
+  let out = ap.h.slice(0, j) + htmlPorte() + ff.html + ap.h.slice(j);
+  const conA = /<html(?=[ >])/.test(out);
+  out = out.replace(/<html(?=[ >])/, '<html data-porte="a"');
+  return { h: out, esito: "porte 5 (sommario " + (conA ? "a" : "NON applicato") + "); apertura " + (ap.fatto.join(", ") || "non toccata") + "; frase " + ff.esito };
 }
 
 // Frase della settimana fuori schema (30/11/2026, scelta B di Massimo): fascia a tutta larghezza
