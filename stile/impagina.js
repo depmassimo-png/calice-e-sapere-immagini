@@ -224,17 +224,35 @@ const PORTE = [
     link: [["/glossario", "Glossario"], ["/numeri", "Numeri da ricordare"], ["/in-vigna", "In vigna questo mese"], ["/quiz-sommelier", "Quiz Sommelier"], ["/cantinapp", "CantinApp"]] }
 ];
 
+// Varianti di impaginazione delle porte (30/11/2026, prova nel laboratorio): Massimo trova le cinque colonne
+// uguali "scolastiche". Ogni porta porta con se anche numero, occhiello, titolo e una riga di richiami in corsivo;
+// il foglio di stile mostra solo cio che serve alla variante scelta con ?v=a|b|c (senza parametro: quella attuale).
+const PORTE_TITOLO = {
+  "p-territori": "Dalle Alpi all&rsquo;Etna, e oltre: i luoghi che fanno il vino",
+  "p-vini": "Un vitigno, cento vini",
+  "p-cultura": "Chi ha fatto la storia del vino, e chi l&rsquo;ha raccontata",
+  "p-tavola": "Il piatto giusto per ogni bicchiere",
+  "p-studio": "Dalla vigna al calice, in dieci tappe"
+};
+const PORTE_SCELTA = '<script>(function(){var v=new URLSearchParams(location.search).get("v");if(v==="a"||v==="b"||v==="c"){document.documentElement.setAttribute("data-porte",v);}})();</script>';
 function htmlPorte() {
-  const schede = PORTE.map(function (p) {
+  const schede = PORTE.map(function (p, i) {
     const voci = p.link.map(l => '<li><a href="' + l[0] + '">' + esc(l[1]).split("'").join("&rsquo;") + "</a></li>").join("");
+    const richiami = p.link.map(l => '<a href="' + l[0] + '">' + esc(l[1]).split("'").join("&rsquo;") + "</a>").join('<span class="psep"> · </span>');
+    const tappe = p.tappe ? '<details class="porta-tappe"><summary>Le dieci tappe</summary><ol>' + p.tappe.map(l => '<li><a href="' + l[0] + '">' + esc(l[1]) + "</a></li>").join("") + "</ol></details>" : "";
     return '<article class="porta"><a class="pimg ' + p.cls + '" href="' + p.href + '" aria-hidden="true" tabindex="-1"></a>' +
+      '<span class="pnum" aria-hidden="true">0' + (i + 1) + "</span>" +
+      '<p class="pkick">' + esc(p.tit) + "</p>" +
+      '<p class="ptitolo"><a href="' + p.href + '">' + (PORTE_TITOLO[p.cls] || esc(p.tit)) + "</a></p>" +
       '<h3><a href="' + p.href + '">' + esc(p.tit) + "</a></h3>" +
-      "<p>" + esc(p.txt).split("'").join("&rsquo;") + "</p>" +
-      (p.tappe ? '<details class="porta-tappe"><summary>Le dieci tappe</summary><ol>' + p.tappe.map(l => '<li><a href="' + l[0] + '">' + esc(l[1]) + "</a></li>").join("") + "</ol></details>" : "") +
-      "<ul>" + voci + "</ul></article>";
+      '<p class="ptesto">' + esc(p.txt).split("'").join("&rsquo;") + "</p>" +
+      tappe +
+      "<ul>" + voci + "</ul>" +
+      '<p class="prich">' + richiami + "</p></article>";
   }).join("");
-  return '<section class="blk porte" id="porte"><div class="wrap"><div class="head"><div class="eyebrow">Che cosa trovi su Calice e Sapere</div>' +
-    '<h2>Parliamo di…</h2></div><div class="porte-griglia">' + schede + "</div></div></section>";
+  const prove = '<p class="porte-prove">Prova di impaginazione: <a href="/?v=">attuale</a> · <a href="/?v=a">A, sommario</a> · <a href="/?v=b">B, indice numerato</a> · <a href="/?v=c">C, mosaico</a></p>';
+  return PORTE_SCELTA + '<section class="blk porte" id="porte"><div class="wrap"><div class="head"><div class="eyebrow">Che cosa trovi su Calice e Sapere</div>' +
+    '<h2>Parliamo di…</h2>' + prove + '</div><div class="porte-griglia">' + schede + "</div></div></section>";
 }
 
 // Nuova apertura della home: la frase proposta da Massimo; lo studio resta tra i pulsanti.
