@@ -406,3 +406,5 @@ html .porta-tappe ol{margin:8px 0 4px;padding:0 0 0 1.6em;display:grid;gap:3px;f
 html .porta-tappe ol li{margin:0;padding:0;line-height:1.35}
 html .porta-tappe ol a{color:#111;text-decoration:none}
 html .porta-tappe ol a:hover{color:var(--accento);text-decoration:underline}
+html .porta .porta-tappe li a::before{content:none}
+html .porta .porta-tappe ol{gap:4px;margin-top:8px}
