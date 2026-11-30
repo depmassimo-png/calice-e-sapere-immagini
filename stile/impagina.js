@@ -234,7 +234,7 @@ function htmlPorte() {
       "<ul>" + voci + "</ul></article>";
   }).join("");
   return '<section class="blk porte" id="porte"><div class="wrap"><div class="head"><div class="eyebrow">Che cosa trovi su Calice e Sapere</div>' +
-    '<h2>Cinque modi di entrare nel vino</h2></div><div class="porte-griglia">' + schede + "</div></div></section>";
+    '<h2>Parliamo di…</h2></div><div class="porte-griglia">' + schede + "</div></div></section>";
 }
 
 // Nuova apertura della home: la frase proposta da Massimo; lo studio resta tra i pulsanti.
