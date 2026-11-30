@@ -84,10 +84,11 @@ function impagina(h) {
     if (k === "altro" || per[k]) altre.push(x.t); else per[k] = x.t;
   }
   if (!per.percorso) return { h: h, esito: "saltata: percorso non trovato" };
-  // 30/11/2026 (home "a porte"): prima le rubriche (in evidenza), poi il percorso di studio e gli strumenti.
+  // 30/11/2026 (home "a porte", seconda prova): le porte sostituiscono in home il percorso a 10 tessere
+  // e gli Strumenti di studio (Massimo: erano una ripetizione, con le stesse immagini). Restano nel menu
+  // e dentro la porta "Studiare il vino". Nella colonna principale restano le rubriche ("In evidenza").
   const rubriche = per.rubriche ? per.rubriche.replace('<div class="eyebrow">Le rubriche</div>', '<div class="eyebrow">In evidenza</div>') : "";
-  const percorso = per.percorso.replace("<section ", '<section id="percorso" ').replace('<div class="eyebrow">Il percorso</div>', '<div class="eyebrow">Studiare il vino · Il percorso</div>');
-  const principale = [rubriche, percorso, per.strumenti].concat(altre).filter(Boolean).join("");
+  const principale = [rubriche].concat(altre).filter(Boolean).join("");
   const novita = per.novita ? per.novita.split('<a href="/novita">').join('<a class="lato-piu" href="/novita">') : "";
   const laterale = [novita, per.vino, per.frase, per.invigna, per.cantinapp, per.quiz].filter(Boolean).map(titoloCliccabile).join("");
   const blocco = '<div class="home-grid"><div class="home-main">' + principale + '</div><aside class="home-lato" aria-label="In evidenza">' + laterale + "</aside></div>";
@@ -95,7 +96,7 @@ function impagina(h) {
   let out = h;
   for (let j = lista.length - 1; j >= 0; j--) out = out.slice(0, lista[j].s) + (j === 0 ? blocco : "") + out.slice(lista[j].e);
   const usate = Object.keys(per);
-  return { h: out, esito: "ok: principale " + [per.percorso && "percorso", per.rubriche && "rubriche", per.strumenti && "strumenti"].filter(Boolean).join(", ") + (altre.length ? " + " + altre.length + " altre" : "") + "; laterale " + usate.filter(k => ["novita", "vino", "frase", "invigna", "cantinapp", "quiz"].indexOf(k) >= 0).join(", ") };
+  return { h: out, esito: "ok: principale " + [per.rubriche && "rubriche"].filter(Boolean).join(", ") + " (percorso e strumenti tolti, sostituiti dalle porte)" + (altre.length ? " + " + altre.length + " altre" : "") + "; laterale " + usate.filter(k => ["novita", "vino", "frase", "invigna", "cantinapp", "quiz"].indexOf(k) >= 0).join(", ") };
 }
 
 const MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"];
@@ -217,7 +218,7 @@ const PORTE = [
     link: [["/piatti", "Il piatto e il suo vino"], ["/abbinamento", "L'abbinamento"]] },
   { cls: "p-studio", tit: "Studiare il vino", href: "/vigna",
     txt: "Dieci tappe dalla vigna al calice, il glossario, i numeri da ricordare e le app per allenarsi all'esame.",
-    link: [["/vigna", "Il percorso"], ["/glossario", "Glossario"], ["/numeri", "Numeri da ricordare"], ["/quiz", "Quiz"], ["/quiz-sommelier", "Quiz Sommelier"], ["/cantinapp", "CantinApp"]] }
+    link: [["/vigna", "Le dieci tappe"], ["/glossario", "Glossario"], ["/numeri", "Numeri da ricordare"], ["/in-vigna", "In vigna questo mese"], ["/quiz", "Quiz"], ["/quiz-sommelier", "Quiz Sommelier"], ["/cantinapp", "CantinApp"]] }
 ];
 
 function htmlPorte() {
