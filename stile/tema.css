@@ -392,3 +392,17 @@ html .ff-fonte{font-family:var(--body);font-style:italic;font-size:.95rem;color:
 html .ff-piede{align-items:flex-start}
 html .ff-linea{margin-top:.5em}
 html .ff-tutte{align-self:center}
+
+/* Porta "Studiare il vino": le dieci tappe si aprono con un tocco (30/11/2026) */
+html .porta-tappe{margin:2px 0 0}
+html .porta-tappe summary{cursor:pointer;list-style:none;font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#111}
+html .porta-tappe summary::-webkit-details-marker{display:none}
+html .porta-tappe summary::before{content:"› ";color:var(--accento)}
+html .porta-tappe summary::after{content:" ▸";color:var(--accento)}
+html .porta-tappe[open] summary::after{content:" ▾"}
+html .porta-tappe summary:hover{color:var(--accento)}
+html .porta-tappe summary:focus-visible{outline:2px solid var(--accento);outline-offset:3px}
+html .porta-tappe ol{margin:8px 0 4px;padding:0 0 0 1.6em;display:grid;gap:3px;font-family:var(--sans);font-size:.85rem;color:#555}
+html .porta-tappe ol li{margin:0;padding:0;line-height:1.35}
+html .porta-tappe ol a{color:#111;text-decoration:none}
+html .porta-tappe ol a:hover{color:var(--accento);text-decoration:underline}

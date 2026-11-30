@@ -218,7 +218,10 @@ const PORTE = [
     link: [["/piatti", "Il piatto e il suo vino"], ["/abbinamento", "L'abbinamento"]] },
   { cls: "p-studio", tit: "Studiare il vino", href: "/vigna",
     txt: "Dieci tappe dalla vigna al calice, il glossario, i numeri da ricordare e le app per allenarsi all'esame.",
-    link: [["/vigna", "Le dieci tappe"], ["/glossario", "Glossario"], ["/numeri", "Numeri da ricordare"], ["/in-vigna", "In vigna questo mese"], ["/quiz", "Quiz"], ["/quiz-sommelier", "Quiz Sommelier"], ["/cantinapp", "CantinApp"]] }
+    // le dieci tappe (stesso ordine delle tessere di app.js) si aprono dentro la porta (30/11/2026, Massimo:
+    // un solo link "Le dieci tappe" portava soltanto alla prima)
+    tappe: [["/vigna", "La vigna"], ["/cantina", "La cantina"], ["/bollicine", "Bollicine"], ["/speciali", "Passiti e liquorosi"], ["/degustazione", "Degustazione"], ["/italia", "Italia"], ["/mondo", "Mondo"], ["/abbinamento", "Abbinamento"], ["/responsabile", "Bere responsabile"], ["/quiz", "Quiz"]],
+    link: [["/glossario", "Glossario"], ["/numeri", "Numeri da ricordare"], ["/in-vigna", "In vigna questo mese"], ["/quiz-sommelier", "Quiz Sommelier"], ["/cantinapp", "CantinApp"]] }
 ];
 
 function htmlPorte() {
@@ -226,7 +229,9 @@ function htmlPorte() {
     const voci = p.link.map(l => '<li><a href="' + l[0] + '">' + esc(l[1]).split("'").join("&rsquo;") + "</a></li>").join("");
     return '<article class="porta"><a class="pimg ' + p.cls + '" href="' + p.href + '" aria-hidden="true" tabindex="-1"></a>' +
       '<h3><a href="' + p.href + '">' + esc(p.tit) + "</a></h3>" +
-      "<p>" + esc(p.txt).split("'").join("&rsquo;") + "</p><ul>" + voci + "</ul></article>";
+      "<p>" + esc(p.txt).split("'").join("&rsquo;") + "</p>" +
+      (p.tappe ? '<details class="porta-tappe"><summary>Le dieci tappe</summary><ol>' + p.tappe.map(l => '<li><a href="' + l[0] + '">' + esc(l[1]) + "</a></li>").join("") + "</ol></details>" : "") +
+      "<ul>" + voci + "</ul></article>";
   }).join("");
   return '<section class="blk porte" id="porte"><div class="wrap"><div class="head"><div class="eyebrow">Che cosa trovi su Calice e Sapere</div>' +
     '<h2>Cinque modi di entrare nel vino</h2></div><div class="porte-griglia">' + schede + "</div></div></section>";
