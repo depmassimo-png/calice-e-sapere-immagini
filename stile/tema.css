@@ -408,3 +408,5 @@ html .porta-tappe ol a{color:#111;text-decoration:none}
 html .porta-tappe ol a:hover{color:var(--accento);text-decoration:underline}
 html .porta .porta-tappe li a::before{content:none}
 html .porta .porta-tappe ol{gap:4px;margin-top:8px}
+/* Telefono: tutto il testo della porta resta nella colonna di destra, anche con l'elenco delle tappe (30/11/2026) */
+@media (max-width:700px){html .porta > :not(.pimg){grid-column:2}html .porta .pimg{grid-row:1/span 4}}
