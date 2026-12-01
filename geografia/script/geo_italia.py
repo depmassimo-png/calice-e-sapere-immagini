@@ -240,6 +240,18 @@ def zone_docg(nome_reg, regcode):
     return out
 
 
+def non_disegnabili(nomi):
+    return [n for n in nomi if VER.get(n, {}).get("esito") == "non disegnabile"]
+
+
+def frase_nd(nd):
+    if not nd:
+        return ""
+    if len(nd) == 1:
+        return " " + nd[0] + " non è sulla mappa: il disciplinare descrive la zona con una linea di confine (strade, fiumi, quote), non con un elenco di comuni."
+    return " " + ", ".join(nd[:-1]) + " e " + nd[-1] + " non sono sulla mappa: il disciplinare descrive la zona con una linea di confine (strade, fiumi, quote), non con un elenco di comuni."
+
+
 ALIAS = {"camo": "santostefanobelbo", "lumonferrato": "luecuccaromonferrato", "cuccaromonferrato": "luecuccaromonferrato",
          "castagnolelanze": "castagnoledellelanze", "acqui": "acquiterme", "calliano": "callianomonferrato", "casorzo": "casorzomonferrato",
          "grana": "granamonferrato", "montemagno": "montemagnomonferrato", "moransengo": "moransengotonengo", "tonengo": "moransengotonengo",
@@ -314,15 +326,17 @@ def regione(code):
             x, y = PR.punto(c["g"])
             citta.append({"nome": c["p"]["name"].split("/")[0], "x": x, "y": y})
     tot = len(CAT.get(nome, []))
+    nd = non_disegnabili(CAT.get(nome, []))
+    attesa = tot - len(zone) - len(nd)
     zone.sort(key=lambda z: z["nome"].lower())
     return {
         "regione": nome, "slug": sl, "prep": prep, "titolo": titolo(prep), "viewBox": PR.vb(), "contorno": PR.path(area, 0.5),
         "province": [PR.path(unary_union(v), 0.9) for v in prov.values()], "citta": citta, "zone": zone,
         "altimetria": alt, "fiumi": fiumi, "laghi": laghi, "cime": [],
-        "conteggi": {"docg": len(zone), "doc": 0, "docg_totali": tot, "docg_in_verifica": tot - len(zone)},
+        "conteggi": {"docg": len(zone), "doc": 0, "docg_totali": tot, "docg_in_verifica": attesa, "docg_non_disegnabili": len(nd)},
         "approfondimento": appro, "max": 8,
         "intro": "Sulla mappa ci sono le DOCG " + prep + " di cui abbiamo controllato i comuni sull’articolo 3 del disciplinare" +
-                 ("" if tot == len(zone) else "; le altre " + str(tot - len(zone)) + " arriveranno dopo la verifica") + ". Le DOC si aggiungeranno più avanti.",
+                 ("" if attesa == 0 else "; " + ("l’altra arriverà" if attesa == 1 else "le altre " + str(attesa) + " arriveranno") + " dopo la verifica") + "." + frase_nd(nd) + " Le DOC si aggiungeranno più avanti.",
         "nota": "Le zone sono disegnate per comuni interi: dove il disciplinare comprende solo una parte di un comune, la mappa colora tutto il comune. Le linee tratteggiate sono i confini delle province. Pianura, collina e montagna seguono la classificazione ISTAT dei comuni.",
         "fonti": "elenchi dei comuni nei disciplinari di produzione (art. 3); confini di comuni e province ISTAT (openpolis/geojson-italy, CC BY 4.0); zone altimetriche dei comuni ISTAT; fiumi e laghi Natural Earth (pubblico dominio).",
     }
@@ -336,11 +350,13 @@ def italia(piemonte):
             for nm in CAT["Piemonte"]:
                 if nm in UFFICIALI:
                     nomi = [x.strip() for x in UFFICIALI[nm]["comuni"].replace("\n", " ").split(",") if x.strip()]
-                    cand = [nomi]
+                    fonte, nota = "disciplinare (Regione Piemonte)", None
+                elif VER.get(nm, {}).get("esito") == "ok":
+                    nomi, fonte, nota = VER[nm]["comuni"], VER[nm]["fonte"], VER[nm].get("nota")
                 else:
                     continue
                 g, presi = geometria(nomi, 1)
-                zone.append((nm, sl, g, presi, "disciplinare (Regione Piemonte)", None))
+                zone.append((nm, sl, g, presi, fonte, nota))
             continue
         for zn, cn, parz, fonte, nota in zone_docg(nome, code):
             if any(z[0] == zn for z in zone):  # DOCG interregionale gia' inserita (Lison)
@@ -365,16 +381,19 @@ def italia(piemonte):
                 citta.append({"nome": cn, "x": x, "y": y})
                 break
     tot = sum(len(v) for v in CAT.values()) - 1  # Lison compare in due regioni
+    nd = non_disegnabili([n for v in CAT.values() for n in v])
+    attesa = tot - len(Z) - len(nd)
     Z.sort(key=lambda z: z["nome"].lower())
     return {
         "regione": "Italia", "slug": "italia", "prep": "d’Italia", "titolo": "L’Italia del vino", "soglia": 2.5, "acqua": 3, "viewBox": PR.vb(), "contorno": PR.path(ITA, 0.5),
         "province": [PR.path(g, 0.6) for g in REGG.values()], "citta": citta, "zone": Z,
         "altimetria": alt, "fiumi": fiumi, "laghi": laghi, "cime": [],
-        "conteggi": {"docg": len(Z), "doc": 0, "docg_totali": tot, "docg_in_verifica": tot - len(Z)},
+        "conteggi": {"docg": len(Z), "doc": 0, "docg_totali": tot, "docg_in_verifica": attesa, "docg_non_disegnabili": len(nd)},
         "approfondimento": None, "max": 24,
         "regioni": [{"nome": REG[c][0], "slug": REG[c][1]} for c in sorted(REG)],
         "intro": "Le DOCG italiane di cui abbiamo controllato i comuni sull’articolo 3 del disciplinare: " + str(len(Z)) + " su " + str(tot) +
-                 ". Le altre compariranno man mano che la verifica va avanti; le DOC si aggiungeranno più avanti. Ingrandisci una zona o scegli una regione per vederla da vicino.",
+                 "." + frase_nd(nd) + ("" if attesa == 0 else " Le altre " + str(attesa) + " compariranno man mano che la verifica va avanti.") +
+                 " Le DOC si aggiungeranno più avanti. Ingrandisci una zona o scegli una regione per vederla da vicino.",
         "nota": "Le zone sono disegnate per comuni interi: dove il disciplinare comprende solo una parte di un comune, la mappa colora tutto il comune. Le linee sottili sono i confini delle regioni. Pianura, collina e montagna seguono la classificazione ISTAT dei comuni.",
         "fonti": "elenchi dei comuni nei disciplinari di produzione (art. 3); confini di comuni e regioni ISTAT (openpolis/geojson-italy, CC BY 4.0); zone altimetriche dei comuni ISTAT; fiumi e laghi Natural Earth (pubblico dominio).",
     }

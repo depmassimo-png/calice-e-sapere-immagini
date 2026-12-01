@@ -87,12 +87,12 @@
   "fonte_tipo": "ufficiale o mista"
  },
  "Sforzato di Valtellina o Sfursat di Valtellina": {
-  "esito": "da interpretare",
+  "esito": "non disegnabile",
   "nota": "art. 3 descrive i versanti in destra Adda da Ardenno a Tirano inclusi, piu Albosaggia, Piateda, Ponte in Valtellina e la frazione Stazzona di Villa di Tirano: i comuni intermedi non sono nominati",
   "fonte": "GU n. 106 del 9-5-2017; confermato sul disciplinare MIPAAF (copia AIS), ultima modifica: provvedimento 12.07.2019"
  },
  "Valtellina Superiore": {
-  "esito": "da interpretare",
+  "esito": "non disegnabile",
   "nota": "art. 3 descrive la zona per versanti, frazioni e contrade (Buglio, Berbenno, Postalesio, Castione Andevenno, Sondrio, Montagna, Tresivio, Poggiridenti, Chiuro, Teglio, Bianzone, Villa di Tirano, Tirano): non e' un elenco di comuni",
   "fonte": "GU (proposta di modifica), copia unionalimentari.com"
  },
@@ -503,7 +503,7 @@
   "fonte_tipo": "ufficiale"
  },
  "Colli Orientali del Friuli Picolit": {
-  "esito": "da interpretare",
+  "esito": "non disegnabile",
   "nota": "art. 3 descrive una linea che attraversa Tarcento, Nimis, Tricesimo, Cividale, Manzano, Torreano: i comuni compresi tra questi riferimenti non sono elencati",
   "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica DM 07.03.2014"
  },
@@ -644,7 +644,7 @@
   "fonte_tipo": "ufficiale"
  },
  "Chianti": {
-  "esito": "da interpretare",
+  "esito": "non disegnabile",
   "nota": "art. 3 rinvia ai decreti del 1932 e 1967: confini per strade, fiumi e quote, senza elenco di comuni",
   "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (MASAF, PQA I); ultima modifica: Reg. UE 17.10.2024"
  },
@@ -665,24 +665,99 @@
   "fonte_tipo": "ufficiale"
  },
  "Castelli di Jesi Verdicchio Riserva": {
-  "esito": "da confermare",
-  "nota": "il documento unico UE (EUR-Lex C/2026/1259) elenca 25 comuni interi, senza Jesi; l'art. 3 del disciplinare (copia AIS) descrive invece una linea che parte dal confine Filottrano-Jesi-Cingoli: serve il testo ufficiale completo",
-  "fonte": "EUR-Lex C/2026/1259; AIS"
+  "esito": "ok",
+  "comuni": [
+   "Arcevia",
+   "Barbara",
+   "Belvedere Ostrense",
+   "Castelbellino",
+   "Castelplanio",
+   "Castelleone di Suasa",
+   "Corinaldo",
+   "Cupramontana",
+   "Maiolati Spontini",
+   "Mergo",
+   "Monte Roberto",
+   "Montecarotto",
+   "Morro d'Alba",
+   "Ostra",
+   "Ostra Vetere",
+   "Poggio San Marcello",
+   "Rosora",
+   "San Marcello",
+   "San Paolo di Jesi",
+   "Senigallia",
+   "Serra de' Conti",
+   "Serra San Quirico",
+   "Staffolo",
+   "Apiro",
+   "Cingoli"
+  ],
+  "parziali": "25 comuni, tutto il territorio amministrativo secondo il documento unico (23 in provincia di Ancona, 2 di Macerata)",
+  "fonte": "documento unico UE, sezione 9 (EUR-Lex C/2026/1259, modifica PDO-IT-A0483-AM03 del 1.12.2025); decisione di Massimo: seguire il documento UE",
+  "fonte_tipo": "ufficiale",
+  "nota": "Il documento unico UE elenca 25 comuni interi, tra cui Senigallia e senza Jesi; il testo del disciplinare descrive invece la zona con una linea di confine."
  },
  "Cònero": {
-  "esito": "da confermare",
-  "nota": "elenco dei comuni visto solo su copie non ufficiali (AIS e simili): serve il testo del Ministero o il documento unico UE",
-  "fonte": "AIS"
+  "esito": "ok",
+  "comuni": [
+   "Ancona",
+   "Offagna",
+   "Camerano",
+   "Sirolo",
+   "Numana",
+   "Castelfidardo",
+   "Osimo"
+  ],
+  "parziali": "interi: Ancona, Offagna, Camerano, Sirolo, Numana; in parte: Castelfidardo e Osimo",
+  "fonte": "copia AIS del disciplinare MASAF; verifica 1/12/2026: stessa zona nel documento unico della DOC Rosso Cònero (GU n. 91 del 19-4-2022, allegato B), da cui la DOCG è nata",
+  "fonte_tipo": "doppia fonte",
+  "nota": "Nell'elenco di partenza mancava Ancona, che invece è nella zona per intero."
  },
  "Offida": {
-  "esito": "da confermare",
-  "nota": "elenco dei comuni visto solo su copie non ufficiali (AIS e simili): serve il testo del Ministero o il documento unico UE",
-  "fonte": "AIS"
+  "esito": "ok",
+  "comuni": [
+   "Acquaviva Picena",
+   "Appignano del Tronto",
+   "Castel di Lama",
+   "Castorano",
+   "Castignano",
+   "Cossignano",
+   "Montefiore dell'Aso",
+   "Offida",
+   "Ripatransone",
+   "Ascoli Piceno",
+   "Colli del Tronto",
+   "Campofilone",
+   "Carassai",
+   "Cupra Marittima",
+   "Grottammare",
+   "Montalto delle Marche",
+   "Massignano",
+   "Monsampolo del Tronto",
+   "Montedinove",
+   "Monteprandone",
+   "Pedaso",
+   "Petritoli",
+   "Rotella",
+   "San Benedetto del Tronto",
+   "Spinetoli"
+  ],
+  "parziali": "Pecorino e Passerina: 9 comuni interi e 16 in parte; Offida rosso: zona più piccola dentro questa (7 interi, 12 in parte)",
+  "fonte": "copia AIS del disciplinare MASAF (ultima modifica DM 07.03.2014); verifica 1/12/2026: stessa zona nel disciplinare della DOC Terre di Offida pubblicato dalla Regione Marche",
+  "fonte_tipo": "doppia fonte",
+  "nota": "La mappa mostra la zona di Pecorino e Passerina; quella di Offida rosso è più piccola e sta tutta dentro."
  },
  "Vernaccia di Serrapetrona": {
-  "esito": "da confermare",
-  "nota": "elenco dei comuni visto solo su copie non ufficiali (AIS e simili): serve il testo del Ministero o il documento unico UE",
-  "fonte": "AIS"
+  "esito": "ok",
+  "comuni": [
+   "Serrapetrona",
+   "Belforte del Chienti",
+   "San Severino Marche"
+  ],
+  "parziali": "intero Serrapetrona; in parte Belforte del Chienti e San Severino Marche",
+  "fonte": "copia AIS del disciplinare MASAF; verifica 1/12/2026: stessa zona nel disciplinare della DOC Serrapetrona pubblicato dalla Regione Marche",
+  "fonte_tipo": "doppia fonte"
  },
  "Oltrepò Pavese Metodo Classico": {
   "esito": "ok",
@@ -799,8 +874,8 @@
    "Tocco da Casauria"
   ],
   "parziali": "8 interi, 10 in parte",
-  "fonte": "registrazione UE: Reg. di esecuzione 2025/2261 (GUUE 11.11.2025); domanda EUR-Lex C/2025/4081; l'elenco dei comuni in parte è confermato da Gambero Rosso (novembre 2025), non dal testo ufficiale letto per intero",
-  "fonte_tipo": "ufficiale o mista"
+  "fonte": "registrazione UE: Reg. di esecuzione 2025/2261 (GUUE 11.11.2025); domanda EUR-Lex C/2025/4081; verifica 1/12/2026: stessi 18 comuni nell'allegato 1 (sottozona Casauria) del disciplinare Montepulciano d'Abruzzo pubblicato dalla Regione Abruzzo; la divisione tra interi e in parte viene da Gambero Rosso (novembre 2025)",
+  "fonte_tipo": "ufficiale"
  },
  "Colline Teramane Montepulciano d’Abruzzo": {
   "esito": "ok",
@@ -1127,5 +1202,212 @@
   "fonte": "copia del disciplinare sul sito della Regione Umbria; ultima modifica Comunicazione UE C/2023/889 (GUUE 15.11.2023)",
   "fonte_tipo": "ufficiale",
   "nota": "Bevagna, Gualdo Cattaneo, Castel Ritaldi e Giano dell'Umbria sono compresi solo in parte: la mappa li colora interi."
+ },
+ "Asti e Moscato d’Asti": {
+  "esito": "ok",
+  "comuni": [
+   "Acqui Terme",
+   "Alba",
+   "Alice Bel Colle",
+   "Bistagno",
+   "Bubbio",
+   "Calamandrana",
+   "Calosso",
+   "Canelli",
+   "Cassinasco",
+   "Cassine",
+   "Castagnole delle Lanze",
+   "Castel Boglione",
+   "Castel Rocchero",
+   "Castelletto Molina",
+   "Castelnuovo Belbo",
+   "Castiglione Tinella",
+   "Castino",
+   "Cessole",
+   "Coazzolo",
+   "Cossano Belbo",
+   "Costigliole d'Asti",
+   "Fontanile",
+   "Grognardo",
+   "Incisa Scapaccino",
+   "Loazzolo",
+   "Mango",
+   "Maranzana",
+   "Moasca",
+   "Mombaruzzo",
+   "Monastero Bormida",
+   "Montabone",
+   "Neive",
+   "Neviglie",
+   "Nizza Monferrato",
+   "Perletto",
+   "Quaranti",
+   "Ricaldone",
+   "Rocchetta Belbo",
+   "Rocchetta Palafea",
+   "San Giorgio Scarampi",
+   "San Marzano Oliveto",
+   "Santa Vittoria d'Alba",
+   "Santo Stefano Belbo",
+   "Serralunga d'Alba",
+   "Sessame",
+   "Strevi",
+   "Terzo",
+   "Treiso",
+   "Trezzo Tinella",
+   "Vesime",
+   "Visone"
+  ],
+  "parziali": "interi 50; Alba in parte (frazioni Como e San Rocco Seno d'Elvio)",
+  "fonte": "Regione Piemonte, disciplinare DOCG Asti (versione pubblicata a gennaio 2025): 50 comuni interi e Alba solo per le frazioni Como e San Rocco Seno d'Elvio; confronto comune per comune del 1/12/2026",
+  "fonte_tipo": "ufficiale",
+  "nota": "Camo, citato nei testi più vecchi, dal 2019 fa parte di Santo Stefano Belbo."
+ },
+ "Barbaresco": {
+  "esito": "ok",
+  "comuni": [
+   "Alba",
+   "Barbaresco",
+   "Neive",
+   "Treiso"
+  ],
+  "parziali": "interi Barbaresco, Neive, Treiso; di Alba solo la parte della frazione San Rocco Seno d'Elvio",
+  "fonte": "Regione Piemonte, disciplinare DOCG Barbaresco; confronto comune per comune del 1/12/2026",
+  "fonte_tipo": "ufficiale"
+ },
+ "Barolo": {
+  "esito": "ok",
+  "comuni": [
+   "Barolo",
+   "Castiglione Falletto",
+   "Cherasco",
+   "Diano d'Alba",
+   "Grinzane Cavour",
+   "La Morra",
+   "Monforte d'Alba",
+   "Novello",
+   "Roddi",
+   "Serralunga d'Alba",
+   "Verduno"
+  ],
+  "parziali": "interi Barolo, Castiglione Falletto, Serralunga d'Alba; in parte Monforte d'Alba, Novello, La Morra, Verduno, Grinzane Cavour, Diano d'Alba, Cherasco, Roddi",
+  "fonte": "Regione Piemonte, disciplinare DOCG Barolo (e proposta di modifica BU n. 5 del 30/01/2025, stesso art. 3); confronto comune per comune del 1/12/2026",
+  "fonte_tipo": "ufficiale"
+ },
+ "Dolcetto di Diano d’Alba o Diano d’Alba": {
+  "esito": "ok",
+  "comuni": [
+   "Diano d'Alba"
+  ],
+  "parziali": "intero comune di Diano d'Alba",
+  "fonte": "Regione Piemonte, disciplinare DOCG Dolcetto di Diano d'Alba; confronto comune per comune del 1/12/2026",
+  "fonte_tipo": "ufficiale"
+ },
+ "Gattinara": {
+  "esito": "ok",
+  "comuni": [
+   "Gattinara"
+  ],
+  "parziali": "intero comune di Gattinara",
+  "fonte": "Regione Piemonte, disciplinare DOCG Gattinara; confronto comune per comune del 1/12/2026",
+  "fonte_tipo": "ufficiale"
+ },
+ "Ghemme": {
+  "esito": "ok",
+  "comuni": [
+   "Ghemme",
+   "Romagnano Sesia"
+  ],
+  "parziali": "in parte Ghemme e Romagnano Sesia",
+  "fonte": "Regione Piemonte, disciplinare DOCG Ghemme consolidato 2025; confronto comune per comune del 1/12/2026",
+  "fonte_tipo": "ufficiale"
+ },
+ "Gavi o Cortese di Gavi": {
+  "esito": "ok",
+  "comuni": [
+   "Bosio",
+   "Capriata d'Orba",
+   "Carrosio",
+   "Francavilla Bisio",
+   "Gavi",
+   "Novi Ligure",
+   "Parodi Ligure",
+   "Pasturana",
+   "San Cristoforo",
+   "Serravalle Scrivia",
+   "Tassarolo"
+  ],
+  "parziali": "interi Gavi, Carrosio, Bosio, Parodi Ligure, San Cristoforo; in parte Capriata d'Orba, Francavilla Bisio, Novi Ligure, Pasturana, Serravalle Scrivia, Tassarolo",
+  "fonte": "Regione Piemonte, disciplinare DOCG Gavi (linea di confine dell'art. 3); il Consorzio conta 11 comuni; confronto comune per comune del 1/12/2026",
+  "fonte_tipo": "ufficiale",
+  "nota": "La linea di confine tocca anche Basaluzzo, Castelletto d'Orba e Arquata Scrivia, ma solo come riferimento: non sono nella zona."
+ },
+ "Nizza": {
+  "esito": "ok",
+  "comuni": [
+   "Agliano Terme",
+   "Belveglio",
+   "Bruno",
+   "Calamandrana",
+   "Castel Boglione",
+   "Castel Rocchero",
+   "Castelnuovo Belbo",
+   "Castelnuovo Calcea",
+   "Cortiglione",
+   "Incisa Scapaccino",
+   "Moasca",
+   "Mombaruzzo",
+   "Mombercelli",
+   "Nizza Monferrato",
+   "Rocchetta Palafea",
+   "San Marzano Oliveto",
+   "Vaglio Serra",
+   "Vinchio"
+  ],
+  "parziali": "18 comuni interi",
+  "fonte": "Regione Piemonte, disciplinare DOCG Nizza (testo con la pubblicazione UE); confronto comune per comune del 1/12/2026",
+  "fonte_tipo": "ufficiale"
+ },
+ "Roero": {
+  "esito": "ok",
+  "comuni": [
+   "Baldissero d'Alba",
+   "Canale",
+   "Castagnito",
+   "Castellinaldo d'Alba",
+   "Corneliano d'Alba",
+   "Govone",
+   "Guarene",
+   "Magliano Alfieri",
+   "Montaldo Roero",
+   "Monteu Roero",
+   "Monticello d'Alba",
+   "Montà",
+   "Piobesi d'Alba",
+   "Pocapaglia",
+   "Priocca",
+   "Santa Vittoria d'Alba",
+   "Santo Stefano Roero",
+   "Sommariva Perno",
+   "Vezza d'Alba"
+  ],
+  "parziali": "interi Canale, Corneliano d'Alba, Piobesi d'Alba, Vezza d'Alba; gli altri 15 in parte",
+  "fonte": "Regione Piemonte, disciplinare DOCG Roero; confronto comune per comune del 1/12/2026",
+  "fonte_tipo": "ufficiale"
+ },
+ "Ruchè di Castagnole Monferrato": {
+  "esito": "ok",
+  "comuni": [
+   "Castagnole Monferrato",
+   "Grana Monferrato",
+   "Montemagno Monferrato",
+   "Portacomaro",
+   "Refrancore",
+   "Scurzolengo",
+   "Viarigi"
+  ],
+  "parziali": "7 comuni interi",
+  "fonte": "Regione Piemonte, disciplinare DOCG Ruchè; fascicolo UE eAmbrosia 2014; confronto comune per comune del 1/12/2026",
+  "fonte_tipo": "ufficiale"
  }
 }
