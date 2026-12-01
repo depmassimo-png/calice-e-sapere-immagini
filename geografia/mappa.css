@@ -67,3 +67,8 @@ html body .geo-regioni a{color:#c41e3a}
 html body .geo-regioni .muted{color:#999999}
 html body .geo-mappa .z.appr{stroke-dasharray:3 2;stroke-opacity:.8;fill-opacity:.07}
 html body .geo-mappa.scelta .z.appr.on{fill-opacity:.35}
+html body .geo-mappa .z,html body .geo-mappa .z.appr,html body .geo-mappa .z.doc{fill-opacity:0;stroke-opacity:.9;stroke-width:1}
+html body .geo-mappa .z.doc{stroke-opacity:.6}
+html body .geo-mappa .z:hover{fill-opacity:.12}
+html body .geo-mappa.scelta .z,html body .geo-mappa.scelta .z.doc{fill-opacity:0;stroke-opacity:.3}
+html body .geo-mappa.scelta .z.on,html body .geo-mappa.scelta .z.appr.on{fill-opacity:.1;stroke-opacity:1;stroke-width:2.2}
