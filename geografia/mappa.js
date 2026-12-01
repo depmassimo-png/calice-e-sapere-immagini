@@ -17,7 +17,15 @@
 
   function tutti(s, el) { return Array.prototype.slice.call((el || document).querySelectorAll(s)); }
   function scala() { return base[2] / vb[2]; }
-  function pxUtente() { var w = svg.getBoundingClientRect().width || base[2]; return vb[2] / w; }
+  /* Il disegno e' adattato al riquadro mantenendo le proporzioni (preserveAspectRatio "meet"):
+     la scala vera e' la minore tra larghezza e altezza, con margini centrati. */
+  function adatta() {
+    var r = svg.getBoundingClientRect();
+    if (!r.width || !r.height) return { k: 1, ox: 0, oy: 0, r: r };
+    var k = Math.min(r.width / vb[2], r.height / vb[3]);
+    return { k: k, ox: (r.width - vb[2] * k) / 2, oy: (r.height - vb[3] * k) / 2, r: r };
+  }
+  function pxUtente() { return 1 / adatta().k; }
 
   function limita() {
     var s = Math.min(MAX, Math.max(1, base[2] / vb[2]));
@@ -88,8 +96,8 @@
   }
 
   function puntoUtente(clientX, clientY) {
-    var r = svg.getBoundingClientRect();
-    return [vb[0] + (clientX - r.left) / r.width * vb[2], vb[1] + (clientY - r.top) / r.height * vb[3]];
+    var a = adatta();
+    return [vb[0] + (clientX - a.r.left - a.ox) / a.k, vb[1] + (clientY - a.r.top - a.oy) / a.k];
   }
 
   /* Pulsanti */
