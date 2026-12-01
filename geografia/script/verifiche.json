@@ -1113,5 +1113,19 @@
   "parziali": "non specificato",
   "fonte": "copia del disciplinare (spaghettitaliani.it), ultima modifica DM 07.03.2014",
   "fonte_tipo": "solo copia non ufficiale"
+ },
+ "Montefalco Sagrantino": {
+  "esito": "ok",
+  "comuni": [
+   "Montefalco",
+   "Bevagna",
+   "Gualdo Cattaneo",
+   "Castel Ritaldi",
+   "Giano dell'Umbria"
+  ],
+  "parziali": "Montefalco intero; in parte Bevagna, Gualdo Cattaneo, Castel Ritaldi, Giano dell'Umbria",
+  "fonte": "copia del disciplinare sul sito della Regione Umbria; ultima modifica Comunicazione UE C/2023/889 (GUUE 15.11.2023)",
+  "fonte_tipo": "ufficiale",
+  "nota": "I quattro comuni in parte sono disegnati interi: la superficie indicata è più ampia della zona reale"
  }
 }
