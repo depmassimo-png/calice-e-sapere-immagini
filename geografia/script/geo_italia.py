@@ -163,6 +163,26 @@ class Proiezione:
         return round(pt.x, 1), round(pt.y, 1)
 
 
+def punti_gemelli(PR, elementi):
+    """Zone con gli stessi comuni (es. Soave Superiore e Recioto di Soave): etichette in fasce diverse,
+    altrimenti si sovrappongono e la mappa ne nasconde una."""
+    from shapely.geometry import box
+    gruppi = {}
+    for chiave, g, z in elementi:
+        gruppi.setdefault(chiave, []).append((g, z))
+    for lst in gruppi.values():
+        if len(lst) < 2:
+            continue
+        gp = PR.p(lst[0][0])
+        x0, y0, x1, y1 = gp.bounds
+        k = len(lst)
+        for i, (g, z) in enumerate(lst):
+            fascia = gp.intersection(box(x0, y0 + (y1 - y0) * i / k, x1, y0 + (y1 - y0) * (i + 1) / k))
+            q = max(getattr(fascia, "geoms", [fascia]), key=lambda a: a.area)
+            pt = polylabel(q, 0.3)
+            z["lx"], z["ly"] = round(pt.x, 1), round(pt.y, 1)
+
+
 def territorio(PR, area, comuni, tol, dec):
     fasce = {"montagna": [], "collina": [], "pianura": []}
     for c in comuni:
@@ -223,12 +243,17 @@ def zone_docg(nome_reg, regcode):
 ALIAS = {"camo": "santostefanobelbo", "lumonferrato": "luecuccaromonferrato", "cuccaromonferrato": "luecuccaromonferrato",
          "castagnolelanze": "castagnoledellelanze", "acqui": "acquiterme", "calliano": "callianomonferrato", "casorzo": "casorzomonferrato",
          "grana": "granamonferrato", "montemagno": "montemagnomonferrato", "moransengo": "moransengotonengo", "tonengo": "moransengotonengo",
-         "murisengo": "murisengomonferrato"}
+         "murisengo": "murisengomonferrato",
+         # Veneto: nomi del disciplinare -> nome ISTAT attuale
+         "crespanodelgrappa": "pievedelgrappa", "padernodelgrappa": "pievedelgrappa",
+         "caeranosmarco": "caeranodisanmarco", "szenonedegliezzelini": "sanzenonedegliezzelini",
+         "santostinodilivenza": "sanstinodilivenza"}
 
 
 def geometria(comuni_nomi, regcode):
-    idx = {}
+    idx, tutti = {}, {}
     for c in COM:
+        tutti.setdefault(norm(c["p"]["name"]), c)
         if regcode is None or c["p"]["reg_istat_code_num"] == regcode:
             idx.setdefault(norm(c["p"]["name"]), c)
     gs, presi, manca, visti = [], [], [], set()
@@ -238,6 +263,9 @@ def geometria(comuni_nomi, regcode):
             continue
         visti.add(k)
         c = idx.get(k)
+        if not c and k in tutti:  # DOCG interregionali (es. Lison): segnalato
+            c = tutti[k]
+            print("  fuori regione:", n, "->", c["p"]["name"], c["p"]["reg_istat_code_num"])
         if not c:
             manca.append(n)
             continue
@@ -265,13 +293,15 @@ def regione(code):
     comuni = [c for c in COM if c["p"]["reg_istat_code_num"] == code]
     lat0 = (area.bounds[1] + area.bounds[3]) / 2
     PR = Proiezione(area, 520.0, lat0)
-    zone = []
+    zone, gem = [], []
     for zn, cn, parz, fonte, nota in zone_docg(nome, code):
         g, presi = geometria(cn, code)
         lx, ly = PR.punto(g)
         zone.append({"id": slug(zn), "nome": zn, "tipo": "DOCG", "ancora": slug(zn), "province": sorted({c["p"]["prov_name"] for c in presi}),
                      "n_comuni": len(presi), "disciplinare": None, "fonte": fonte, "nota": nota, "lx": lx, "ly": ly,
                      "ar": round(PR.p(g).area), "ha": VER.get(zn, {}).get("ha") or int(round(_tr(laea, g).area / 10000, -2)), "d": PR.path(g, 0.9, 0, 0.3)})
+        gem.append((frozenset(c["p"]["name"] for c in presi), g, zone[-1]))
+    punti_gemelli(PR, gem)
     prov = {}
     for c in comuni:
         prov.setdefault(c["p"]["prov_name"], []).append(c["g"])
@@ -311,15 +341,19 @@ def italia(piemonte):
                 zone.append((nm, sl, g, presi, "disciplinare (Regione Piemonte)", None))
             continue
         for zn, cn, parz, fonte, nota in zone_docg(nome, code):
+            if any(z[0] == zn for z in zone):  # DOCG interregionale gia' inserita (Lison)
+                continue
             g, presi = geometria(cn, code)
             zone.append((zn, sl, g, presi, fonte, nota))
-    Z = []
+    Z, gem = [], []
     for zn, sl, g, presi, fonte, nota in zone:
         lx, ly = PR.punto(g)
         Z.append({"id": slug(zn), "nome": zn, "tipo": "DOCG", "ancora": slug(zn), "regione_slug": sl,
                   "province": sorted({c["p"]["prov_name"] for c in presi}), "n_comuni": len(presi), "disciplinare": None, "fonte": fonte, "nota": nota,
                   "lx": lx, "ly": ly, "ar": round(PR.p(g).area, 1), "ha": VER.get(zn, {}).get("ha") or int(round(_tr(laea, g).area / 10000, -2)),
                   "d": PR.path(g, 0.15, 1, 0.01)})
+        gem.append((frozenset(c["p"]["name"] for c in presi), g, Z[-1]))
+    punti_gemelli(PR, gem)
     alt, fiumi, laghi = territorio(PR, ITA, COM, 0.6, 0)
     citta = []
     for code, cn in CAPOREG.items():
