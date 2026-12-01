@@ -913,9 +913,9 @@
    "Tortoreto"
   ],
   "parziali": "non specificato",
-  "fonte": "copia AIS del disciplinare MASAF (MASAF, ultima modifica Reg. UE 2023/2171); verifica 1/12/2026: elenco confermato da fonti enciclopediche; attenzione: il Consorzio (Forbes 2023) parla di 33 comuni, il disciplinare ne elenca 31 e dice 30",
-  "fonte_tipo": "doppia fonte",
-  "nota": "Il disciplinare dice 30 comuni ma ne elenca 31 e scrive 'Celino' per Cellino Attanasio"
+  "fonte": "Bollettino Ufficiale della Regione Abruzzo, Speciale n. 211 del 18.12.2020 (modifica ordinaria del disciplinare, testo vigente e testo proposto, letti con OCR): stessi 31 comuni in provincia di Teramo; nome attuale con Reg. UE 2023/2171",
+  "fonte_tipo": "ufficiale",
+  "nota": "Il testo ufficiale elenca 31 comuni (scrive 'Celino' per Cellino Attanasio); il Consorzio in un'intervista del 2023 parlava di 33 comuni."
  },
  "Terre Tollesi o Tullum": {
   "esito": "ok",
