@@ -192,6 +192,7 @@
     });
     tutti(".geo-elenco button").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-z") === id); });
     var h = "<p class=\"et\">" + z.t + "</p><h2>" + z.n + "</h2><p>Provincia" + (z.p.length > 1 ? "e" : "") + " di " + z.p.join(", ") + "</p><p>" + z.c + (z.c === 1 ? " comune" : " comuni") + " nella zona di produzione</p><p>Superficie dei comuni della zona: " + z.h.toLocaleString("it-IT") + " ettari</p>";
+    if (z.t === "DOC") h += "<p class=\"geo-verifica\">Zona in corso di verifica sul disciplinare.</p>";
     if (z.a) h += "<a href=\"/docg/" + S + "#" + z.a + "\">La scheda della DOCG</a>";
     if (z.l) h += "<a href=\"" + z.l + "\" rel=\"noopener\" target=\"_blank\">Il disciplinare</a>";
     K.innerHTML = h;

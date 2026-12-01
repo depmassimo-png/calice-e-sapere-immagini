@@ -58,3 +58,6 @@ html body .geo-legenda i.l-pianura{background:#e4efd6}
 html body .geo-legenda i.l-collina{background:#f1e4cf}
 html body .geo-legenda i.l-montagna{background:#d9c3a3}
 html body .geo-mappa .nomi tspan.ha{font-weight:500;fill:#555555}
+
+html body .geo-scheda .geo-verifica{font-style:italic;color:#666666}
+html body .geo-elenco h3 small{font-weight:400;font-size:.75em;color:#666666;margin-left:.4em}
