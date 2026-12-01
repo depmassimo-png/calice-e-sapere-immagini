@@ -247,7 +247,9 @@ ALIAS = {"camo": "santostefanobelbo", "lumonferrato": "luecuccaromonferrato", "c
          # Veneto: nomi del disciplinare -> nome ISTAT attuale
          "crespanodelgrappa": "pievedelgrappa", "padernodelgrappa": "pievedelgrappa",
          "caeranosmarco": "caeranodisanmarco", "szenonedegliezzelini": "sanzenonedegliezzelini",
-         "santostinodilivenza": "sanstinodilivenza"}
+         "santostinodilivenza": "sanstinodilivenza",
+         # Oltrepo: comuni fusi nel 2019 in Colli Verdi
+         "canevino": "colliverdi", "ruino": "colliverdi"}
 
 
 def geometria(comuni_nomi, regcode):
