@@ -133,8 +133,8 @@
    "Lavagno"
   ],
   "parziali": "in tutto o in parte",
-  "fonte": "disciplinare MIPAAF (Ufficio PQAI IV), copia aisitalia.it; ultima modifica in elenco: GUUE C/88 del 17.03.2020 (la modifica PDO-IT-A0465-AM02 del 2019 riguarda l'art. 4)",
-  "fonte_tipo": "solo AIS"
+  "fonte": "fascicolo tecnico UE eAmbrosia PDO-IT-A0465-AM01 (24.06.2014): stessi 12 comuni in tutto o in parte; prima: disciplinare MIPAAF (Ufficio PQAI IV), copia aisitalia.it; ultima modifica in elenco: GUUE C/88 del 17.03.2020 (la modifica PDO-IT-A0465-AM02 del 2019 riguarda l'art. 4)",
+  "fonte_tipo": "ufficiale"
  },
  "Bardolino Superiore": {
   "esito": "ok",
@@ -192,8 +192,8 @@
    "Valdobbiadene"
   ],
   "parziali": "solo il territorio collinare di ciascun comune",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); testo vigente: DM 12.07.2019, GU 185 dell'08.08.2019 (confermato come vigente da atto Regione Veneto 2025). Esclusa la zona C (uve Pinot e Chardonnay per la pratica tradizionale)",
-  "fonte_tipo": "ufficiale o mista"
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); testo vigente: DM 12.07.2019, GU 185 dell'08.08.2019 (confermato come vigente da atto Regione Veneto 2025). Esclusa la zona C (uve Pinot e Chardonnay per la pratica tradizionale); confermato da fascicolo tecnico UE eAmbrosia PDO-IT-A0515-AM02 (18.11.2014): stessi 15 comuni",
+  "fonte_tipo": "ufficiale"
  },
  "Asolo Prosecco": {
   "esito": "ok",
@@ -354,8 +354,8 @@
    "Tribano"
   ],
   "parziali": "intero territorio di tutti i comuni",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014; nessuna modifica successiva trovata",
-  "fonte_tipo": "solo AIS"
+  "fonte": "fascicolo tecnico UE eAmbrosia PDO-IT-A0467-AM01 (24.06.2014): stessi 14 comuni, interi; prima: disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014; nessuna modifica successiva trovata",
+  "fonte_tipo": "ufficiale"
  },
  "Colli di Conegliano": {
   "esito": "ok",
@@ -382,8 +382,8 @@
    "Vidor"
   ],
   "parziali": "in tutto o in parte",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014; nessuna modifica successiva trovata",
-  "fonte_tipo": "solo AIS"
+  "fonte": "fascicolo tecnico UE eAmbrosia PDO-IT-A0453-AM01 (24.06.2014): stessi 20 comuni; prima: disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014; nessuna modifica successiva trovata",
+  "fonte_tipo": "ufficiale"
  },
  "Colli Euganei Fior d'Arancio": {
   "esito": "ok",
@@ -407,8 +407,8 @@
    "Selvazzano Dentro"
   ],
   "parziali": "interi: Arquà Petrarca, Galzignano Terme, Torreglia; gli altri in parte",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: provvedimento 04.07.2018 (GUUE C 225/2019)",
-  "fonte_tipo": "solo AIS"
+  "fonte": "fascicolo tecnico UE eAmbrosia PDO-IT-A0455-AM01 (24.06.2014): 3 comuni interi e 14 in parte, uguali; prima: disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: provvedimento 04.07.2018 (GUUE C 225/2019)",
+  "fonte_tipo": "ufficiale"
  },
  "Piave Malanotte": {
   "esito": "ok",
@@ -499,8 +499,8 @@
    "Tarcento"
   ],
   "parziali": "in parte: l'art. 3 traccia una linea, l'art. 9 colloca la zona nei comuni di Nimis e Tarcento",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (MASAF, Ufficio PQA I); testo aggiornato al DM 22.07.2024 (GU 177 del 30.07.2024, GUUE C/2024/6843)",
-  "fonte_tipo": "solo AIS"
+  "fonte": "comunicazione UE di modifica GUUE C/2024/6843 (15.11.2024), zona invariata nei comuni di Nimis e Tarcento; prima: disciplinare MIPAAF/MASAF, copia aisitalia.it (MASAF, Ufficio PQA I); testo aggiornato al DM 22.07.2024 (GU 177 del 30.07.2024, GUUE C/2024/6843)",
+  "fonte_tipo": "ufficiale"
  },
  "Colli Orientali del Friuli Picolit": {
   "esito": "da interpretare",
@@ -563,8 +563,8 @@
    "Poggio a Caiano"
   ],
   "parziali": "solo i terreni collinari",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014; nessuna modifica successiva trovata",
-  "fonte_tipo": "solo AIS"
+  "fonte": "fascicolo tecnico UE eAmbrosia PDO-IT-A1220-AM01 (29.06.2014): territorio dei comuni di Carmignano e Poggio a Caiano; prima: disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014; nessuna modifica successiva trovata",
+  "fonte_tipo": "ufficiale"
  },
  "Val di Cornia Rosso": {
   "esito": "ok",
@@ -639,9 +639,9 @@
    "Poggibonsi"
   ],
   "parziali": "interi: Greve, Castellina, Radda, Gaiole; in parte: San Casciano, Barberino Tavarnelle, Castelnuovo Berardenga, Poggibonsi (art. 9 e allegato 3)",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (MASAF); ultima modifica: DM 22.06.2023 (GU 152 del 01.07.2023)",
+  "fonte": "documento unico UE (eAmbrosia) del Vin Santo del Chianti Classico, stessa zona del 1932: Greve, Castellina, Radda, Gaiole interi; in parte San Casciano, Tavarnelle, Barberino Val d'Elsa, Poggibonsi, Castelnuovo Berardenga; modifica UE GUUE C/2024/1036; prima: disciplinare MIPAAF/MASAF, copia aisitalia.it (MASAF); ultima modifica: DM 22.06.2023 (GU 152 del 01.07.2023)",
   "nota": "Il disciplinare cita Tavarnelle e Barberino Val d'Elsa, dal 2019 uniti in Barberino Tavarnelle. Siena e Monteriggioni sono citati solo come confini e compresi solo in parte.",
-  "fonte_tipo": "solo AIS"
+  "fonte_tipo": "ufficiale"
  },
  "Chianti": {
   "esito": "da interpretare",
@@ -923,8 +923,8 @@
    "Venticano"
   ],
   "parziali": "intero territorio",
-  "fonte": "copia del disciplinare (quattrocalici.it), ultima modifica in elenco DM 07.03.2014",
-  "fonte_tipo": "solo copia non ufficiale"
+  "fonte": "pubblicazione della Regione Campania (Assessorato Agricoltura, Se.SIRCA) con l'art. 3: stessi 17 comuni; prima: copia del disciplinare (quattrocalici.it), ultima modifica in elenco DM 07.03.2014",
+  "fonte_tipo": "ufficiale"
  },
  "Aglianico del Taburno": {
   "esito": "ok",
