@@ -234,7 +234,7 @@ def zone_docg(nome_reg, regcode):
     out = []
     for nome in CAT.get(nome_reg, []):
         v = VER.get(nome)
-        if not v or v.get("esito") != "ok":
+        if not v or v.get("esito") not in ("ok", "approssimata"):
             continue
         out.append((nome, v["comuni"], v.get("parziali", []), v["fonte"], v.get("nota")))
     return out
@@ -242,6 +242,18 @@ def zone_docg(nome_reg, regcode):
 
 def non_disegnabili(nomi):
     return [n for n in nomi if VER.get(n, {}).get("esito") == "non disegnabile"]
+
+
+def approssimate(nomi):
+    return [n for n in nomi if VER.get(n, {}).get("esito") == "approssimata"]
+
+
+def frase_appr(ap):
+    if not ap:
+        return ""
+    if len(ap) == 1:
+        return " La zona della DOCG " + ap[0] + " è disegnata in modo approssimato, con il bordo tratteggiato: il disciplinare la descrive con una linea di confine (strade, fiumi, quote) e la mappa colora per intero i comuni che tocca."
+    return " Le zone delle DOCG " + ", ".join(ap[:-1]) + " e " + ap[-1] + " sono disegnate in modo approssimato, con il bordo tratteggiato: il disciplinare le descrive con una linea di confine (strade, fiumi, quote) e la mappa colora per intero i comuni che toccano."
 
 
 def frase_nd(nd):
@@ -312,7 +324,7 @@ def regione(code):
         g, presi = geometria(cn, code)
         lx, ly = PR.punto(g)
         zone.append({"id": slug(zn), "nome": zn, "tipo": "DOCG", "ancora": slug(zn), "province": sorted({c["p"]["prov_name"] for c in presi}),
-                     "n_comuni": len(presi), "disciplinare": None, "fonte": fonte, "nota": nota, "lx": lx, "ly": ly,
+                     "n_comuni": len(presi), "disciplinare": None, "fonte": fonte, "nota": nota, "appr": VER.get(zn, {}).get("esito") == "approssimata", "lx": lx, "ly": ly,
                      "ar": round(PR.p(g).area), "ha": VER.get(zn, {}).get("ha") or int(round(_tr(laea, g).area / 10000, -2)), "d": PR.path(g, 0.9, 0, 0.3)})
         gem.append((frozenset(c["p"]["name"] for c in presi), g, zone[-1]))
     punti_gemelli(PR, gem)
@@ -333,10 +345,10 @@ def regione(code):
         "regione": nome, "slug": sl, "prep": prep, "titolo": titolo(prep), "viewBox": PR.vb(), "contorno": PR.path(area, 0.5),
         "province": [PR.path(unary_union(v), 0.9) for v in prov.values()], "citta": citta, "zone": zone,
         "altimetria": alt, "fiumi": fiumi, "laghi": laghi, "cime": [],
-        "conteggi": {"docg": len(zone), "doc": 0, "docg_totali": tot, "docg_in_verifica": attesa, "docg_non_disegnabili": len(nd)},
+        "conteggi": {"docg": len(zone), "doc": 0, "docg_totali": tot, "docg_in_verifica": attesa, "docg_non_disegnabili": len(nd), "docg_approssimate": len(approssimate(CAT.get(nome, [])))},
         "approfondimento": appro, "max": 8,
         "intro": "Sulla mappa ci sono le DOCG " + prep + " di cui abbiamo controllato i comuni sull’articolo 3 del disciplinare" +
-                 ("" if attesa == 0 else "; " + ("l’altra arriverà" if attesa == 1 else "le altre " + str(attesa) + " arriveranno") + " dopo la verifica") + "." + frase_nd(nd) + " Le DOC si aggiungeranno più avanti.",
+                 ("" if attesa == 0 else "; " + ("l’altra arriverà" if attesa == 1 else "le altre " + str(attesa) + " arriveranno") + " dopo la verifica") + "." + frase_nd(nd) + frase_appr(approssimate(CAT.get(nome, []))) + " Le DOC si aggiungeranno più avanti.",
         "nota": "Le zone sono disegnate per comuni interi: dove il disciplinare comprende solo una parte di un comune, la mappa colora tutto il comune. Le linee tratteggiate sono i confini delle province. Pianura, collina e montagna seguono la classificazione ISTAT dei comuni.",
         "fonti": "elenchi dei comuni nei disciplinari di produzione (art. 3); confini di comuni e province ISTAT (openpolis/geojson-italy, CC BY 4.0); zone altimetriche dei comuni ISTAT; fiumi e laghi Natural Earth (pubblico dominio).",
     }
@@ -367,7 +379,7 @@ def italia(piemonte):
     for zn, sl, g, presi, fonte, nota in zone:
         lx, ly = PR.punto(g)
         Z.append({"id": slug(zn), "nome": zn, "tipo": "DOCG", "ancora": slug(zn), "regione_slug": sl,
-                  "province": sorted({c["p"]["prov_name"] for c in presi}), "n_comuni": len(presi), "disciplinare": None, "fonte": fonte, "nota": nota,
+                  "province": sorted({c["p"]["prov_name"] for c in presi}), "n_comuni": len(presi), "disciplinare": None, "fonte": fonte, "nota": nota, "appr": VER.get(zn, {}).get("esito") == "approssimata",
                   "lx": lx, "ly": ly, "ar": round(PR.p(g).area, 1), "ha": VER.get(zn, {}).get("ha") or int(round(_tr(laea, g).area / 10000, -2)),
                   "d": PR.path(g, 0.15, 1, 0.01)})
         gem.append((frozenset(c["p"]["name"] for c in presi), g, Z[-1]))
@@ -388,11 +400,11 @@ def italia(piemonte):
         "regione": "Italia", "slug": "italia", "prep": "d’Italia", "titolo": "L’Italia del vino", "soglia": 2.5, "acqua": 3, "viewBox": PR.vb(), "contorno": PR.path(ITA, 0.5),
         "province": [PR.path(g, 0.6) for g in REGG.values()], "citta": citta, "zone": Z,
         "altimetria": alt, "fiumi": fiumi, "laghi": laghi, "cime": [],
-        "conteggi": {"docg": len(Z), "doc": 0, "docg_totali": tot, "docg_in_verifica": attesa, "docg_non_disegnabili": len(nd)},
+        "conteggi": {"docg": len(Z), "doc": 0, "docg_totali": tot, "docg_in_verifica": attesa, "docg_non_disegnabili": len(nd), "docg_approssimate": len(approssimate([n for v in CAT.values() for n in v]))},
         "approfondimento": None, "max": 24,
         "regioni": [{"nome": REG[c][0], "slug": REG[c][1]} for c in sorted(REG)],
         "intro": "Le DOCG italiane di cui abbiamo controllato i comuni sull’articolo 3 del disciplinare: " + str(len(Z)) + " su " + str(tot) +
-                 "." + frase_nd(nd) + ("" if attesa == 0 else " Le altre " + str(attesa) + " compariranno man mano che la verifica va avanti.") +
+                 "." + frase_nd(nd) + frase_appr(approssimate([n for v in CAT.values() for n in v])) + ("" if attesa == 0 else " Le altre " + str(attesa) + " compariranno man mano che la verifica va avanti.") +
                  " Le DOC si aggiungeranno più avanti. Ingrandisci una zona o scegli una regione per vederla da vicino.",
         "nota": "Le zone sono disegnate per comuni interi: dove il disciplinare comprende solo una parte di un comune, la mappa colora tutto il comune. Le linee sottili sono i confini delle regioni. Pianura, collina e montagna seguono la classificazione ISTAT dei comuni.",
         "fonti": "elenchi dei comuni nei disciplinari di produzione (art. 3); confini di comuni e regioni ISTAT (openpolis/geojson-italy, CC BY 4.0); zone altimetriche dei comuni ISTAT; fiumi e laghi Natural Earth (pubblico dominio).",

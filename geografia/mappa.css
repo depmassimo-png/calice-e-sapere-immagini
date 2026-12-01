@@ -65,3 +65,5 @@ html body .geo-regioni{font-family:var(--sans);font-size:.86rem;line-height:1.9;
 html body .geo-regioni span:first-child{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#666666;margin-right:6px}
 html body .geo-regioni a{color:#c41e3a}
 html body .geo-regioni .muted{color:#999999}
+html body .geo-mappa .z.appr{stroke-dasharray:3 2;stroke-opacity:.8;fill-opacity:.07}
+html body .geo-mappa.scelta .z.appr.on{fill-opacity:.35}
