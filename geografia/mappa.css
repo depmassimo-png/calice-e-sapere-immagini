@@ -1,0 +1,56 @@
+/* Calice e Sapere - Geografia del vino. Ogni selettore inizia con "html body" come il tema. */
+html body .geo{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:36px;align-items:start;margin-top:8px}
+html body .geo-mappa{position:relative;border-top:1px solid #111111;padding-top:14px}
+html body .geo-mappa svg{width:100%;height:auto;display:block;max-height:80vh;cursor:grab;user-select:none;-webkit-user-select:none;touch-action:pan-y;background:#ffffff}
+html body .geo-mappa.zoom svg{cursor:grab}
+html body .geo-mappa svg path,html body .geo-mappa svg circle{vector-effect:non-scaling-stroke}
+html body .geo-mappa .reg{fill:#ffffff;stroke:#111111;stroke-width:1.2}
+html body .geo-mappa .alt-pianura{fill:#fbfaf6;stroke:none}
+html body .geo-mappa .alt-collina{fill:#efe7d4;stroke:none}
+html body .geo-mappa .alt-montagna{fill:#dedad3;stroke:none}
+html body .geo-mappa .prov{fill:none;stroke:#9a9a9a;stroke-width:.6;stroke-dasharray:3 2}
+html body .geo-mappa .z{fill:#c41e3a;fill-opacity:.12;stroke:#c41e3a;stroke-opacity:.5;stroke-width:.7;cursor:pointer;transition:fill-opacity .15s}
+html body .geo-mappa .z.doc{fill:#14213d;fill-opacity:.06;stroke:#14213d;stroke-opacity:.35}
+html body .geo-mappa.scelta .z.doc{fill-opacity:.03}
+html body .geo-mappa .z.via{display:none}
+html body .geo-mappa .z:hover{fill-opacity:.3}
+html body .geo-mappa.scelta .z{fill-opacity:.05;stroke-opacity:.2}
+html body .geo-mappa.scelta .z.on{fill-opacity:.5;stroke-opacity:1;stroke-width:1.8}
+html body .geo-mappa .acqua,html body .geo-mappa .cime,html body .geo-mappa .citta,html body .geo-mappa .nomi{pointer-events:none}
+html body .geo-mappa .fiume{fill:none;stroke:#4f7fae;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round}
+html body .geo-mappa .lago{fill:#d4e3f1;stroke:#4f7fae;stroke-width:.8}
+html body .geo-mappa .acqua text{font-family:var(--body);font-style:italic;fill:#2f5f8f;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+html body .geo-mappa .cime path{fill:#555555}
+html body .geo-mappa .cime text{font-family:var(--sans);fill:#444444;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+html body .geo-mappa .citta circle{fill:#111111}
+html body .geo-mappa .citta text{font-family:var(--sans);fill:#555555;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+html body .geo-mappa .nomi text{font-family:var(--sans);font-weight:700;fill:#8d1229;text-anchor:middle;dominant-baseline:middle;paint-order:stroke;stroke:#ffffff;stroke-width:3.5px;stroke-linejoin:round;letter-spacing:.01em}
+html body .geo-mappa .nomi text.doc{fill:#14213d;font-weight:600}
+html body .geo-zoom{position:absolute;top:24px;right:10px;display:flex;flex-direction:column;gap:0;z-index:2}
+html body .geo-zoom button{width:34px;height:34px;font-family:var(--sans);font-size:1.1rem;font-weight:700;line-height:1;background:#ffffff;color:#111111;border:1px solid #111111;margin-top:-1px;cursor:pointer;border-radius:0;padding:0}
+html body .geo-zoom button:hover{background:#111111;color:#ffffff}
+html body .geo-zoom button[data-a=tutto]{font-size:.62rem;letter-spacing:.04em}
+html body .geo-legenda{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0 0;padding:0;list-style:none;font-family:var(--sans);font-size:.78rem;color:#555555}
+html body .geo-legenda li{display:flex;align-items:center;gap:6px}
+html body .geo-legenda i{display:inline-block;width:14px;height:10px;border:1px solid #cccccc}
+html body .geo-legenda i.l-fiume{height:0;border:0;border-top:2px solid #4f7fae}
+html body .geo-legenda i.l-docg{background:rgba(196,30,58,.3);border-color:#c41e3a}
+html body .geo-legenda i.l-doc{background:rgba(20,33,61,.25);border-color:#14213d}
+html body .geo-nota{font-family:var(--sans);font-size:.82rem;color:#666666;margin:10px 0 0}
+html body .geo-lato{border-top:1px solid #111111;padding-top:14px;position:sticky;top:16px}
+html body .geo-filtri{display:flex;gap:0;margin:0 0 18px}
+html body .geo-filtri button{font-family:var(--sans);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;background:#ffffff;color:#111111;border:1px solid #111111;padding:7px 12px;cursor:pointer;margin-right:-1px;border-radius:0}
+html body .geo-filtri button[aria-pressed=true]{background:#111111;color:#ffffff}
+html body .geo-scheda{min-height:150px;margin-bottom:18px}
+html body .geo-scheda .et{font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#c41e3a;margin:0 0 6px}
+html body .geo-scheda h2{font-size:1.55rem;margin:0 0 10px;line-height:1.15}
+html body .geo-scheda p{font-family:var(--sans);font-size:.92rem;color:#555555;margin:0 0 6px}
+html body .geo-scheda a{font-family:var(--sans);font-size:.85rem;color:#111111;display:inline-block;margin:6px 16px 0 0}
+html body .geo-elenco h3{font-family:var(--sans);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:#666666;margin:18px 0 8px;font-weight:600}
+html body .geo-elenco ul{list-style:none;padding:0;margin:0;columns:2;column-gap:18px}
+html body .geo-elenco li{break-inside:avoid;margin:0 0 4px}
+html body .geo-elenco button{font-family:var(--sans);font-size:.86rem;text-align:left;background:none;border:0;padding:2px 0;color:#111111;cursor:pointer;line-height:1.3}
+html body .geo-elenco button:hover,html body .geo-elenco button.on{color:#c41e3a;text-decoration:underline}
+html body .geo-elenco .via{display:none}
+html body .geo-link{margin-top:30px;display:flex;gap:18px;flex-wrap:wrap}
+@media (max-width:900px){html body .geo{grid-template-columns:1fr;gap:20px}html body .geo-lato{position:static}html body .geo-mappa svg{max-height:none}}
