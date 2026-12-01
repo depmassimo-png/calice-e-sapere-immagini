@@ -323,7 +323,7 @@ def regione(code):
         "approfondimento": appro, "max": 8,
         "intro": "Sulla mappa ci sono le DOCG " + prep + " di cui abbiamo controllato i comuni sull’articolo 3 del disciplinare" +
                  ("" if tot == len(zone) else "; le altre " + str(tot - len(zone)) + " arriveranno dopo la verifica") + ". Le DOC si aggiungeranno più avanti.",
-        "nota": "Le zone sono disegnate per comuni interi: dove il disciplinare comprende solo una parte di un comune, la mappa colora tutto il comune, e la superficie indicata è quella di tutti i comuni della zona (non la superficie vitata). Le linee tratteggiate sono i confini delle province. Pianura, collina e montagna seguono la classificazione ISTAT dei comuni.",
+        "nota": "Le zone sono disegnate per comuni interi: dove il disciplinare comprende solo una parte di un comune, la mappa colora tutto il comune. Le linee tratteggiate sono i confini delle province. Pianura, collina e montagna seguono la classificazione ISTAT dei comuni.",
         "fonti": "elenchi dei comuni nei disciplinari di produzione (art. 3); confini di comuni e province ISTAT (openpolis/geojson-italy, CC BY 4.0); zone altimetriche dei comuni ISTAT; fiumi e laghi Natural Earth (pubblico dominio).",
     }
 
@@ -375,7 +375,7 @@ def italia(piemonte):
         "regioni": [{"nome": REG[c][0], "slug": REG[c][1]} for c in sorted(REG)],
         "intro": "Le DOCG italiane di cui abbiamo controllato i comuni sull’articolo 3 del disciplinare: " + str(len(Z)) + " su " + str(tot) +
                  ". Le altre compariranno man mano che la verifica va avanti; le DOC si aggiungeranno più avanti. Ingrandisci una zona o scegli una regione per vederla da vicino.",
-        "nota": "Le zone sono disegnate per comuni interi: dove il disciplinare comprende solo una parte di un comune, la mappa colora tutto il comune, e la superficie indicata è quella di tutti i comuni della zona (non la superficie vitata). Le linee sottili sono i confini delle regioni. Pianura, collina e montagna seguono la classificazione ISTAT dei comuni.",
+        "nota": "Le zone sono disegnate per comuni interi: dove il disciplinare comprende solo una parte di un comune, la mappa colora tutto il comune. Le linee sottili sono i confini delle regioni. Pianura, collina e montagna seguono la classificazione ISTAT dei comuni.",
         "fonti": "elenchi dei comuni nei disciplinari di produzione (art. 3); confini di comuni e regioni ISTAT (openpolis/geojson-italy, CC BY 4.0); zone altimetriche dei comuni ISTAT; fiumi e laghi Natural Earth (pubblico dominio).",
     }
 

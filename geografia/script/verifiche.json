@@ -38,7 +38,7 @@
    "Montalcino"
   ],
   "fonte": "eAmbrosia, documento unico: area amministrativa del Comune di Montalcino",
-  "nota": "La mappa disegna il comune di Montalcino di oggi, che dal 2017 comprende anche l’ex comune di San Giovanni d’Asso: la zona della DOCG è solo il territorio storico di Montalcino (circa 24.300 ettari).",
+  "nota": "La mappa disegna il comune di Montalcino di oggi, che dal 2017 comprende anche l’ex comune di San Giovanni d’Asso: la zona della DOCG è solo il territorio storico di Montalcino.",
   "ha": 24300,
   "fonte_tipo": "ufficiale o mista"
  },
@@ -478,7 +478,7 @@
   ],
   "parziali": "34 comuni interi, 28 in parte (tra cui Venezia, Conegliano, Montebelluna)",
   "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: GUUE C 225/2019, provvedimento 12.07.2019",
-  "nota": "28 dei 62 comuni sono compresi solo in parte, tra cui Venezia: la superficie indicata, che somma i comuni interi, e' molto piu ampia della zona reale.",
+  "nota": "28 dei 62 comuni sono compresi solo in parte, tra cui Venezia: la mappa li colora interi, quindi la zona disegnata è più ampia di quella reale.",
   "fonte_tipo": "solo AIS"
  },
  "Rosazzo": {
@@ -640,7 +640,7 @@
   ],
   "parziali": "interi: Greve, Castellina, Radda, Gaiole; in parte: San Casciano, Barberino Tavarnelle, Castelnuovo Berardenga, Poggibonsi (art. 9 e allegato 3)",
   "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (MASAF); ultima modifica: DM 22.06.2023 (GU 152 del 01.07.2023)",
-  "nota": "Il disciplinare cita Tavarnelle e Barberino Val d'Elsa, dal 2019 uniti in Barberino Tavarnelle. Siena e Monteriggioni sono citati solo come confini. Il Consorzio indica per la zona circa 71.800 ettari: la superficie qui sotto è più ampia perché conta per intero anche i comuni compresi solo in parte.",
+  "nota": "Il disciplinare cita Tavarnelle e Barberino Val d'Elsa, dal 2019 uniti in Barberino Tavarnelle. Siena e Monteriggioni sono citati solo come confini e compresi solo in parte.",
   "fonte_tipo": "solo AIS"
  },
  "Chianti": {
@@ -747,7 +747,7 @@
   "parziali": "interi: Frascati, Grottaferrata, Monte Porzio Catone; in parte: Roma, Montecompatri",
   "fonte": "fascicolo tecnico eAmbrosia (DM 20.09.2011)",
   "fonte_tipo": "ufficiale",
-  "nota": "Roma è compresa solo in piccola parte: la superficie indicata è molto più ampia della zona reale"
+  "nota": "Roma e Monte Compatri sono compresi solo in piccola parte: la mappa li colora interi."
  },
  "Frascati Superiore": {
   "esito": "ok",
@@ -761,7 +761,7 @@
   "parziali": "interi: Frascati, Grottaferrata, Monte Porzio Catone; in parte: Roma, Montecompatri",
   "fonte": "disciplinare (copia AIS) e fascicolo eAmbrosia della stessa zona (Cannellino)",
   "fonte_tipo": "ufficiale o mista",
-  "nota": "Roma è compresa solo in piccola parte: la superficie indicata è molto più ampia della zona reale"
+  "nota": "Roma e Monte Compatri sono compresi solo in piccola parte: la mappa li colora interi."
  },
  "Cesanese del Piglio o Piglio": {
   "esito": "ok",
@@ -1126,6 +1126,6 @@
   "parziali": "Montefalco intero; in parte Bevagna, Gualdo Cattaneo, Castel Ritaldi, Giano dell'Umbria",
   "fonte": "copia del disciplinare sul sito della Regione Umbria; ultima modifica Comunicazione UE C/2023/889 (GUUE 15.11.2023)",
   "fonte_tipo": "ufficiale",
-  "nota": "I quattro comuni in parte sono disegnati interi: la superficie indicata è più ampia della zona reale"
+  "nota": "Bevagna, Gualdo Cattaneo, Castel Ritaldi e Giano dell'Umbria sono compresi solo in parte: la mappa li colora interi."
  }
 }
