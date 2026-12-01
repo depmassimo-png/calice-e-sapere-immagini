@@ -72,3 +72,4 @@ html body .geo-mappa .z.doc{stroke-opacity:.6}
 html body .geo-mappa .z:hover{fill-opacity:.12}
 html body .geo-mappa.scelta .z,html body .geo-mappa.scelta .z.doc{fill-opacity:0;stroke-opacity:.3}
 html body .geo-mappa.scelta .z.on,html body .geo-mappa.scelta .z.appr.on{fill-opacity:.1;stroke-opacity:1;stroke-width:2.2}
+html body .geo-legenda i.l-docg{background:transparent;border:1.5px solid #c41e3a}
