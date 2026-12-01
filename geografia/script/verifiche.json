@@ -113,8 +113,8 @@
    "Lavagno"
   ],
   "parziali": "in tutto o in parte",
-  "fonte": "disciplinare MIPAAF (Ufficio PQAI IV), copia aisitalia.it; ultima modifica in elenco: modifica ordinaria GUUE C/72 del 05.03.2020",
-  "fonte_tipo": "solo AIS"
+  "fonte": "disciplinare MIPAAF (Ufficio PQAI IV), copia aisitalia.it; ultima modifica in elenco: modifica ordinaria GUUE C/72 del 05.03.2020; verifica 1/12/2026: stessi 12 comuni del Recioto di Soave nel fascicolo UE PDO-IT-A0465-AM01",
+  "fonte_tipo": "doppia fonte"
  },
  "Recioto di Soave": {
   "esito": "ok",
@@ -157,8 +157,8 @@
    "Valeggio sul Mincio"
   ],
   "parziali": "in tutto o in parte",
-  "fonte": "disciplinare MIPAAF (Ufficio PQAI IV), copia aisitalia.it; ultima modifica in elenco: DM 07.03.2014; nessuna modifica successiva dell'art. 3 trovata (EUR-Lex/eAmbrosia). Il dataset Candiago ometteva Caprino Veronese e Valeggio sul Mincio",
-  "fonte_tipo": "ufficiale o mista"
+  "fonte": "disciplinare MIPAAF (Ufficio PQAI IV), copia aisitalia.it; ultima modifica in elenco: DM 07.03.2014; nessuna modifica successiva dell'art. 3 trovata (EUR-Lex/eAmbrosia). Il dataset Candiago ometteva Caprino Veronese e Valeggio sul Mincio; verifica 1/12/2026: specifica tecnica del Consorzio Bardolino (registrazione in Messico): stessi 16 comuni della DOC Bardolino",
+  "fonte_tipo": "doppia fonte"
  },
  "Recioto di Gambellara": {
   "esito": "ok",
@@ -169,8 +169,8 @@
    "Montorso Vicentino"
   ],
   "parziali": "zona delimitata da una linea: comuni in parte",
-  "fonte": "disciplinare MIPAAF (Ufficio PQAI IV), copia aisitalia.it; ultima modifica in elenco: DM 07.03.2014; nessuna modifica successiva trovata",
-  "fonte_tipo": "solo AIS"
+  "fonte": "disciplinare MIPAAF (Ufficio PQAI IV), copia aisitalia.it; ultima modifica in elenco: DM 07.03.2014; nessuna modifica successiva trovata; verifica 1/12/2026: stessi 4 comuni della DOC Gambellara",
+  "fonte_tipo": "doppia fonte"
  },
  "Conegliano Valdobbiadene Prosecco": {
   "esito": "ok",
@@ -219,9 +219,9 @@
    "Volpago del Montello"
   ],
   "parziali": "interi: Castelcucco, Cornuda, Monfumo; gli altri in parte",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (MASAF, Ufficio PQA 1); ultime modifiche: Reg. UE 2023/1412 e DM 09.09.2024 (art. 8, non tocca la zona). Solo zona A: la zona B (Pinot e Chardonnay per la pratica tradizionale) non e' la zona della DOCG; il dataset Candiago la includeva",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (MASAF, Ufficio PQA 1); ultime modifiche: Reg. UE 2023/1412 e DM 09.09.2024 (art. 8, non tocca la zona). Solo zona A: la zona B (Pinot e Chardonnay per la pratica tradizionale) non e' la zona della DOCG; il dataset Candiago la includeva; verifica 1/12/2026: disciplinari pubblicati dal Consorzio Asolo Montello (2020 e 2023): stessi comuni",
   "nota": "Crespano del Grappa e Paderno del Grappa, citati nel disciplinare, dal 2019 formano il comune di Pieve del Grappa",
-  "fonte_tipo": "solo AIS"
+  "fonte_tipo": "doppia fonte"
  },
  "Montello": {
   "esito": "ok",
@@ -247,9 +247,9 @@
    "Volpago del Montello"
   ],
   "parziali": "interi: Castelcucco, Cornuda, Monfumo; gli altri in parte",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica in elenco: DM 07.03.2014; nessuna modifica successiva trovata",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica in elenco: DM 07.03.2014; nessuna modifica successiva trovata; verifica 1/12/2026: disciplinari pubblicati dal Consorzio Asolo Montello (2020 e 2023): stessi comuni",
   "nota": "Crespano del Grappa e Paderno del Grappa, citati nel disciplinare, dal 2019 formano il comune di Pieve del Grappa",
-  "fonte_tipo": "solo AIS"
+  "fonte_tipo": "doppia fonte"
  },
  "Lison": {
   "esito": "ok",
@@ -275,9 +275,9 @@
    "Sesto al Reghena"
   ],
   "parziali": "in parte: Caorle, Concordia Sagittaria, Portogruaro, San Michele al Tagliamento, Santo Stino di Livenza, Azzano Decimo, Morsano al Tagliamento, Sesto al Reghena; Motta di Livenza indicata in parte nell'elenco ma intera nella descrizione dei confini",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: provvedimento 19.07.2018 (GUUE C 225/2019). Zona a cavallo di Veneto (VE, TV) e Friuli Venezia Giulia (PN)",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: provvedimento 19.07.2018 (GUUE C 225/2019). Zona a cavallo di Veneto (VE, TV) e Friuli Venezia Giulia (PN); verifica 1/12/2026: stessi 19 comuni del fascicolo UE della DOC Lison-Pramaggiore (PDO-IT-A0459-AM01), zona dichiarata identica",
   "nota": "Zona tra Veneto e Friuli Venezia Giulia",
-  "fonte_tipo": "solo AIS"
+  "fonte_tipo": "doppia fonte"
  },
  "Amarone della Valpolicella": {
   "esito": "ok",
@@ -303,9 +303,9 @@
    "Montecchia di Crosara"
   ],
   "parziali": "in tutto o in parte (Verona solo nella parte collinare a nord)",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (MASAF, DGPQA Uff. PQA 4); ultima modifica: DM 03.08.2023, GU 191 del 17.08.2023. Per il 2026 e' in corso una proposta di modifica (BUR Veneto) che non risulta approvata",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (MASAF, DGPQA Uff. PQA 4); ultima modifica: DM 03.08.2023, GU 191 del 17.08.2023. Per il 2026 e' in corso una proposta di modifica (BUR Veneto) che non risulta approvata; verifica 1/12/2026: disciplinare pubblicato dal Consorzio Valpolicella: stessi 19 comuni",
   "nota": "Il disciplinare scrive Marano, Negrar, S. Ambrogio, Mezzane: qui con i nomi ISTAT attuali",
-  "fonte_tipo": "solo AIS"
+  "fonte_tipo": "doppia fonte"
  },
  "Recioto della Valpolicella": {
   "esito": "ok",
@@ -331,9 +331,9 @@
    "Montecchia di Crosara"
   ],
   "parziali": "in tutto o in parte (Verona solo nella parte collinare a nord)",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (MASAF, DGPQA Uff. PQA 4); ultima modifica: DM 03.08.2023, GU 191 del 17.08.2023. Per il 2026 e' in corso una proposta di modifica (BUR Veneto) che non risulta approvata",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (MASAF, DGPQA Uff. PQA 4); ultima modifica: DM 03.08.2023, GU 191 del 17.08.2023. Per il 2026 e' in corso una proposta di modifica (BUR Veneto) che non risulta approvata; verifica 1/12/2026: disciplinare pubblicato dal Consorzio Valpolicella: stessi 19 comuni",
   "nota": "Il disciplinare scrive Marano, Negrar, S. Ambrogio, Mezzane: qui con i nomi ISTAT attuali",
-  "fonte_tipo": "solo AIS"
+  "fonte_tipo": "doppia fonte"
  },
  "Bagnoli Friularo": {
   "esito": "ok",
@@ -477,9 +477,9 @@
    "Torre di Mosto"
   ],
   "parziali": "34 comuni interi, 28 in parte (tra cui Venezia, Conegliano, Montebelluna)",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: GUUE C 225/2019, provvedimento 12.07.2019",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: GUUE C 225/2019, provvedimento 12.07.2019; verifica 1/12/2026: stessi comuni della DOC Piave (disciplinare) e di fonti enciclopediche",
   "nota": "28 dei 62 comuni sono compresi solo in parte, tra cui Venezia: la mappa li colora interi, quindi la zona disegnata è più ampia di quella reale.",
-  "fonte_tipo": "solo AIS"
+  "fonte_tipo": "doppia fonte"
  },
  "Rosazzo": {
   "esito": "ok",
@@ -489,8 +489,8 @@
    "Corno di Rosazzo"
   ],
   "parziali": "tutti in parte: l'art. 3 traccia un perimetro; l'art. 9 dice che l'area sta a cavallo tra Manzano e San Giovanni al Natisone, con una piccolissima propaggine in Corno di Rosazzo",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014. Premariacco e' citato solo come confine",
-  "fonte_tipo": "solo AIS"
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014. Premariacco e' citato solo come confine; verifica 1/12/2026: Manzano, San Giovanni al Natisone, Corno di Rosazzo anche per Gambero Rosso e sito turistico di Cividale",
+  "fonte_tipo": "doppia fonte"
  },
  "Ramandolo": {
   "esito": "ok",
@@ -577,8 +577,8 @@
    "Campiglia Marittima"
   ],
   "parziali": "interi: Suvereto, Sassetta, Monteverdi Marittimo; in parte: Piombino, San Vincenzo, Campiglia Marittima",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014; nessuna modifica successiva trovata",
-  "fonte_tipo": "solo AIS"
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014; nessuna modifica successiva trovata; verifica 1/12/2026: disciplinare pubblicato dalla Camera di Commercio Maremma e Tirreno (struttura di controllo): stessi comuni",
+  "fonte_tipo": "ufficiale"
  },
  "Morellino di Scansano": {
   "esito": "ok",
@@ -592,8 +592,8 @@
    "Roccalbegna"
   ],
   "parziali": "Scansano intero, gli altri in parte",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 02.03.2021 (GU 68 del 19.03.2021, GUUE C 248 del 25.06.2021)",
-  "fonte_tipo": "solo AIS"
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 02.03.2021 (GU 68 del 19.03.2021, GUUE C 248 del 25.06.2021); verifica 1/12/2026: disciplinare pubblicato dal Consorzio Morellino e scheda di Toscana Promozione: stessi 7 comuni",
+  "fonte_tipo": "doppia fonte"
  },
  "Montecucco Sangiovese": {
   "esito": "ok",
@@ -622,9 +622,9 @@
    "Rio"
   ],
   "parziali": "intero territorio amministrativo dei comuni dell'isola d'Elba",
-  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014; nessuna modifica successiva trovata",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014; nessuna modifica successiva trovata; verifica 1/12/2026: disciplinare pubblicato dalla Camera di Commercio Maremma e Tirreno (struttura di controllo): comuni dell'isola d'Elba",
   "nota": "Il disciplinare dice 'i comuni dell'isola d'Elba' senza elencarli: sono i 7 comuni di oggi (Rio nasce nel 2018 dalla fusione di Rio Marina e Rio nell'Elba)",
-  "fonte_tipo": "solo AIS"
+  "fonte_tipo": "ufficiale"
  },
  "Chianti Classico": {
   "esito": "ok",
@@ -731,8 +731,8 @@
    "Torricella Verzate"
   ],
   "parziali": "27 interi, 15 in parte",
-  "fonte": "copia AIS del disciplinare MASAF (ultima modifica in elenco DM 07.03.2014)",
-  "fonte_tipo": "solo AIS",
+  "fonte": "copia AIS del disciplinare MASAF (ultima modifica in elenco DM 07.03.2014); verifica 1/12/2026: stessi 27+15 comuni della fascia collinare nel fascicolo UE della DOC Bonarda dell'Oltrepò Pavese (PDO-IT-A0973-AM01)",
+  "fonte_tipo": "doppia fonte",
   "nota": "Canevino e Ruino dal 2019 fanno parte di Colli Verdi, che comprende anche Valverde (fuori zona): la mappa colora tutto Colli Verdi"
  },
  "Cannellino di Frascati": {
@@ -773,8 +773,8 @@
    "Paliano"
   ],
   "parziali": "interi: Piglio, Serrone; in parte: Acuto, Anagni, Paliano",
-  "fonte": "copia AIS del disciplinare MASAF",
-  "fonte_tipo": "solo AIS"
+  "fonte": "copia AIS del disciplinare MASAF; verifica 1/12/2026: stessi 5 comuni (Piglio e Serrone interi) in più fonti indipendenti",
+  "fonte_tipo": "doppia fonte"
  },
  "Casauria": {
   "esito": "ok",
@@ -838,8 +838,8 @@
    "Tortoreto"
   ],
   "parziali": "non specificato",
-  "fonte": "copia AIS del disciplinare MASAF (MASAF, ultima modifica Reg. UE 2023/2171)",
-  "fonte_tipo": "solo AIS",
+  "fonte": "copia AIS del disciplinare MASAF (MASAF, ultima modifica Reg. UE 2023/2171); verifica 1/12/2026: elenco confermato da fonti enciclopediche; attenzione: il Consorzio (Forbes 2023) parla di 33 comuni, il disciplinare ne elenca 31 e dice 30",
+  "fonte_tipo": "doppia fonte",
   "nota": "Il disciplinare dice 30 comuni ma ne elenca 31 e scrive 'Celino' per Cellino Attanasio"
  },
  "Terre Tollesi o Tullum": {
@@ -848,8 +848,8 @@
    "Tollo"
   ],
   "parziali": "intero territorio",
-  "fonte": "copia AIS del disciplinare MASAF (DOCG dal 2019, GU 155 del 04.07.2019; Reg. UE 2021/2319)",
-  "fonte_tipo": "solo AIS"
+  "fonte": "copia AIS del disciplinare MASAF (DOCG dal 2019, GU 155 del 04.07.2019; Reg. UE 2021/2319); verifica 1/12/2026: Bollettino della Regione Abruzzo 2017 (istanza DOCG): zona nel comune di Tollo",
+  "fonte_tipo": "doppia fonte"
  },
  "Greco di Tufo": {
   "esito": "ok",
@@ -961,8 +961,8 @@
    "Toritto"
   ],
   "parziali": "Minervino Murge intero, gli altri in parte",
-  "fonte": "copia AIS del disciplinare MASAF",
-  "fonte_tipo": "solo AIS",
+  "fonte": "copia AIS del disciplinare MASAF; verifica 1/12/2026: stessi comuni (Minervino intero, 8 in parte, isola D'Ameli di Binetto) in fonti indipendenti",
+  "fonte_tipo": "doppia fonte",
   "nota": "La zona comprende anche l'isola amministrativa D'Ameli del comune di Binetto, non disegnata: la mappa colora solo comuni interi"
  },
  "Castel del Monte Nero di Troia Riserva": {
@@ -979,8 +979,8 @@
    "Toritto"
   ],
   "parziali": "Minervino Murge intero, gli altri in parte",
-  "fonte": "copia AIS del disciplinare MASAF",
-  "fonte_tipo": "solo AIS",
+  "fonte": "copia AIS del disciplinare MASAF; verifica 1/12/2026: stessi comuni (Minervino intero, 8 in parte, isola D'Ameli di Binetto) in fonti indipendenti",
+  "fonte_tipo": "doppia fonte",
   "nota": "La zona comprende anche l'isola amministrativa D'Ameli del comune di Binetto, non disegnata: la mappa colora solo comuni interi"
  },
  "Castel del Monte Rosso Riserva": {
@@ -997,8 +997,8 @@
    "Toritto"
   ],
   "parziali": "Minervino Murge intero, gli altri in parte",
-  "fonte": "copia AIS del disciplinare MASAF",
-  "fonte_tipo": "solo AIS",
+  "fonte": "copia AIS del disciplinare MASAF; verifica 1/12/2026: stessi comuni (Minervino intero, 8 in parte, isola D'Ameli di Binetto) in fonti indipendenti",
+  "fonte_tipo": "doppia fonte",
   "nota": "La zona comprende anche l'isola amministrativa D'Ameli del comune di Binetto, non disegnata: la mappa colora solo comuni interi"
  },
  "Primitivo di Manduria Dolce Naturale": {
@@ -1024,8 +1024,8 @@
    "Torre Santa Susanna"
   ],
   "parziali": "tutto o parte",
-  "fonte": "copia AIS del disciplinare MASAF (ultima modifica DM 07.03.2014)",
-  "fonte_tipo": "solo AIS",
+  "fonte": "copia AIS del disciplinare MASAF (ultima modifica DM 07.03.2014); verifica 1/12/2026: stessi comuni, Talsano e isole di Taranto in fonti indipendenti",
+  "fonte_tipo": "doppia fonte",
   "nota": "La zona comprende anche la frazione Talsano e alcune isole amministrative del comune di Taranto, non disegnate per non colorare tutta Taranto"
  },
  "Aglianico del Vulture Superiore": {
@@ -1111,8 +1111,8 @@
    "Viddalba"
   ],
   "parziali": "non specificato",
-  "fonte": "copia del disciplinare (spaghettitaliani.it), ultima modifica DM 07.03.2014",
-  "fonte_tipo": "solo copia non ufficiale"
+  "fonte": "copia del disciplinare (spaghettitaliani.it), ultima modifica DM 07.03.2014; verifica 1/12/2026: stessi 23 comuni anche in Infoagro (21 in provincia di Sassari, Budoni e San Teodoro); il disciplinare è pubblicato dalla Camera di Commercio di Sassari, struttura di controllo",
+  "fonte_tipo": "doppia fonte"
  },
  "Montefalco Sagrantino": {
   "esito": "ok",
