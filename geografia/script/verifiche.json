@@ -459,5 +459,162 @@
   "parziali": "34 comuni interi, 28 in parte (tra cui Venezia, Conegliano, Montebelluna)",
   "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: GUUE C 225/2019, provvedimento 12.07.2019",
   "nota": "28 dei 62 comuni sono compresi solo in parte, tra cui Venezia: la superficie indicata, che somma i comuni interi, e' molto piu ampia della zona reale."
+ },
+ "Rosazzo": {
+  "esito": "ok",
+  "comuni": [
+   "Manzano",
+   "San Giovanni al Natisone",
+   "Corno di Rosazzo"
+  ],
+  "parziali": "tutti in parte: l'art. 3 traccia un perimetro; l'art. 9 dice che l'area sta a cavallo tra Manzano e San Giovanni al Natisone, con una piccolissima propaggine in Corno di Rosazzo",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014. Premariacco e' citato solo come confine"
+ },
+ "Ramandolo": {
+  "esito": "ok",
+  "comuni": [
+   "Nimis",
+   "Tarcento"
+  ],
+  "parziali": "in parte: l'art. 3 traccia una linea, l'art. 9 colloca la zona nei comuni di Nimis e Tarcento",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (MASAF, Ufficio PQA I); testo aggiornato al DM 22.07.2024 (GU 177 del 30.07.2024, GUUE C/2024/6843)"
+ },
+ "Colli Orientali del Friuli Picolit": {
+  "esito": "da interpretare",
+  "nota": "art. 3 descrive una linea che attraversa Tarcento, Nimis, Tricesimo, Cividale, Manzano, Torreano: i comuni compresi tra questi riferimenti non sono elencati",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica DM 07.03.2014"
+ },
+ "Romagna Albana": {
+  "esito": "ok",
+  "comuni": [
+   "Castrocaro Terme e Terra del Sole",
+   "Forlì",
+   "Forlimpopoli",
+   "Meldola",
+   "Bertinoro",
+   "Cesena",
+   "Montiano",
+   "Roncofreddo",
+   "Savignano sul Rubicone",
+   "Longiano",
+   "Castel Bolognese",
+   "Riolo Terme",
+   "Faenza",
+   "Casola Valsenio",
+   "Brisighella",
+   "Borgo Tossignano",
+   "Casalfiumanese",
+   "Castel San Pietro Terme",
+   "Dozza",
+   "Fontanelice",
+   "Imola",
+   "Ozzano dell'Emilia"
+  ],
+  "parziali": "in tutto o in parte; con limite a valle: Forlì, Forlimpopoli, Cesena, Savignano sul Rubicone, Castel Bolognese, Faenza, Imola, Ozzano",
+  "fonte": "disciplinare MIPAAF/MASAF, copia Regione Emilia-Romagna (Ufficio PQAI IV); ultima modifica: DM 20.03.2018 e GUUE C 225/2019; nessuna modifica successiva trovata"
+ },
+ "Colli Bolognesi Pignoletto": {
+  "esito": "ok",
+  "comuni": [
+   "Monte San Pietro",
+   "Sasso Marconi",
+   "Marzabotto",
+   "Pianoro",
+   "Bologna",
+   "Casalecchio di Reno",
+   "Monterenzio",
+   "San Lazzaro di Savena",
+   "Valsamoggia",
+   "Zola Predosa",
+   "Savignano sul Panaro"
+  ],
+  "parziali": "interi: Monte San Pietro, Sasso Marconi, Marzabotto, Pianoro; gli altri in parte",
+  "fonte": "disciplinare MIPAAF/MASAF, copia Regione Emilia-Romagna (MASAF, Ufficio PQAI 4); ultima modifica: Reg. UE di esecuzione 2023/445 (GUUE L 65 del 02.03.2023)"
+ },
+ "Carmignano": {
+  "esito": "ok",
+  "comuni": [
+   "Carmignano",
+   "Poggio a Caiano"
+  ],
+  "parziali": "solo i terreni collinari",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014; nessuna modifica successiva trovata"
+ },
+ "Val di Cornia Rosso": {
+  "esito": "ok",
+  "comuni": [
+   "Suvereto",
+   "Sassetta",
+   "Monteverdi Marittimo",
+   "Piombino",
+   "San Vincenzo",
+   "Campiglia Marittima"
+  ],
+  "parziali": "interi: Suvereto, Sassetta, Monteverdi Marittimo; in parte: Piombino, San Vincenzo, Campiglia Marittima",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014; nessuna modifica successiva trovata"
+ },
+ "Morellino di Scansano": {
+  "esito": "ok",
+  "comuni": [
+   "Scansano",
+   "Manciano",
+   "Magliano in Toscana",
+   "Grosseto",
+   "Campagnatico",
+   "Semproniano",
+   "Roccalbegna"
+  ],
+  "parziali": "Scansano intero, gli altri in parte",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 02.03.2021 (GU 68 del 19.03.2021, GUUE C 248 del 25.06.2021)"
+ },
+ "Montecucco Sangiovese": {
+  "esito": "ok",
+  "comuni": [
+   "Cinigiano",
+   "Civitella Paganico",
+   "Campagnatico",
+   "Castel del Piano",
+   "Roccalbegna",
+   "Arcidosso",
+   "Seggiano"
+  ],
+  "parziali": "tutto o parte del territorio comunale (art. 9)",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV), ultima modifica nel testo AIS: GUUE C 225/2019; poi modifica ordinaria PDO-IT-A1246-AM03 (EUR-Lex C/2025/605) che non tocca l'art. 3: il documento unico elenca gli stessi comuni"
+ },
+ "Elba Aleatico Passito": {
+  "esito": "ok",
+  "comuni": [
+   "Portoferraio",
+   "Campo nell'Elba",
+   "Capoliveri",
+   "Marciana",
+   "Marciana Marina",
+   "Porto Azzurro",
+   "Rio"
+  ],
+  "parziali": "intero territorio amministrativo dei comuni dell'isola d'Elba",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (Ufficio PQAI IV); ultima modifica: DM 07.03.2014; nessuna modifica successiva trovata",
+  "nota": "Il disciplinare dice 'i comuni dell'isola d'Elba' senza elencarli: sono i 7 comuni di oggi (Rio nasce nel 2018 dalla fusione di Rio Marina e Rio nell'Elba)"
+ },
+ "Chianti Classico": {
+  "esito": "ok",
+  "comuni": [
+   "Greve in Chianti",
+   "Castellina in Chianti",
+   "Radda in Chianti",
+   "Gaiole in Chianti",
+   "San Casciano in Val di Pesa",
+   "Barberino Tavarnelle",
+   "Castelnuovo Berardenga",
+   "Poggibonsi"
+  ],
+  "parziali": "interi: Greve, Castellina, Radda, Gaiole; in parte: San Casciano, Barberino Tavarnelle, Castelnuovo Berardenga, Poggibonsi (art. 9 e allegato 3)",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (MASAF); ultima modifica: DM 22.06.2023 (GU 152 del 01.07.2023)",
+  "nota": "Il disciplinare cita Tavarnelle e Barberino Val d'Elsa, dal 2019 uniti in Barberino Tavarnelle. Siena e Monteriggioni sono citati solo come confini. Il Consorzio indica per la zona circa 71.800 ettari: la superficie qui sotto è più ampia perché conta per intero anche i comuni compresi solo in parte."
+ },
+ "Chianti": {
+  "esito": "da interpretare",
+  "nota": "art. 3 rinvia ai decreti del 1932 e 1967: confini per strade, fiumi e quote, senza elenco di comuni",
+  "fonte": "disciplinare MIPAAF/MASAF, copia aisitalia.it (MASAF, PQA I); ultima modifica: Reg. UE 17.10.2024"
  }
 }
