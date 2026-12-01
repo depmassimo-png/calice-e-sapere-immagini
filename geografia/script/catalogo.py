@@ -1,0 +1,18 @@
+CAT = {
+"Piemonte": ["Alta Langa","Asti e Moscato d’Asti","Barbaresco","Barbera d’Asti","Barbera del Monferrato Superiore","Barolo","Brachetto d’Acqui o Acqui","Canelli","Dogliani","Dolcetto di Diano d’Alba o Diano d’Alba","Dolcetto di Ovada Superiore o Ovada","Erbaluce di Caluso o Caluso","Gattinara","Gavi o Cortese di Gavi","Ghemme","Nizza","Roero","Ruchè di Castagnole Monferrato","Terre Alfieri"],
+"Lombardia": ["Franciacorta","Oltrepò Pavese Metodo Classico","Scanzo o Moscato di Scanzo","Sforzato di Valtellina o Sfursat di Valtellina","Valtellina Superiore"],
+"Veneto": ["Amarone della Valpolicella","Asolo Prosecco","Bagnoli Friularo","Bardolino Superiore","Colli di Conegliano","Colli Euganei Fior d'Arancio","Conegliano Valdobbiadene Prosecco","Lison","Montello","Piave Malanotte","Recioto della Valpolicella","Recioto di Gambellara","Recioto di Soave","Soave Superiore"],
+"Friuli Venezia Giulia": ["Colli Orientali del Friuli Picolit","Lison","Ramandolo","Rosazzo"],
+"Emilia-Romagna": ["Colli Bolognesi Pignoletto","Romagna Albana"],
+"Toscana": ["Brunello di Montalcino","Carmignano","Chianti","Chianti Classico","Elba Aleatico Passito","Montecucco Sangiovese","Morellino di Scansano","Suvereto","Val di Cornia Rosso","Vernaccia di San Gimignano","Vino Nobile di Montepulciano"],
+"Umbria": ["Montefalco Sagrantino","Torgiano Rosso Riserva"],
+"Marche": ["Castelli di Jesi Verdicchio Riserva","Cònero","Offida","Verdicchio di Matelica Riserva","Vernaccia di Serrapetrona"],
+"Lazio": ["Cannellino di Frascati","Cesanese del Piglio o Piglio","Frascati Superiore"],
+"Abruzzo": ["Casauria","Colline Teramane Montepulciano d’Abruzzo","Terre Tollesi o Tullum"],
+"Campania": ["Aglianico del Taburno","Fiano di Avellino","Greco di Tufo","Taurasi"],
+"Puglia": ["Castel del Monte Bombino Nero","Castel del Monte Nero di Troia Riserva","Castel del Monte Rosso Riserva","Primitivo di Manduria Dolce Naturale"],
+"Basilicata": ["Aglianico del Vulture Superiore"],
+"Calabria": ["Cirò Classico"],
+"Sicilia": ["Cerasuolo di Vittoria"],
+"Sardegna": ["Vermentino di Gallura"],
+}

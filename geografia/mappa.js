@@ -13,7 +13,9 @@
   var vb = base.slice();
   var vista = "DOCG";
   var scelta = null;
-  var MAX = 8;
+  var MAX = +M.getAttribute("data-max") || 8;
+  var SOGLIA = +M.getAttribute("data-soglia") || 1.5;
+  var ACQUA = +M.getAttribute("data-acqua") || 1;
 
   function tutti(s, el) { return Array.prototype.slice.call((el || document).querySelectorAll(s)); }
   function scala() { return base[2] / vb[2]; }
@@ -43,6 +45,7 @@
     M.classList.toggle("zoom", s > 1.05);
     svg.style.touchAction = s > 1.05 ? "none" : "pan-y";
     tutti(".citta text, .acqua text, .cime text", svg).forEach(function (t) { t.setAttribute("font-size", (13 * u).toFixed(2)); t.style.strokeWidth = (3 * u).toFixed(2); });
+    tutti(".acqua text", svg).forEach(function (t) { t.style.display = s >= ACQUA ? "" : "none"; });
     tutti(".citta circle", svg).forEach(function (c) { c.setAttribute("r", (3.2 * u).toFixed(2)); });
     tutti(".cime path", svg).forEach(function (p) {
       var x = +p.getAttribute("data-x"), y = +p.getAttribute("data-y"), r = 4 * u;
@@ -69,7 +72,7 @@
     ordine.forEach(function (t) {
       var id = t.getAttribute("data-z");
       var z = D[id];
-      var soglia = z.t === "DOCG" ? 1.5 : 2.6;
+      var soglia = z.t === "DOCG" ? SOGLIA : 2.6;
       var visibileFiltro = vista === "tutte" || z.t === vista;
       var x = +t.getAttribute("x"), y = +t.getAttribute("y");
       var dentro = x > vb[0] && x < vb[0] + vb[2] && y > vb[1] && y < vb[1] + vb[3];
@@ -192,8 +195,10 @@
     });
     tutti(".geo-elenco button").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-z") === id); });
     var h = "<p class=\"et\">" + z.t + "</p><h2>" + z.n + "</h2><p>Provincia" + (z.p.length > 1 ? "e" : "") + " di " + z.p.join(", ") + "</p><p>" + z.c + (z.c === 1 ? " comune" : " comuni") + " nella zona di produzione</p><p>Superficie dei comuni della zona: " + z.h.toLocaleString("it-IT") + " ettari</p>";
+    if (z.o) h += "<p class=\"geo-verifica\">" + z.o + "</p>";
     if (z.t === "DOC") h += "<p class=\"geo-verifica\">Zona in corso di verifica sul disciplinare.</p>";
-    if (z.a) h += "<a href=\"/docg/" + S + "#" + z.a + "\">La scheda della DOCG</a>";
+    if (z.r) h += "<a href=\"/geografia-del-vino/" + z.r + "\">La mappa della regione</a>";
+    if (z.a) h += "<a href=\"/docg/" + (z.r || S) + "#" + z.a + "\">La scheda della DOCG</a>";
     if (z.l) h += "<a href=\"" + z.l + "\" rel=\"noopener\" target=\"_blank\">Il disciplinare</a>";
     K.innerHTML = h;
     if (sel) inquadra(sel);

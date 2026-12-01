@@ -1,0 +1,92 @@
+{
+ "Franciacorta": {
+  "esito": "ok",
+  "comuni": [
+   "Paratico",
+   "Capriolo",
+   "Adro",
+   "Erbusco",
+   "Corte Franca",
+   "Iseo",
+   "Ome",
+   "Monticelli Brusati",
+   "Rodengo Saiano",
+   "Paderno Franciacorta",
+   "Passirano",
+   "Provaglio d'Iseo",
+   "Cellatica",
+   "Gussago",
+   "Cologne",
+   "Coccaglio",
+   "Rovato",
+   "Cazzago San Martino",
+   "Brescia"
+  ],
+  "parziali": [
+   "Cologne",
+   "Coccaglio",
+   "Rovato",
+   "Cazzago San Martino",
+   "Brescia"
+  ],
+  "fonte": "GU n. 3 del 4-1-2017 (testo art. 3 invariato), copia unionalimentari.com"
+ },
+ "Brunello di Montalcino": {
+  "esito": "ok",
+  "comuni": [
+   "Montalcino"
+  ],
+  "fonte": "eAmbrosia, documento unico: area amministrativa del Comune di Montalcino",
+  "nota": "La mappa disegna il comune di Montalcino di oggi, che dal 2017 comprende anche l’ex comune di San Giovanni d’Asso: la zona della DOCG è solo il territorio storico di Montalcino (circa 24.300 ettari).",
+  "ha": 24300
+ },
+ "Vino Nobile di Montepulciano": {
+  "esito": "ok",
+  "comuni": [
+   "Montepulciano"
+  ],
+  "parziali": [
+   "Montepulciano"
+  ],
+  "fonte": "disciplinare 2025 e Consorzio: parte del territorio del comune di Montepulciano (250-600 m, esclusa la Valdichiana)",
+  "nota": "La zona è solo una parte del comune: i terreni tra 250 e 600 metri, esclusa la pianura della Valdichiana."
+ },
+ "Vernaccia di San Gimignano": {
+  "esito": "ok",
+  "comuni": [
+   "San Gimignano"
+  ],
+  "fonte": "disciplinare (MIPAAF, copia AIS) e documento unico EUR-Lex C/2025/1146: terreni collinari del comune di San Gimignano"
+ },
+ "Scanzo o Moscato di Scanzo": {
+  "esito": "ok",
+  "comuni": [
+   "Scanzorosciate"
+  ],
+  "fonte": "Regione Lombardia (buonalombardia): territorio collinare del comune di Scanzorosciate"
+ },
+ "Torgiano Rosso Riserva": {
+  "esito": "ok",
+  "comuni": [
+   "Torgiano"
+  ],
+  "fonte": "disciplinare MASAF (GUUE C 08.11.2023): territorio amministrativo del Comune di Torgiano"
+ },
+ "Suvereto": {
+  "esito": "ok",
+  "comuni": [
+   "Suvereto"
+  ],
+  "fonte": "disciplinare, Camera di commercio Maremma e Tirreno; documento unico eAmbrosia"
+ },
+ "Sforzato di Valtellina o Sfursat di Valtellina": {
+  "esito": "da interpretare",
+  "nota": "art. 3 descrive i versanti in destra Adda da Ardenno a Tirano inclusi, piu Albosaggia, Piateda, Ponte in Valtellina e la frazione Stazzona di Villa di Tirano: i comuni intermedi non sono nominati",
+  "fonte": "GU n. 106 del 9-5-2017"
+ },
+ "Valtellina Superiore": {
+  "esito": "da controllare",
+  "nota": "art. 3 zona generale: Buglio, Berbenno, Postalesio, Castione Andevenno, Sondrio, Montagna, Tresivio, Poggiridenti, Chiuro, Teglio, Bianzone, Villa di Tirano, Tirano; il dataset ha anche Ardenno, Caiolo e Ponte in Valtellina",
+  "fonte": "GU (proposta di modifica), copia unionalimentari.com"
+ }
+}

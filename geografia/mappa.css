@@ -61,3 +61,7 @@ html body .geo-mappa .nomi tspan.ha{font-weight:500;fill:#555555}
 
 html body .geo-scheda .geo-verifica{font-style:italic;color:#666666}
 html body .geo-elenco h3 small{font-weight:400;font-size:.75em;color:#666666;margin-left:.4em}
+html body .geo-regioni{font-family:var(--sans);font-size:.86rem;line-height:1.9;margin:14px 0 0;color:#555555}
+html body .geo-regioni span:first-child{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#666666;margin-right:6px}
+html body .geo-regioni a{color:#c41e3a}
+html body .geo-regioni .muted{color:#999999}
