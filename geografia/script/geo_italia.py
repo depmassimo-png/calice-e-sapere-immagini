@@ -313,6 +313,14 @@ def titolo(prep):
     return "L’Italia del vino"
 
 
+# Regioni con il terreno dal modello Copernicus (file in /home/claude/dem) invece che dalle zone ISTAT dei comuni.
+DEM_REGIONI = {9}
+NOTA_DEM = ("Pianura, collina e montagna vengono dal modello del terreno (altitudine ogni 90 metri), non dai comuni: "
+            "montagna sopra i 700 metri, pianura dove nel raggio di un chilometro il dislivello resta sotto i 60 metri, collina il resto.")
+FONTE_DEM = ("modello del terreno Copernicus GLO-90 (© DLR e.V. 2010-2014 e © Airbus Defence and Space GmbH 2014-2018, "
+             "fornito nell’ambito di Copernicus da Unione europea ed ESA)")
+
+
 def regione(code):
     nome, sl, prep, appro = REG[code]
     area = REGG[code]
@@ -332,6 +340,13 @@ def regione(code):
     for c in comuni:
         prov.setdefault(c["p"]["prov_name"], []).append(c["g"])
     alt, fiumi, laghi = territorio(PR, area, comuni, 0.9, 0)
+    terreno_dem = code in DEM_REGIONI
+    if terreno_dem:
+        import dem
+        dem.DISLIVELLO_M = 60
+        fdem, quote = dem.fasce(area)
+        alt = {k: PR.path(g, 0.9, 0) for k, g in fdem.items()}
+        print("terreno dal DEM", nome, quote)
     citta = []
     for pn, c in CAPO.items():
         if c["p"]["reg_istat_code_num"] == code:
@@ -349,8 +364,8 @@ def regione(code):
         "approfondimento": appro, "max": 8,
         "intro": "Sulla mappa ci sono le DOCG " + prep + " di cui abbiamo controllato i comuni sull’articolo 3 del disciplinare" +
                  ("" if attesa == 0 else "; " + ("l’altra arriverà" if attesa == 1 else "le altre " + str(attesa) + " arriveranno") + " dopo la verifica") + "." + frase_nd(nd) + frase_appr(approssimate(CAT.get(nome, []))) + " Le DOC si aggiungeranno più avanti.",
-        "nota": "Le zone sono disegnate per comuni interi: dove il disciplinare comprende solo una parte di un comune, la mappa colora tutto il comune. Le linee tratteggiate sono i confini delle province. Pianura, collina e montagna seguono la classificazione ISTAT dei comuni.",
-        "fonti": "elenchi dei comuni nei disciplinari di produzione (art. 3); confini di comuni e province ISTAT (openpolis/geojson-italy, CC BY 4.0); zone altimetriche dei comuni ISTAT; fiumi e laghi Natural Earth (pubblico dominio).",
+        "nota": "Le zone sono disegnate per comuni interi: dove il disciplinare comprende solo una parte di un comune, la mappa include tutto il comune. Le linee tratteggiate sono i confini delle province. " + (NOTA_DEM if terreno_dem else "Pianura, collina e montagna seguono la classificazione ISTAT dei comuni."),
+        "fonti": "elenchi dei comuni nei disciplinari di produzione (art. 3); confini di comuni e province ISTAT (openpolis/geojson-italy, CC BY 4.0); " + (FONTE_DEM if terreno_dem else "zone altimetriche dei comuni ISTAT") + "; fiumi e laghi Natural Earth (pubblico dominio).",
     }
 
 
@@ -408,7 +423,7 @@ def italia(piemonte):
         "intro": "Le DOCG italiane di cui abbiamo controllato i comuni sull’articolo 3 del disciplinare: " + str(len(Z)) + " su " + str(tot) +
                  "." + frase_nd(nd) + frase_appr(approssimate([n for v in CAT.values() for n in v])) + ("" if attesa == 0 else " Le altre " + str(attesa) + " compariranno man mano che la verifica va avanti.") +
                  " Le DOC si aggiungeranno più avanti. Ingrandisci una zona o scegli una regione per vederla da vicino.",
-        "nota": "Le zone sono disegnate per comuni interi: dove il disciplinare comprende solo una parte di un comune, la mappa colora tutto il comune. Le linee sottili sono i confini delle regioni. Pianura, collina e montagna seguono la classificazione ISTAT dei comuni.",
+        "nota": "Le zone sono disegnate per comuni interi: dove il disciplinare comprende solo una parte di un comune, la mappa include tutto il comune. Le linee sottili sono i confini delle regioni. Pianura, collina e montagna seguono la classificazione ISTAT dei comuni.",
         "fonti": "elenchi dei comuni nei disciplinari di produzione (art. 3); confini di comuni e regioni ISTAT (openpolis/geojson-italy, CC BY 4.0); zone altimetriche dei comuni ISTAT; fiumi e laghi Natural Earth (pubblico dominio).",
     }
 
