@@ -336,7 +336,11 @@ def francia():
              "disciplinare": link_eu(r.app), "nota": nota_eu(r.app), "appr": False,
              "ar": round(PR.p(g).area, 1), "ha": int(round(_tr(laea, g).area / 10000, -2)), "d": PR.path(g, 0.45, 1, 0.02)}
         if rs == "borgogna":
-            z["regione_slug"] = "borgogna"
+            import zone_borgogna as _ZB
+            _zz = {n: k for k, l in _ZB.AOC_ZONA.items() for n in l}.get(r.app)
+            z["regione_slug"] = "borgogna-" + _zz if _zz else "borgogna"
+            if _zz:
+                z["regione_link"] = "La tavola della zona"
         z["lx"], z["ly"] = PR.punto(g)
         if r.app != nome:
             z["nota"] = ((z["nota"] + " ") if z["nota"] else "") + "Nome completo: " + r.app + "."
@@ -472,7 +476,7 @@ if __name__ == "__main__" and "--solo-borgogna" not in sys.argv:
     open(OUT + "francia.json", "w").write(s)
     print("francia zone", len(d["zone"]), "byte", len(s))
     json.dump(ver, open(OUT + "verifiche-francia.json", "w"), ensure_ascii=False, indent=1)
-if __name__ == "__main__":
+if __name__ == "__main__" and "--solo-francia" not in sys.argv:
     d = borgogna()
     s = json.dumps(d, ensure_ascii=False, separators=(",", ":")); assert "\\" not in s
     open(OUT + "borgogna.json", "w").write(s)

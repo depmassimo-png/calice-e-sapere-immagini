@@ -82,3 +82,13 @@ html body .geo-legenda i.l-com{background:transparent;border:1.5px solid #c41e3a
 html body .geo-legenda i.l-gc{background:transparent;border:1.5px solid #7a1730}
 html body .geo-legenda i.l-reg{background:transparent;border:1.5px solid #14213d}
 html body .geo-elenco>h3{margin-bottom:4px}
+html body .geo-mappa .z.t-zona{fill-opacity:.42;stroke:#fff;stroke-width:2.2;stroke-opacity:1}
+html body .geo-mappa .z.t-zona.zc-1{fill:#8fa9c9}
+html body .geo-mappa .z.t-zona.zc-2{fill:#b9b07a}
+html body .geo-mappa .z.t-zona.zc-3{fill:#a5384d}
+html body .geo-mappa .z.t-zona.zc-4{fill:#d0816f}
+html body .geo-mappa .z.t-zona.zc-5{fill:#8fae8a}
+html body .geo-mappa .z.t-zona.zc-6{fill:#c9a35c}
+html body .geo-mappa .z.t-zona:hover,html body .geo-mappa .z.t-zona.on{fill-opacity:.7}
+html body .geo-mappa .nomi text.t-zona{fill:#111;font-weight:700;letter-spacing:.02em}
+html body .geo-legenda i.l-zona{background:#a5384d;opacity:.5}

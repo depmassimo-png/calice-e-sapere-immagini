@@ -202,7 +202,7 @@
     var h = "<p class=\"et\">" + z.t + "</p><h2>" + z.n + "</h2><p>" + (UN ? (z.p.length > 1 ? UN[1] : UN[0]) + ": " : (z.p.length > 1 ? "Province" : "Provincia") + " di ") + z.p.join(", ") + "</p>" + (z.c ? "<p>" + z.c + (z.c === 1 ? " comune" : " comuni") + " nella zona di produzione</p>" : "");
     if (z.o) h += "<p class=\"geo-verifica\">" + z.o + "</p>";
     if (z.t === "DOC") h += "<p class=\"geo-verifica\">Zona in corso di verifica sul disciplinare.</p>";
-    if (z.r) h += "<a href=\"/geografia-del-vino/" + z.r + "\">La mappa della regione</a>";
+    if (z.r) h += "<a href=\"/geografia-del-vino/" + z.r + "\">" + (z.rl || "La mappa della regione") + "</a>";
     if (z.a) h += "<a href=\"/docg/" + (z.r || S) + "#" + z.a + "\">La scheda della DOCG</a>";
     if (z.l) h += "<a href=\"" + z.l + "\" rel=\"noopener\" target=\"_blank\">Il disciplinare</a>";
     K.innerHTML = h;

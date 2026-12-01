@@ -186,6 +186,7 @@ function paginaTesti(modello, d, slug) {
   for (const z of d.zone) {
     dati[z.id] = { n: z.nome, t: z.tipo, p: z.province, c: z.n_comuni, a: z.ancora, l: z.disciplinare };
     if (z.regione_slug && z.regione_slug !== slug) dati[z.id].r = z.regione_slug;
+    if (z.regione_link) dati[z.id].rl = z.regione_link;
     if (z.nota) dati[z.id].o = esc(z.nota);
     if (z.appr) dati[z.id].x = 1;
   }
