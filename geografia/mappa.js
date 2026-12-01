@@ -194,7 +194,7 @@
       if (on) { sel = p; p.parentNode.appendChild(p); }
     });
     tutti(".geo-elenco button").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-z") === id); });
-    var h = "<p class=\"et\">" + z.t + "</p><h2>" + z.n + "</h2><p>Provincia" + (z.p.length > 1 ? "e" : "") + " di " + z.p.join(", ") + "</p><p>" + z.c + (z.c === 1 ? " comune" : " comuni") + " nella zona di produzione</p><p>Superficie dei comuni della zona: " + z.h.toLocaleString("it-IT") + " ettari</p>";
+    var h = "<p class=\"et\">" + z.t + "</p><h2>" + z.n + "</h2><p>" + (z.p.length > 1 ? "Province" : "Provincia") + " di " + z.p.join(", ") + "</p><p>" + z.c + (z.c === 1 ? " comune" : " comuni") + " nella zona di produzione</p><p>Superficie dei comuni della zona: " + z.h.toLocaleString("it-IT") + " ettari</p>";
     if (z.o) h += "<p class=\"geo-verifica\">" + z.o + "</p>";
     if (z.t === "DOC") h += "<p class=\"geo-verifica\">Zona in corso di verifica sul disciplinare.</p>";
     if (z.r) h += "<a href=\"/geografia-del-vino/" + z.r + "\">La mappa della regione</a>";
