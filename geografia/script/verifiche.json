@@ -710,8 +710,8 @@
    "Osimo"
   ],
   "parziali": "interi: Ancona, Offagna, Camerano, Sirolo, Numana; in parte: Castelfidardo e Osimo",
-  "fonte": "copia AIS del disciplinare MASAF; verifica 1/12/2026: stessa zona nel documento unico della DOC Rosso Cònero (GU n. 91 del 19-4-2022, allegato B), da cui la DOCG è nata",
-  "fonte_tipo": "doppia fonte",
+  "fonte": "copia AIS del disciplinare MASAF; verifica 1/12/2026: stessa zona nel documento unico della DOC Rosso Cònero (GU n. 91 del 19-4-2022, allegato B), da cui la DOCG è nata; 1/12/2026: Gazzetta Ufficiale n. 247 del 23.10.2026, decreto 13 ottobre 2026 con il disciplinare ripubblicato: Ancona, Offagna, Camerano, Sirolo, Numana interi; Castelfidardo e Osimo in parte",
+  "fonte_tipo": "ufficiale",
   "nota": "Nell'elenco di partenza mancava Ancona, che invece è nella zona per intero."
  },
  "Offida": {
@@ -848,8 +848,8 @@
    "Paliano"
   ],
   "parziali": "interi: Piglio, Serrone; in parte: Acuto, Anagni, Paliano",
-  "fonte": "copia AIS del disciplinare MASAF; verifica 1/12/2026: stessi 5 comuni (Piglio e Serrone interi) in più fonti indipendenti",
-  "fonte_tipo": "doppia fonte"
+  "fonte": "copia AIS del disciplinare MASAF; verifica 1/12/2026: stessi 5 comuni (Piglio e Serrone interi) in più fonti indipendenti; 1/12/2026: disciplinare in PDF scaricato dal sito del MASAF (ultima modifica DM 07.03.2014): Piglio e Serrone interi; Acuto, Anagni e Paliano in parte",
+  "fonte_tipo": "ufficiale"
  },
  "Casauria": {
   "esito": "ok",
