@@ -5,9 +5,9 @@ html body .geo-mappa svg{width:100%;height:auto;display:block;max-height:80vh;cu
 html body .geo-mappa.zoom svg{cursor:grab}
 html body .geo-mappa svg path,html body .geo-mappa svg circle{vector-effect:non-scaling-stroke}
 html body .geo-mappa .reg{fill:#ffffff;stroke:#111111;stroke-width:1.2}
-html body .geo-mappa .alt-pianura{fill:#fbfaf6;stroke:none}
-html body .geo-mappa .alt-collina{fill:#efe7d4;stroke:none}
-html body .geo-mappa .alt-montagna{fill:#dedad3;stroke:none}
+html body .geo-mappa .alt-pianura{fill:#e4efd6;stroke:none}
+html body .geo-mappa .alt-collina{fill:#f1e4cf;stroke:none}
+html body .geo-mappa .alt-montagna{fill:#d9c3a3;stroke:none}
 html body .geo-mappa .prov{fill:none;stroke:#9a9a9a;stroke-width:.6;stroke-dasharray:3 2}
 html body .geo-mappa .z{fill:#c41e3a;fill-opacity:.12;stroke:#c41e3a;stroke-opacity:.5;stroke-width:.7;cursor:pointer;transition:fill-opacity .15s}
 html body .geo-mappa .z.doc{fill:#14213d;fill-opacity:.06;stroke:#14213d;stroke-opacity:.35}
@@ -54,3 +54,7 @@ html body .geo-elenco button:hover,html body .geo-elenco button.on{color:#c41e3a
 html body .geo-elenco .via{display:none}
 html body .geo-link{margin-top:30px;display:flex;gap:18px;flex-wrap:wrap}
 @media (max-width:900px){html body .geo{grid-template-columns:1fr;gap:20px}html body .geo-lato{position:static}html body .geo-mappa svg{max-height:none}}
+html body .geo-legenda i.l-pianura{background:#e4efd6}
+html body .geo-legenda i.l-collina{background:#f1e4cf}
+html body .geo-legenda i.l-montagna{background:#d9c3a3}
+html body .geo-mappa .nomi tspan.ha{font-weight:500;fill:#555555}

@@ -34,8 +34,8 @@
     var u = pxUtente();
     M.classList.toggle("zoom", s > 1.05);
     svg.style.touchAction = s > 1.05 ? "none" : "pan-y";
-    tutti(".citta text, .acqua text, .cime text", svg).forEach(function (t) { t.setAttribute("font-size", (11 * u).toFixed(2)); t.style.strokeWidth = (3 * u).toFixed(2); });
-    tutti(".citta circle", svg).forEach(function (c) { c.setAttribute("r", (2.8 * u).toFixed(2)); });
+    tutti(".citta text, .acqua text, .cime text", svg).forEach(function (t) { t.setAttribute("font-size", (13 * u).toFixed(2)); t.style.strokeWidth = (3 * u).toFixed(2); });
+    tutti(".citta circle", svg).forEach(function (c) { c.setAttribute("r", (3.2 * u).toFixed(2)); });
     tutti(".cime path", svg).forEach(function (p) {
       var x = +p.getAttribute("data-x"), y = +p.getAttribute("data-y"), r = 4 * u;
       p.setAttribute("d", "M" + x + " " + (y - r) + "L" + (x + r) + " " + (y + r * 0.7) + "L" + (x - r) + " " + (y + r * 0.7) + "Z");
@@ -66,8 +66,8 @@
       var x = +t.getAttribute("x"), y = +t.getAttribute("y");
       var dentro = x > vb[0] && x < vb[0] + vb[2] && y > vb[1] && y < vb[1] + vb[3];
       var mostra = visibileFiltro && dentro && (s >= soglia || id === scelta);
-      t.setAttribute("font-size", ((id === scelta ? 14 : 12) * u).toFixed(2));
-      t.style.strokeWidth = (3 * u).toFixed(2);
+      t.setAttribute("font-size", ((id === scelta ? 16 : 15) * u).toFixed(2));
+      t.style.strokeWidth = (3.5 * u).toFixed(2);
       t.style.display = mostra ? "" : "none";
       if (!mostra) return;
       var b = t.getBBox();
@@ -183,7 +183,7 @@
       if (on) { sel = p; p.parentNode.appendChild(p); }
     });
     tutti(".geo-elenco button").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-z") === id); });
-    var h = "<p class=\"et\">" + z.t + "</p><h2>" + z.n + "</h2><p>Provincia" + (z.p.length > 1 ? "e" : "") + " di " + z.p.join(", ") + "</p><p>" + z.c + (z.c === 1 ? " comune" : " comuni") + " nella zona di produzione</p>";
+    var h = "<p class=\"et\">" + z.t + "</p><h2>" + z.n + "</h2><p>Provincia" + (z.p.length > 1 ? "e" : "") + " di " + z.p.join(", ") + "</p><p>" + z.c + (z.c === 1 ? " comune" : " comuni") + " nella zona di produzione</p><p>Superficie dei comuni della zona: " + z.h.toLocaleString("it-IT") + " ettari</p>";
     if (z.a) h += "<a href=\"/docg/" + S + "#" + z.a + "\">La scheda della DOCG</a>";
     if (z.l) h += "<a href=\"" + z.l + "\" rel=\"noopener\" target=\"_blank\">Il disciplinare</a>";
     K.innerHTML = h;
