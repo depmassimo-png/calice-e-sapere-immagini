@@ -162,7 +162,7 @@ class Proiezione:
         g = self.p(g).simplify(tol, preserve_topology=True)
         parti = []
         polys = [g] if g.geom_type == "Polygon" else list(getattr(g, "geoms", []))
-        fmt = "%d %d" if dec == 0 else "%.1f %.1f"
+        fmt = "%d %d" if dec == 0 else "%%.%df %%.%df" % (dec, dec)
         for q in polys:
             if q.geom_type != "Polygon" or q.area < minarea:
                 continue
@@ -407,8 +407,11 @@ def borgogna():
         pr = P[P.id_app == r.id_app]
         if len(pr):
             lvp = livello_b(r.app)
-            bf, sp = (10, 4) if lvp == "Grand cru" else ((60, 25) if lvp == "AOC comunale" else (120, 60))
-            g = _tr(to84, unary_union(list(pr.geometry)).buffer(bf).buffer(-bf).simplify(sp)).buffer(0)
+            bf, sp = (6, 2) if lvp == "Grand cru" else ((25, 6) if lvp == "AOC comunale" else (120, 80))
+            u = unary_union(list(pr.geometry))
+            if lvp == "AOC regionale":
+                u = u.simplify(20)
+            g = _tr(to84, u.buffer(bf).buffer(-bf).simplify(sp)).buffer(0)
             ncom = pr.insee.nunique()
             fonte = "parcellare"
         else:
@@ -418,7 +421,7 @@ def borgogna():
         z = {"id": slug(nome), "nome": nome, "tipo": lv, "cl": {"Grand cru": "t-gc", "AOC regionale": "t-reg", "AOC comunale": "t-com"}[lv],
              "ancora": None, "province": dipartimenti(g), "n_comuni": int(ncom), "disciplinare": link_eu(r.app),
              "nota": nota_eu(r.app), "appr": fonte != "parcellare", "ar": round(PR.p(g).area, 2),
-             "ha": int(round(_tr(laea, g).area / 10000)), "d": PR.path(g, 0.08 if lv == "Grand cru" else 0.5, 1, 0.002 if lv == "Grand cru" else 0.15)}
+             "ha": int(round(_tr(laea, g).area / 10000)), "d": PR.path(g, {"Grand cru": 0.015, "AOC comunale": 0.06}.get(lv, 0.9), 2 if lv != "AOC regionale" else 1, 0.0005 if lv == "Grand cru" else (0.004 if lv == "AOC comunale" else 1.5))}
         if r.app != nome:
             z["nota"] = ((z["nota"] + " ") if z["nota"] else "") + "Nome completo: " + r.app + "."
         z["lx"], z["ly"] = PR.punto(g)
@@ -428,7 +431,7 @@ def borgogna():
     assert liv == {"AOC regionale": 7, "AOC comunale": 44, "Grand cru": 33}, liv
     alt = terreno(PR, [(area, 600)], 0.9)
     fiumi, laghi = acqua(PR, area, 20)
-    cit = citta(PR, [("Dijon", "21"), ("Beaune", "21"), ("Nuits-Saint-Georges", "21"), ("Auxerre", "89"), ("Chablis", "89"), ("Chalon-sur-Saône", "71"),
+    cit = citta(PR, [("Dijon", "21"), ("Beaune", "21"), ("Nuits-Saint-Georges", "21"), ("Auxerre", "89"), ("Chalon-sur-Saône", "71"),
                      ("Mâcon", "71"), ("Villefranche-sur-Saône", "69"), ("Lyon", "69")])
     Z.sort(key=lambda z: z["nome"].lower())
     ordine = ["Grand cru", "AOC comunale", "AOC regionale"]
@@ -438,7 +441,7 @@ def borgogna():
         "soglia": 1.5, "acqua": 1.5, "viewBox": PR.vb(), "contorno": PR.path(area, 0.5),
         "province": [PR.path(f["g"], 0.9) for f in DEPB], "citta": cit, "zone": Z,
         "altimetria": alt, "fiumi": fiumi, "laghi": laghi, "cime": [],
-        "conteggi": {"aoc": len(Z)}, "approfondimento": "borgogna-climat", "max": 60,
+        "conteggi": {"aoc": len(Z)}, "approfondimento": "borgogna-climat", "max": 160,
         "testi": {
             "titolo_seo": "Geografia del vino: le AOC della Borgogna",
             "descr": "Mappa delle 84 AOC della Borgogna, dai 33 grands crus alle AOC regionali: le vigne delimitate dall’INAO, i dipartimenti, il disciplinare.",
@@ -452,7 +455,7 @@ def borgogna():
             "gruppi": gruppo_elenco(Z, "tipo", ordine, tit, lambda k: k),
             "collegamenti": [["/approfondimenti/borgogna-climat", "Approfondimento sulla Borgogna"], ["/geografia-del-vino/francia", "La mappa della Francia"], ["/mondo", "Il vino nel mondo"]],
             "briciole": [["Mondo", "/mondo"], ["La Francia del vino", "/geografia-del-vino/francia"]],
-            "come": "Ingrandisci la mappa con le dita, la rotella o il pulsante +: compaiono i nomi delle AOC, i grands crus solo da molto vicino. Tocca un nome o una zona: la mappa la inquadra e qui trovi dipartimenti, comuni ed ettari delimitati.",
+            "come": "Ingrandisci la mappa con le dita, la rotella o il pulsante +: compaiono i nomi delle AOC, i grands crus solo da molto vicino. Tocca un nome o una zona: la mappa la inquadra e qui trovi dipartimenti, comuni e disciplinare.",
         },
         "intro": ("Le 84 AOC della Borgogna, disegnate sulle vigne che hanno diritto all’appellazione secondo la delimitazione parcellare dell’INAO. "
                   "Ci sono tre livelli: 7 AOC regionali, che coprono quasi tutta la regione; 44 AOC comunali, che prendono il nome dal villaggio; 33 grands crus, singoli vigneti con un’AOC propria. "
@@ -463,12 +466,13 @@ def borgogna():
     }
 
 
-if __name__ == "__main__":
+if __name__ == "__main__" and "--solo-borgogna" not in sys.argv:
     d, ver = francia()
     s = json.dumps(d, ensure_ascii=False, separators=(",", ":")); assert "\\" not in s
     open(OUT + "francia.json", "w").write(s)
     print("francia zone", len(d["zone"]), "byte", len(s))
     json.dump(ver, open(OUT + "verifiche-francia.json", "w"), ensure_ascii=False, indent=1)
+if __name__ == "__main__":
     d = borgogna()
     s = json.dumps(d, ensure_ascii=False, separators=(",", ":")); assert "\\" not in s
     open(OUT + "borgogna.json", "w").write(s)
