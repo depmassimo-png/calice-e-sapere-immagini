@@ -13,7 +13,12 @@ import geo_francia as G
 import zone_borgogna as ZB
 
 OUT = G.OUT
-TITOLI = dict(ZB.ZONE)
+LUNGHI = dict(ZB.ZONE)  # nomi del BIVB, nella scheda della zona
+BREVI = {"chablis": "Chablis", "chatillonnais": "Châtillonnais", "cote-de-nuits": "Côte de Nuits", "cote-de-beaune": "Côte de Beaune",
+         "cote-chalonnaise": "Côte Chalonnaise", "maconnais": "Mâconnais"}  # nomi brevi sulla mappa e nei titoli (scelta di Massimo, 2/12/2026)
+ZONE = [(z, BREVI[z]) for z, _ in ZB.ZONE]
+COMPRENDE = {"chablis": "con il Grand Auxerrois", "cote-de-nuits": "con le Hautes-Côtes de Nuits", "cote-de-beaune": "con le Hautes-Côtes de Beaune",
+             "cote-chalonnaise": "con il Couchois"}
 CITTA = {
     "chablis": [("Auxerre", "89"), ("Chablis", "89"), ("Tonnerre", "89"), ("Vézelay", "89")],
     "chatillonnais": [("Châtillon-sur-Seine", "21"), ("Massingy", "21")],
@@ -51,8 +56,8 @@ def comuni_per_zona():
 
 def main():
     zona, C, com = comuni_per_zona()
-    geo = {z: unary_union([C[k] for k in zona if zona[k] == z]).buffer(0.0005).buffer(-0.0005) for z, _ in ZB.ZONE}
-    for z, _ in ZB.ZONE:
+    geo = {z: unary_union([C[k] for k in zona if zona[k] == z]).buffer(0.0005).buffer(-0.0005) for z, _ in ZONE}
+    for z, _ in ZONE:
         print(z, sum(1 for k in zona if zona[k] == z), "comuni")
     a2z = {n: z for z, l in ZB.AOC_ZONA.items() for n in l}
     # geometrie delle 84 AOC (come in geo_francia.borgogna)
@@ -77,7 +82,7 @@ def main():
     area = unary_union([f["g"] for f in DEPB])
     PR = G.Proiezione(area, 560.0, (area.bounds[1] + area.bounds[3]) / 2)
     Z = []
-    for i, (z, nome) in enumerate(ZB.ZONE):
+    for i, (z, nome) in enumerate(ZONE):
         g = geo[z]
         com_z = sorted(com[k][1].title() for k in zona if zona[k] == z)
         mie = [a for a in AOC if a["zona"] == z]
@@ -87,6 +92,8 @@ def main():
                     ": " + ", ".join(a["nome"] for a in sorted(mie, key=lambda a: (a["lv"] != "AOC comunale", a["nome"]))) + ".")
         else:
             nota = "Solo AOC regionali (Bourgogne, Crémant de Bourgogne e le altre): nessuna AOC comunale e nessun grand cru."
+        if z in COMPRENDE:
+            nota = "Nome completo nella divisione del BIVB: " + LUNGHI[z] + ". " + nota
         x = {"id": z, "nome": nome, "tipo": "Zona", "cl": "t-zona zc-" + str(i + 1), "ancora": None, "province": G.dipartimenti(g),
              "n_comuni": len(com_z), "disciplinare": None, "nota": nota, "appr": False, "regione_slug": "borgogna-" + z,
              "regione_link": "Apri la tavola della zona", "ar": round(PR.p(g).area, 1), "d": PR.path(g, 0.5, 1, 0.5)}
@@ -95,7 +102,7 @@ def main():
     alt = G.terreno(PR, [(area, 600)], 0.9)
     fiumi, laghi = G.acqua(PR, area, 20)
     cit = G.citta(PR, [("Dijon", "21"), ("Beaune", "21"), ("Auxerre", "89"), ("Chalon-sur-Saône", "71"), ("Mâcon", "71"), ("Châtillon-sur-Seine", "21")])
-    zone_link = [{"nome": n, "slug": "borgogna-" + z} for z, n in ZB.ZONE]
+    zone_link = [{"nome": n, "slug": "borgogna-" + z} for z, n in ZONE]
     insieme = {
         "regione": "Borgogna", "slug": "borgogna", "ill": "chateau", "prep": "della Borgogna", "titolo": "La Borgogna del vino", "paese": "francia",
         "soglia": 0, "acqua": 1.5, "viewBox": PR.vb(), "contorno": PR.path(area, 0.5),
@@ -109,14 +116,14 @@ def main():
             "legenda": [["l-pianura", "Pianura"], ["l-collina", "Collina"], ["l-montagna", "Montagna"], ["l-fiume", "Fiumi e laghi"], ["l-zona", "Zona"]],
             "vista": "Zona", "ordine": "Zona", "soglie": {"Zona": 0},
             "unita": "Dipartimento|Dipartimenti",
-            "gruppi": [{"titolo": "Le 6 zone", "f": "Zona", "ids": [z for z, _ in ZB.ZONE]}],
+            "gruppi": [{"titolo": "Le 6 zone", "f": "Zona", "ids": [z for z, _ in ZONE]}],
             "regioni_tit": "Le tavole:",
             "collegamenti": [["/approfondimenti/borgogna-climat", "Approfondimento sulla Borgogna"], ["/geografia-del-vino/francia", "La mappa della Francia"], ["/mondo", "Il vino nel mondo"]],
             "briciole": [["Mondo", "/mondo"], ["La Francia del vino", "/geografia-del-vino/francia"]],
             "come": "Tocca una zona o il suo nome: qui trovi i dipartimenti, i comuni e le AOC comunali e i grands crus della zona, con il link alla sua tavola.",
         },
-        "intro": ("Il BIVB, l’ente interprofessionale dei vini di Borgogna, divide i vigneti in sei zone: Chablis e Grand Auxerrois, Châtillonnais, Côte de Nuits e Hautes-Côtes de Nuits, "
-                  "Côte de Beaune e Hautes-Côtes de Beaune, Côte Chalonnaise e Couchois, Mâconnais. Ogni zona ha qui la sua tavola, con le AOC comunali e i grands crus disegnati vigna per vigna. "
+        "intro": ("Il BIVB, l’ente interprofessionale dei vini di Borgogna, divide i vigneti in sei zone: Chablis (con il Grand Auxerrois), Châtillonnais, Côte de Nuits (con le Hautes-Côtes de Nuits), "
+                  "Côte de Beaune (con le Hautes-Côtes de Beaune), Côte Chalonnaise (con il Couchois), Mâconnais. Ogni zona ha qui la sua tavola, con le AOC comunali e i grands crus disegnati vigna per vigna. "
                   "In tutto le AOC sono 84: 7 regionali, che coprono tutte le zone, 44 comunali e 33 grands crus. Il Beaujolais, che il BIVB non comprende nelle sei zone, è sulla mappa della Francia."),
         "nota": ("Le zone sono formate dai comuni con vigne AOC di Borgogna, assegnati con i dati INAO: AOC comunali e denominazioni complementari dell’AOC Bourgogne (Hautes Côtes de Nuits, Hautes Côtes de Beaune, "
                  "Côte Chalonnaise, Côtes du Couchois, Côtes d’Auxerre, Chitry, Épineuil, Tonnerre e altre). I comuni con sole AOC regionali vanno alla zona più vicina; quelli del nord della Côte-d’Or formano il Châtillonnais. "
@@ -126,7 +133,7 @@ def main():
     uscite = {"borgogna": insieme}
 
     # ------------------------------------------------ tavole
-    for z, nome in ZB.ZONE:
+    for z, nome in ZONE:
         gz = geo[z]
         area = gz.buffer(0.015)
         PR = G.Proiezione(area, 560.0, (area.bounds[1] + area.bounds[3]) / 2)
@@ -169,7 +176,7 @@ def main():
             "regione": nome, "slug": "borgogna-" + z, "ill": "chateau", "prep": "", "titolo": nome, "paese": "francia",
             "soglia": 1, "acqua": 1, "viewBox": PR.vb(), "contorno": PR.path(gz, 0.4),
             "province": confini, "citta": cit, "zone": Zt, "altimetria": alt, "fiumi": fiumi, "laghi": laghi, "cime": [],
-            "conteggi": {"aoc": len(Zt)}, "approfondimento": "borgogna-climat", "max": 40, "regioni": zone_link,
+            "conteggi": {"aoc": len(Zt)}, "approfondimento": "borgogna-climat", "max": 40, "regioni": [x for x in zone_link if x["slug"] != "borgogna-" + z],
             "testi": {
                 "titolo_seo": "Borgogna, " + nome + ": la mappa delle AOC",
                 "descr": "La tavola della zona " + nome + ": " + contenuto + " sulla mappa, con le vigne delimitate dall’INAO e i confini dei comuni.",
@@ -183,8 +190,8 @@ def main():
                 "briciole": [["Mondo", "/mondo"], ["La Francia del vino", "/geografia-del-vino/francia"], ["La Borgogna del vino", "/geografia-del-vino/borgogna"]],
                 "come": "Ingrandisci la mappa con le dita, la rotella o il pulsante +: compaiono i nomi, i grands crus da più vicino. Tocca un nome o una zona: la mappa la inquadra e qui trovi dipartimenti, comuni e disciplinare.",
             },
-            "intro": ("Una delle sei zone in cui il BIVB divide i vigneti della Borgogna. " +
-                      ("Ci sono " + contenuto + ", disegnati sulle vigne delimitate dall’INAO; " if nc else "Qui ci sono " + contenuto + "; ") +
+            "intro": (("La zona di " if z == "chablis" else ("La " if z.startswith("cote") else "Il ")) + nome + (", " + COMPRENDE[z] + "," if z in COMPRENDE else "") + " è una delle sei zone in cui il BIVB divide i vigneti della Borgogna. " +
+                      ("Ci sono " + contenuto + ", disegnati sulle vigne delimitate dall’INAO; " if nc else "Non ci sono AOC comunali né grands crus: ") +
                       "le " + str(nr) + " AOC regionali, in blu, coprono la zona e sono disegnate solo nella parte che vi cade. La zona comprende " + str(len(comuni_z)) +
                       " comuni con vigne AOC di Borgogna, segnati dalle linee sottili."),
             "nota": ("Le zone delle AOC sono le vigne delimitate parcella per parcella dall’INAO. I confini della zona seguono quelli dei comuni (vedi la mappa d’insieme). " +
