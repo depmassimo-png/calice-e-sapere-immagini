@@ -375,6 +375,8 @@ def italia(piemonte):
                 continue
             g, presi = geometria(cn, code)
             zone.append((zn, sl, g, presi, fonte, nota))
+    global ANTE
+    ANTE = (PR, unary_union([z[2] for z in zone]))
     Z, gem = [], []
     for zn, sl, g, presi, fonte, nota in zone:
         lx, ly = PR.punto(g)
@@ -427,5 +429,14 @@ if __name__ == "__main__":
     s = json.dumps(d, ensure_ascii=False, separators=(",", ":"))
     assert "\\" not in s
     open(OUT + "italia.json", "w").write(s)
+    # anteprima leggera per la pagina /italia: contorno, regioni e zone DOCG unite
+    PR, U = ANTE
+    svg = ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='" + PR.vb() + "' role='img' aria-label='Le zone delle DOCG italiane'>"
+           "<path d='" + PR.path(ITA, 1.2, 0, 2) + "' fill='#f3ede4' stroke='#8a7a68' stroke-width='1'/>"
+           + "".join("<path d='" + PR.path(g, 1.5, 0, 2) + "' fill='none' stroke='#b9ab99' stroke-width='.6'/>" for g in REGG.values())
+           + "<path d='" + PR.path(U, 0.8, 0, 0.5) + "' fill='#c41e3a' fill-opacity='.55' stroke='#c41e3a' stroke-width='.5'/></svg>")
+    assert chr(92) not in svg
+    open(OUT + "anteprima.svg", "w").write(svg)
+    print("anteprima byte", len(svg))
     print("regioni", fatte)
     print("italia zone", len(d["zone"]), "byte", len(s))
