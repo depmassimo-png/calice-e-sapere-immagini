@@ -8,7 +8,7 @@
 const fs = require("fs");
 const path = require("path");
 const PUB = "public";
-const COMMIT = "1d317c9489bea4e2337f095839fd1ef3cb0b6c3c";
+const COMMIT = "a9e024e9a47cc3f2c5dc53a8b5b0ed62dbec9b84";
 const BASE = "https://raw.githubusercontent.com/depmassimo-png/calice-e-sapere-immagini/" + COMMIT + "/geografia/";
 const DOMINIO = "https://caliceesapere.it";
 const Q = String.fromCharCode(34);
@@ -186,6 +186,7 @@ function paginaTesti(modello, d, slug) {
   for (const z of d.zone) {
     dati[z.id] = { n: z.nome, t: z.tipo, p: z.province, c: z.n_comuni, a: z.ancora, l: z.disciplinare };
     if (z.regione_slug && z.regione_slug !== slug) dati[z.id].r = z.regione_slug;
+    if (z.regione_link) dati[z.id].rl = z.regione_link;
     if (z.nota) dati[z.id].o = esc(z.nota);
     if (z.appr) dati[z.id].x = 1;
   }
