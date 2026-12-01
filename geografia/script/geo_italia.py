@@ -314,9 +314,10 @@ def titolo(prep):
 
 
 # Regioni con il terreno dal modello Copernicus (file in /home/claude/dem) invece che dalle zone ISTAT dei comuni.
-DEM_REGIONI = {9}
+DEM_REGIONI = set(range(1, 21))
+NORD = {1, 2, 3, 4, 5, 6, 7, 8}  # ISTAT: montagna da 600 m al Nord, da 700 m al Centro-Sud
 NOTA_DEM = ("Pianura, collina e montagna vengono dal modello del terreno (altitudine ogni 90 metri), non dai comuni: "
-            "montagna sopra i 700 metri, pianura dove nel raggio di un chilometro il dislivello resta sotto i 60 metri, collina il resto.")
+            "montagna sopra i 600 metri al Nord e i 700 al Centro-Sud (le soglie dell’ISTAT), pianura dove nel raggio di un chilometro il dislivello resta sotto i 60 metri, collina il resto.")
 FONTE_DEM = ("modello del terreno Copernicus GLO-90 (© DLR e.V. 2010-2014 e © Airbus Defence and Space GmbH 2014-2018, "
              "fornito nell’ambito di Copernicus da Unione europea ed ESA)")
 
@@ -343,8 +344,7 @@ def regione(code):
     terreno_dem = code in DEM_REGIONI
     if terreno_dem:
         import dem
-        dem.DISLIVELLO_M = 60
-        fdem, quote = dem.fasce(area)
+        fdem, quote = dem.fasce(area, 600 if code in NORD else 700)
         alt = {k: PR.path(g, 0.9, 0) for k, g in fdem.items()}
         print("terreno dal DEM", nome, quote)
     citta = []
@@ -402,6 +402,13 @@ def italia(piemonte):
         gem.append((frozenset(c["p"]["name"] for c in presi), g, Z[-1]))
     punti_gemelli(PR, gem)
     alt, fiumi, laghi = territorio(PR, ITA, COM, 0.6, 0)
+    import dem
+    tutte = {"montagna": [], "collina": [], "pianura": []}
+    for code in sorted(REGG):
+        fd, _ = dem.fasce(REGG[code], 600 if code in NORD else 700, 3)
+        for k, g in fd.items():
+            tutte[k].append(g)
+    alt = {k: PR.path(unary_union(v), 0.6, 0) for k, v in tutte.items() if v}
     citta = []
     for code, cn in CAPOREG.items():
         for c in COM:
@@ -423,8 +430,8 @@ def italia(piemonte):
         "intro": "Le DOCG italiane di cui abbiamo controllato i comuni sull’articolo 3 del disciplinare: " + str(len(Z)) + " su " + str(tot) +
                  "." + frase_nd(nd) + frase_appr(approssimate([n for v in CAT.values() for n in v])) + ("" if attesa == 0 else " Le altre " + str(attesa) + " compariranno man mano che la verifica va avanti.") +
                  " Le DOC si aggiungeranno più avanti. Ingrandisci una zona o scegli una regione per vederla da vicino.",
-        "nota": "Le zone sono disegnate per comuni interi: dove il disciplinare comprende solo una parte di un comune, la mappa include tutto il comune. Le linee sottili sono i confini delle regioni. Pianura, collina e montagna seguono la classificazione ISTAT dei comuni.",
-        "fonti": "elenchi dei comuni nei disciplinari di produzione (art. 3); confini di comuni e regioni ISTAT (openpolis/geojson-italy, CC BY 4.0); zone altimetriche dei comuni ISTAT; fiumi e laghi Natural Earth (pubblico dominio).",
+        "nota": "Le zone sono disegnate per comuni interi: dove il disciplinare comprende solo una parte di un comune, la mappa include tutto il comune. Le linee sottili sono i confini delle regioni. " + NOTA_DEM,
+        "fonti": "elenchi dei comuni nei disciplinari di produzione (art. 3); confini di comuni e regioni ISTAT (openpolis/geojson-italy, CC BY 4.0); " + FONTE_DEM + "; fiumi e laghi Natural Earth (pubblico dominio).",
     }
 
 

@@ -22,17 +22,22 @@ MIN_KM2 = 3.0
 FATTORE = 2  # da 90 m a 180 m
 
 
-def fasce(area, soglia=SOGLIA_MONTAGNA):
-    files = sorted(glob.glob(CARTELLA + "*.tif"))
-    srcs = [rasterio.open(f) for f in files]
+def fasce(area, soglia=SOGLIA_MONTAGNA, fattore=None):
+    FATT = fattore or FATTORE
     minx, miny, maxx, maxy = area.bounds
+    files = []
+    for f in sorted(glob.glob(CARTELLA + "*.tif")):
+        la = int(f.split("_N")[1][:2]); lo = int(f.split("_E")[1][:3])
+        if la + 1 >= miny - 0.05 and la <= maxy + 0.05 and lo + 1 >= minx - 0.05 and lo <= maxx + 0.05:
+            files.append(f)
+    srcs = [rasterio.open(f) for f in files]
     dem, tr = merge(srcs, bounds=(minx - 0.02, miny - 0.02, maxx + 0.02, maxy + 0.02))
     for s in srcs:
         s.close()
     z = dem[0].astype("float32")
-    z = z[: z.shape[0] // FATTORE * FATTORE, : z.shape[1] // FATTORE * FATTORE]
-    z = z.reshape(z.shape[0] // FATTORE, FATTORE, z.shape[1] // FATTORE, FATTORE).mean(axis=(1, 3))
-    tr = tr * tr.scale(FATTORE, FATTORE)
+    z = z[: z.shape[0] // FATT * FATT, : z.shape[1] // FATT * FATT]
+    z = z.reshape(z.shape[0] // FATT, FATT, z.shape[1] // FATT, FATT).mean(axis=(1, 3))
+    tr = tr * tr.scale(FATT, FATT)
     lat = (miny + maxy) / 2
     px_m = abs(tr.a) * 111320 * math.cos(math.radians(lat))
     r = max(1, int(round(RAGGIO_M / px_m)))
