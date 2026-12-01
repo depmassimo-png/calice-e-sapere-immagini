@@ -52,7 +52,7 @@ function svgMappa(d) {
   p.push("<g class='zone'>");
   const zone = d.zone.slice().sort(function (a, b) { return b.ar - a.ar; });
   for (const z of zone) {
-    const cls = "z" + (z.tipo === "DOC" ? " doc via" : "") + (z.appr ? " appr" : "");
+    const cls = "z" + (z.cl ? " " + z.cl : (z.tipo === "DOC" ? " doc via" : "")) + (z.appr ? " appr" : "");
     p.push("<path class='" + cls + "' data-z='" + z.id + "' d='" + z.d + "'><title>" + esc(z.nome + " " + z.tipo) + "</title></path>");
   }
   p.push("</g><g class='acqua'>");
@@ -65,7 +65,7 @@ function svgMappa(d) {
   p.push("</g><g class='citta' aria-hidden='true'>");
   for (const c of d.citta) p.push("<circle cx='" + c.x + "' cy='" + c.y + "' r='2.6'/><text data-x='" + c.x + "' data-y='" + c.y + "' x='" + (c.x + 5) + "' y='" + (c.y + 4) + "' font-size='11'>" + esc(c.nome) + "</text>");
   p.push("</g><g class='nomi' aria-hidden='true'>");
-  for (const z of d.zone) p.push("<text class='" + (z.tipo === "DOC" ? "doc" : "docg") + "' data-z='" + z.id + "' data-a='" + z.ar + "' x='" + z.lx + "' y='" + z.ly + "' font-size='11' style='display:none'><tspan x='" + z.lx + "'>" + esc(z.nome) + "</tspan></text>");
+  for (const z of d.zone) p.push("<text class='" + (z.cl ? z.cl : (z.tipo === "DOC" ? "doc" : "docg")) + "' data-z='" + z.id + "' data-a='" + z.ar + "' x='" + z.lx + "' y='" + z.ly + "' font-size='11' style='display:none'><tspan x='" + z.lx + "'>" + esc(z.nome) + "</tspan></text>");
   p.push("</g></svg>");
   return p.join("");
 }
@@ -76,6 +76,7 @@ function elenco(d, tipo) {
 }
 
 function pagina(modello, d, slug) {
+  if (d.testi) return paginaTesti(modello, d, slug);
   const R = d.regione;
   const P = d.prep || ("del " + R);
   const conDoc = d.conteggi.doc > 0;
@@ -141,6 +142,86 @@ function pagina(modello, d, slug) {
     collegamenti,
     "<p class='small muted'>Fonti: " + esc(d.fonti) + "</p>",
     "<p class='small muted'>Per i dettagli normativi fa fede il disciplinare in vigore.</p>",
+    "</div></section></div>",
+    "<script type='application/json' id='geo-dati'>" + json + "</script>",
+    "<script src='/geografia-del-vino/mappa.js' defer></script>",
+    "</main>"
+  ].join("");
+  return testa + corpo + coda.slice(7);
+}
+
+// Mappe con testi propri (dal 1/12/2026: Francia e Borgogna). Titoli, legenda, filtri, elenco, collegamenti e briciole
+// arrivano dal JSON (campo testi); le pagine italiane continuano a usare pagina() qui sopra.
+function paginaTesti(modello, d, slug) {
+  const T = d.testi;
+  const titolo = T.titolo_seo;
+  const url = DOMINIO + "/geografia-del-vino/" + slug;
+  const iMain = modello.indexOf("<main>");
+  const fMain = modello.indexOf("</main>");
+  if (modello.indexOf("</head>") < 0 || iMain < 0 || fMain < 0) throw new Error("modello senza head o main");
+  let testa = modello.slice(0, iMain);
+  const coda = modello.slice(fMain);
+  testa = sostituisciTag(testa, "<title>", "</title>", "<title>" + esc(titolo) + " · Calice e Sapere</title>");
+  testa = meta(testa, "name", "description", T.descr);
+  testa = meta(testa, "property", "og:title", titolo + " · Calice e Sapere");
+  testa = meta(testa, "property", "og:description", T.descr);
+  testa = meta(testa, "property", "og:url", url);
+  testa = meta(testa, "name", "twitter:title", titolo + " · Calice e Sapere");
+  testa = meta(testa, "name", "twitter:description", T.descr);
+  const can = "<link rel=" + Q + "canonical" + Q + " href=" + Q;
+  const ic = testa.indexOf(can);
+  if (ic >= 0) { const fc = testa.indexOf(Q, ic + can.length); testa = testa.slice(0, ic + can.length) + url + testa.slice(fc); }
+  const bs = "<script data-seo-plus type=" + Q + "application/ld+json" + Q + ">";
+  const ib = testa.indexOf(bs);
+  if (ib >= 0) { const fb = testa.indexOf("</script>", ib); testa = testa.slice(0, ib) + testa.slice(fb + 9); }
+  const voci = [{ "@type": "ListItem", "position": 1, "name": "Calice e Sapere", "item": DOMINIO + "/" }];
+  for (const b of T.briciole || []) voci.push({ "@type": "ListItem", "position": voci.length + 1, "name": b[0], "item": DOMINIO + b[1] });
+  voci.push({ "@type": "ListItem", "position": voci.length + 1, "name": titolo, "item": url });
+  const ld = { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": voci };
+  testa = testa.replace("</head>", "<link rel=" + Q + "stylesheet" + Q + " href=" + Q + "/geografia-del-vino/mappa.css" + Q + " data-geografia><script type=" + Q + "application/ld+json" + Q + ">" + JSON.stringify(ld) + "</script></head>");
+  const ib2 = testa.indexOf("<body data-page=");
+  if (ib2 >= 0) { const fb2 = testa.indexOf(">", ib2); testa = testa.slice(0, ib2) + "<body data-page=" + Q + "geografia" + Q + testa.slice(fb2); }
+
+  const dati = {};
+  for (const z of d.zone) {
+    dati[z.id] = { n: z.nome, t: z.tipo, p: z.province, c: z.n_comuni, a: z.ancora, l: z.disciplinare };
+    if (z.regione_slug && z.regione_slug !== slug) dati[z.id].r = z.regione_slug;
+    if (z.nota) dati[z.id].o = esc(z.nota);
+    if (z.appr) dati[z.id].x = 1;
+  }
+  const perId = {};
+  for (const z of d.zone) perId[z.id] = z;
+  const legenda = "<ul class='geo-legenda'>" + T.legenda.map(function (x) { return "<li><i class='" + x[0] + "'></i>" + esc(x[1]) + "</li>"; }).join("") + "</ul>";
+  const filtri = T.filtri ? "<div class='geo-filtri' role='group' aria-label='Che cosa mostrare'>" + T.filtri.map(function (x) { return "<button type='button' data-v='" + esc(x[0]) + "' aria-pressed='" + (x[0] === T.vista ? "true" : "false") + "'>" + esc(x[1]) + "</button>"; }).join("") + "</div>" : "";
+  const elencoHtml = "<div class='geo-elenco'>" + (T.titolo_elenco ? "<h3>" + esc(T.titolo_elenco) + "</h3>" : "") + T.gruppi.map(function (g) {
+    return "<div data-gruppo='" + esc(g.f) + "'><h3>" + g.titolo + "</h3><ul>" + g.ids.map(function (id) { return "<li><button type='button' data-z='" + id + "'>" + esc(perId[id].nome) + "</button></li>"; }).join("") + "</ul></div>";
+  }).join("") + "</div>";
+  const regioni = d.regioni ? "<p class='geo-regioni'><span>" + esc(T.regioni_tit || "Le regioni:") + "</span> " + d.regioni.map(function (x) { return PAGINE.indexOf(x.slug) >= 0 ? "<a href='/geografia-del-vino/" + x.slug + "'>" + esc(x.nome) + "</a>" : "<span class='muted'>" + esc(x.nome) + "</span>"; }).join(" · ") + "</p>" : "";
+  const collegamenti = "<p class='geo-link'>" + T.collegamenti.map(function (x) { return "<a href='" + esc(x[0]) + "'>" + esc(x[1]) + "</a>"; }).join("") + "</p>";
+  const json = JSON.stringify(dati);
+  const attr = " data-vista='" + esc(T.vista) + "' data-ordine='" + esc(T.ordine) + "' data-soglie='" + esc(JSON.stringify(T.soglie)) + "' data-unita='" + esc(T.unita) + "'";
+
+  const corpo = [
+    "<main>",
+    "<div class='page on'><div class='banner'><div class='art' data-ill='" + esc(d.ill || "langhe") + "'></div><div class='shade'></div>",
+    "<div class='wrap'><div class='txt'><div class='eyebrow'>Geografia del vino</div><h1>" + esc(d.titolo) + "</h1>",
+    "<p class='lead'>" + esc(T.lead) + "</p></div></div></div>",
+    "<section class='blk chiaro'><div class='wrap'>",
+    "<p style='max-width:820px;margin-bottom:26px'>" + esc(d.intro) + "</p>",
+    "<div class='geo'>",
+    "<div><div class='geo-mappa' data-regione='" + slug + "' data-max='" + (d.max || 8) + "' data-soglia='" + (d.soglia || 1.5) + "' data-acqua='" + (d.acqua || 1) + "'" + attr + ">",
+    "<div class='geo-zoom' role='group' aria-label='Ingrandimento della mappa'><button type='button' data-a='piu' aria-label='Ingrandisci'>+</button><button type='button' data-a='meno' aria-label='Riduci'>&#8722;</button><button type='button' data-a='tutto' aria-label='Vista intera'>TUTTA</button></div>",
+    svgMappa(d) + "</div>",
+    legenda,
+    "<p class='geo-nota'>" + esc(d.nota) + "</p>" + regioni + "</div>",
+    "<div class='geo-lato'>",
+    filtri,
+    "<div class='geo-scheda' aria-live='polite'><p class='et'>Come si usa</p><p>" + esc(T.come) + "</p></div>",
+    elencoHtml,
+    "</div></div>",
+    collegamenti,
+    "<p class='small muted'>Fonti: " + esc(d.fonti) + "</p>",
+    "<p class='small muted'>Per i dettagli normativi fa fede il disciplinare (cahier des charges) in vigore.</p>",
     "</div></section></div>",
     "<script type='application/json' id='geo-dati'>" + json + "</script>",
     "<script src='/geografia-del-vino/mappa.js' defer></script>",
@@ -222,7 +303,7 @@ async function main() {
           fs.writeFileSync(sm, x);
         }
       }
-      esito.rimando = rimando(mod, slug, d);
+      esito.rimando = d.testi ? "non previsto" : rimando(mod, slug, d);
       if (slug === "italia") esito.vetrina_italia = vetrinaItalia(d);
       esito.pagine.push({ p: "/geografia-del-vino/" + slug, zone: d.zone.length, docg: d.conteggi.docg, doc: d.conteggi.doc, rimando: esito.rimando, fiumi: (d.fiumi || []).length, laghi: (d.laghi || []).length, byte: html.length });
     } catch (e) {

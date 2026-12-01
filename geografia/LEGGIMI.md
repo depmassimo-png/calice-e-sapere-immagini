@@ -13,3 +13,11 @@ Fonti e licenze:
 - Rilievo (colori dal 1/12 su richiesta di Massimo: montagna marrone, collina marrone molto chiaro, pianura verde chiaro): zone altimetriche ISTAT dei comuni (montagna, collina, pianura; dati 2018 da una copia pubblica del file ISTAT, comuni nati da fusioni con la zona dei comuni d'origine).
 - Fiumi e laghi: Natural Earth (pubblico dominio), per ora solo i principali (Po, Tanaro, Dora Baltea, Ticino, Varaita, Lago Maggiore, registrato in Natural Earth con il nome sbagliato "Lago di Como"). Cime: Monviso (3841 m) e Monte Rosa.
 - Ettari: superficie di tutti i comuni della zona (proiezione equivalente ETRS89-LAEA), arrotondata alle centinaia; non è la superficie vitata. Sotto il nome sulla mappa e nella scheda.
+
+## Francia (dal 1/12/2026, prova nel laboratorio)
+- `francia.json`: le 365 AOC dei vini sulla mappa della Francia, disegnate sulle aree geografiche INAO (comuni dei cahiers des charges). `borgogna.json`: le 84 AOC della Borgogna (7 regionali, 44 comunali, 33 grands crus) disegnate sulla delimitazione parcellare INAO (le vigne).
+- Script: `script/geo_francia.py` (legge i file INAO scaricati da data.gouv.fr il 1/12/2026, il registro UE eAmbrosia e i riquadri Copernicus; vedi l'intestazione). `script/verifiche-francia.json`: regione del vino, fascicolo UE e comuni di ogni AOC.
+- Elenco: le AOC dell'area INAO, confrontate con eAmbrosia. Tolta Graves supérieures (cancellata nel registro UE il 9/11/2026). Aggiunta Blaye (stessi 41 comuni di Côtes de Bordeaux Blaye). Laudun, Grés de Montpellier e Montpeyroux: AOC francesi in attesa di registrazione UE. Fuori mappa: Sainte-Foy-Bordeaux e Cabernet de Saumur (nel registro UE ma non piu' AOC a se' per l'INAO), Côtes de Blaye (in cancellazione).
+- Terreno: Copernicus GLO-90, montagna da 600 m (700 in Corsica). dem.py ora legge anche i riquadri a ovest di Greenwich.
+- `build-geografia.js`: le mappe con il campo `testi` nel JSON usano paginaTesti() (titoli, legenda, filtri, elenco e briciole dal JSON; modello /mondo). Le pagine italiane escono identiche (verificato byte per byte in locale).
+- `mappa.js`: attributi facoltativi data-vista, data-ordine, data-soglie, data-unita; senza attributi si comporta come prima. `mappa.css`: classi nuove t-gc, t-com, t-reg.

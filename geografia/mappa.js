@@ -11,7 +11,12 @@
   var svg = M.querySelector("svg");
   var base = svg.getAttribute("viewBox").split(" ").map(Number);
   var vb = base.slice();
-  var vista = "DOCG";
+  var vista = M.getAttribute("data-vista") || "DOCG";
+  var ORD = (M.getAttribute("data-ordine") || "DOCG").split(",");
+  var SG = null;
+  try { SG = JSON.parse(M.getAttribute("data-soglie") || "null"); } catch (x) { SG = null; }
+  var UN = M.getAttribute("data-unita") ? M.getAttribute("data-unita").split("|") : null;
+  function rango(t) { var i = ORD.indexOf(t); return i < 0 ? ORD.length : i; }
   var scelta = null;
   var MAX = +M.getAttribute("data-max") || 8;
   var SOGLIA = +M.getAttribute("data-soglia") || 1.5;
@@ -65,14 +70,14 @@
       var za = a.getAttribute("data-z"), zb = b.getAttribute("data-z");
       if (za === scelta) return -1;
       if (zb === scelta) return 1;
-      var ta = D[za].t === "DOCG" ? 0 : 1, tb = D[zb].t === "DOCG" ? 0 : 1;
+      var ta = rango(D[za].t), tb = rango(D[zb].t);
       if (ta !== tb) return ta - tb;
       return (+a.getAttribute("data-a")) - (+b.getAttribute("data-a"));
     });
     ordine.forEach(function (t) {
       var id = t.getAttribute("data-z");
       var z = D[id];
-      var soglia = z.t === "DOCG" ? SOGLIA : 2.6;
+      var soglia = SG && SG[z.t] != null ? SG[z.t] : (z.t === "DOCG" ? SOGLIA : 2.6);
       var visibileFiltro = vista === "tutte" || z.t === vista;
       var x = +t.getAttribute("x"), y = +t.getAttribute("y");
       var dentro = x > vb[0] && x < vb[0] + vb[2] && y > vb[1] && y < vb[1] + vb[3];
@@ -194,7 +199,7 @@
       if (on) { sel = p; p.parentNode.appendChild(p); }
     });
     tutti(".geo-elenco button").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-z") === id); });
-    var h = "<p class=\"et\">" + z.t + "</p><h2>" + z.n + "</h2><p>" + (z.p.length > 1 ? "Province" : "Provincia") + " di " + z.p.join(", ") + "</p><p>" + z.c + (z.c === 1 ? " comune" : " comuni") + " nella zona di produzione</p>";
+    var h = "<p class=\"et\">" + z.t + "</p><h2>" + z.n + "</h2><p>" + (UN ? (z.p.length > 1 ? UN[1] : UN[0]) + ": " : (z.p.length > 1 ? "Province" : "Provincia") + " di ") + z.p.join(", ") + "</p>" + (z.c ? "<p>" + z.c + (z.c === 1 ? " comune" : " comuni") + " nella zona di produzione</p>" : "");
     if (z.o) h += "<p class=\"geo-verifica\">" + z.o + "</p>";
     if (z.t === "DOC") h += "<p class=\"geo-verifica\">Zona in corso di verifica sul disciplinare.</p>";
     if (z.r) h += "<a href=\"/geografia-del-vino/" + z.r + "\">La mappa della regione</a>";
@@ -226,7 +231,7 @@
   });
   window.addEventListener("resize", applica);
 
-  mostra("DOCG");
+  mostra(vista);
   var h0 = location.hash.slice(1);
   if (h0 && D[h0]) scegli(h0, true);
 })();

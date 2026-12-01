@@ -27,7 +27,8 @@ def fasce(area, soglia=SOGLIA_MONTAGNA, fattore=None):
     minx, miny, maxx, maxy = area.bounds
     files = []
     for f in sorted(glob.glob(CARTELLA + "*.tif")):
-        la = int(f.split("_N")[1][:2]); lo = int(f.split("_E")[1][:3])
+        la = int(f.split("_N")[1][:2])
+        lo = int(f.split("_E")[1][:3]) if "_E" in f else -int(f.split("_W")[1][:3])
         if la + 1 >= miny - 0.05 and la <= maxy + 0.05 and lo + 1 >= minx - 0.05 and lo <= maxx + 0.05:
             files.append(f)
     srcs = [rasterio.open(f) for f in files]

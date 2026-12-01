@@ -1,0 +1,2192 @@
+{
+ "Anjou": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0820",
+  "eu_stato": "Registered",
+  "n_comuni": 150
+ },
+ "Anjou Brissac": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0259",
+  "eu_stato": "Registered",
+  "n_comuni": 10
+ },
+ "Anjou-Coteaux de la Loire": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0405",
+  "eu_stato": "Registered",
+  "n_comuni": 10
+ },
+ "Anjou Villages": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0493",
+  "eu_stato": "Registered",
+  "n_comuni": 46
+ },
+ "Bonnezeaux": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0926",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Cabernet d'Anjou": {
+  "regione": "loira",
+  "eu": "PDO-FR-A1005",
+  "eu_stato": "Registered",
+  "n_comuni": 94
+ },
+ "Coteaux d'Ancenis": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0928",
+  "eu_stato": "Registered",
+  "n_comuni": 22
+ },
+ "Coteaux de l'Aubance": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0149",
+  "eu_stato": "Registered",
+  "n_comuni": 10
+ },
+ "Coteaux de Saumur": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0179",
+  "eu_stato": "Registered",
+  "n_comuni": 31
+ },
+ "Coteaux du Layon": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0826",
+  "eu_stato": "Registered",
+  "n_comuni": 27
+ },
+ "Coulée de Serrant": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0983",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Crémant de Loire": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0391",
+  "eu_stato": "Registered",
+  "n_comuni": 321
+ },
+ "Fiefs Vendéens": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0733",
+  "eu_stato": "Registered",
+  "n_comuni": 19
+ },
+ "Gros Plant du Pays Nantais": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0275",
+  "eu_stato": "Registered",
+  "n_comuni": 85
+ },
+ "Haut-Poitou": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0726",
+  "eu_stato": "Registered",
+  "n_comuni": 31
+ },
+ "Muscadet": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0497",
+  "eu_stato": "Registered",
+  "n_comuni": 79
+ },
+ "Muscadet Coteaux de la Loire": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0495",
+  "eu_stato": "Registered",
+  "n_comuni": 22
+ },
+ "Muscadet Côtes de Grandlieu": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0496",
+  "eu_stato": "Registered",
+  "n_comuni": 18
+ },
+ "Muscadet Sèvre et Maine": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0494",
+  "eu_stato": "Registered",
+  "n_comuni": 23
+ },
+ "Quarts de Chaume": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0829",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Rosé d'Anjou": {
+  "regione": "loira",
+  "eu": "PDO-FR-A1007",
+  "eu_stato": "Registered",
+  "n_comuni": 94
+ },
+ "Rosé de Loire": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0150",
+  "eu_stato": "Registered",
+  "n_comuni": 292
+ },
+ "Saumur": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0260",
+  "eu_stato": "Registered",
+  "n_comuni": 35
+ },
+ "Saumur-Champigny": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0147",
+  "eu_stato": "Registered",
+  "n_comuni": 8
+ },
+ "Savennières": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0158",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Savennières Roche aux Moines": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0982",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Beaumes de Venise": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0724",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Cairanne": {
+  "regione": "rodano",
+  "eu": "PDO-FR-02175",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Châteauneuf-du-Pape": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0144",
+  "eu_stato": "Registered",
+  "n_comuni": 5
+ },
+ "Clairette de Bellegarde": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0160",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Costières de Nîmes": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0161",
+  "eu_stato": "Registered",
+  "n_comuni": 24
+ },
+ "Côtes du Rhône": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0325",
+  "eu_stato": "Registered",
+  "n_comuni": 172
+ },
+ "Côtes du Rhône Villages": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0664",
+  "eu_stato": "Registered",
+  "n_comuni": 95
+ },
+ "Duché d'Uzès": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A1165",
+  "eu_stato": "Registered",
+  "n_comuni": 77
+ },
+ "Gigondas": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0143",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Laudun": {
+  "regione": "rodano",
+  "eu": "PDO-FR-03408",
+  "eu_stato": "Applied",
+  "n_comuni": 3
+ },
+ "Lirac": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0331",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Luberon": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0920",
+  "eu_stato": "Registered",
+  "n_comuni": 36
+ },
+ "Muscat de Beaumes-de-Venise": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0716",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Pierrevert": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0918",
+  "eu_stato": "Registered",
+  "n_comuni": 11
+ },
+ "Rasteau": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0720",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Tavel": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0328",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Vacqueyras": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0151",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Ventoux": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0399",
+  "eu_stato": "Registered",
+  "n_comuni": 51
+ },
+ "Barsac": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0186",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Bergerac": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0190",
+  "eu_stato": "Registered",
+  "n_comuni": 90
+ },
+ "Bordeaux": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0821",
+  "eu_stato": "Registered",
+  "n_comuni": 501
+ },
+ "Bordeaux supérieur": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0306",
+  "eu_stato": "Registered",
+  "n_comuni": 501
+ },
+ "Buzet": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0148",
+  "eu_stato": "Registered",
+  "n_comuni": 27
+ },
+ "Cadillac": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0686",
+  "eu_stato": "Registered",
+  "n_comuni": 22
+ },
+ "Canon Fronsac": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0924",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Cérons": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0668",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Corrèze": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-02407",
+  "eu_stato": "Registered",
+  "n_comuni": 24
+ },
+ "Côtes de Bergerac": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0191",
+  "eu_stato": "Registered",
+  "n_comuni": 90
+ },
+ "Côtes de Bordeaux": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0987",
+  "eu_stato": "Registered",
+  "n_comuni": 111
+ },
+ "Côtes de Bordeaux-Saint-Macaire": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0707",
+  "eu_stato": "Registered",
+  "n_comuni": 10
+ },
+ "Côtes de Bourg, Bourg et Bourgeais": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0828",
+  "eu_stato": "Registered",
+  "n_comuni": 15
+ },
+ "Côtes de Duras": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0165",
+  "eu_stato": "Registered",
+  "n_comuni": 15
+ },
+ "Côtes de Montravel": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0188",
+  "eu_stato": "Registered",
+  "n_comuni": 13
+ },
+ "Côtes du Marmandais": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0683",
+  "eu_stato": "Registered",
+  "n_comuni": 27
+ },
+ "Crémant de Bordeaux": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0488",
+  "eu_stato": "Registered",
+  "n_comuni": 501
+ },
+ "Entre-deux-Mers": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0406",
+  "eu_stato": "Registered",
+  "n_comuni": 133
+ },
+ "Fronsac": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A1103",
+  "eu_stato": "Registered",
+  "n_comuni": 7
+ },
+ "Graves": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A1012",
+  "eu_stato": "Registered",
+  "n_comuni": 42
+ },
+ "Graves de Vayres": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0927",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Haut-Médoc": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0710",
+  "eu_stato": "Registered",
+  "n_comuni": 29
+ },
+ "Haut-Montravel": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0152",
+  "eu_stato": "Registered",
+  "n_comuni": 13
+ },
+ "Lalande-de-Pomerol": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0171",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Listrac-Médoc": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0276",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Loupiac": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0170",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Lussac Saint-Emilion": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A1200",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Margaux": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0329",
+  "eu_stato": "Registered",
+  "n_comuni": 5
+ },
+ "Médoc": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0730",
+  "eu_stato": "Registered",
+  "n_comuni": 52
+ },
+ "Monbazillac": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0153",
+  "eu_stato": "Registered",
+  "n_comuni": 5
+ },
+ "Montagne-Saint-Emilion": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0990",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Montravel": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0923",
+  "eu_stato": "Registered",
+  "n_comuni": 15
+ },
+ "Moulis": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0731",
+  "eu_stato": "Registered",
+  "n_comuni": 5
+ },
+ "Pauillac": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0713",
+  "eu_stato": "Registered",
+  "n_comuni": 5
+ },
+ "Pécharmant": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0823",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Pessac-Léognan": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0162",
+  "eu_stato": "Registered",
+  "n_comuni": 10
+ },
+ "Pomerol": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0273",
+  "eu_stato": "Registered",
+  "n_comuni": 8
+ },
+ "Premières Côtes de Bordeaux": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0274",
+  "eu_stato": "Registered",
+  "n_comuni": 39
+ },
+ "Puisseguin Saint-Emilion": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0992",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Rosette": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0163",
+  "eu_stato": "Registered",
+  "n_comuni": 6
+ },
+ "Sainte-Croix-du-Mont": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0714",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Saint-Emilion": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0988",
+  "eu_stato": "Registered",
+  "n_comuni": 9
+ },
+ "Saint-Emilion grand cru": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0993",
+  "eu_stato": "Registered",
+  "n_comuni": 9
+ },
+ "Saint-Estèphe": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0178",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Saint-Georges-Saint-Emilion": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0991",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Saint-Julien": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0500",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Saussignac": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0189",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Sauternes": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0819",
+  "eu_stato": "Registered",
+  "n_comuni": 5
+ },
+ "Pineau des Charentes": {
+  "regione": "charente",
+  "eu": "PDO-FR-A0489",
+  "eu_stato": "Registered",
+  "n_comuni": 764
+ },
+ "Alsace": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A1101",
+  "eu_stato": "Registered",
+  "n_comuni": 116
+ },
+ "Alsace grand cru Altenberg de Bergbieten": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0349",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Altenberg de Bergheim": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0915",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Altenberg de Wolxheim": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0348",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Brand": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0340",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Bruderthal": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0336",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Eichberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0338",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Engelberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0385",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Florimont": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0298",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Frankstein": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0346",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Froehn": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0384",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Furstentum": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0378",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Geisberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0379",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Gloeckelberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0377",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Goldert": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0373",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Hatschbourg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0372",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Hengst": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0376",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Kaefferkopf": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0914",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Kanzlerberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0410",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Kastelberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0419",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Kessler": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0414",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Kirchberg de Barr": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0343",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Kirchberg de Ribeauvillé": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0339",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Kitterlé": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0335",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Mambourg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0411",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Mandelberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0334",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Marckrain": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0333",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Moenchberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0383",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Muenchberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0417",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Ollwiller": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0413",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Osterberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0412",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Pfersigberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0374",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Pfingstberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0387",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Praelatenberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0381",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Rangen": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0386",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Rosacker": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0341",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Saering": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0375",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Schlossberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0415",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Schoenenbourg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0418",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Sommerberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0416",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Sonnenglanz": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0625",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Spiegel": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0345",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Sporen": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0628",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Steinert": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0344",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Steingrubler": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0630",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Steinklotz": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0636",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Vorbourg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0632",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Wiebelsberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0638",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Wineck-Schlossberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0633",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Winzenberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0641",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Zinnkoepfle": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0635",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Alsace grand cru Zotzenberg": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0916",
+  "eu_stato": "Registered",
+  "n_comuni": 47
+ },
+ "Côtes de Toul": {
+  "regione": "lorena",
+  "eu": "PDO-FR-A0709",
+  "eu_stato": "Registered",
+  "n_comuni": 8
+ },
+ "Crémant d'Alsace": {
+  "regione": "alsazia",
+  "eu": "PDO-FR-A0917",
+  "eu_stato": "Registered",
+  "n_comuni": 129
+ },
+ "Moselle": {
+  "regione": "lorena",
+  "eu": "PDO-FR-A0669",
+  "eu_stato": "Registered",
+  "n_comuni": 19
+ },
+ "Ajaccio": {
+  "regione": "corsica",
+  "eu": "PDO-FR-A0156",
+  "eu_stato": "Registered",
+  "n_comuni": 36
+ },
+ "Muscat du Cap Corse": {
+  "regione": "corsica",
+  "eu": "PDO-FR-A0722",
+  "eu_stato": "Registered",
+  "n_comuni": 17
+ },
+ "Patrimonio": {
+  "regione": "corsica",
+  "eu": "PDO-FR-A0157",
+  "eu_stato": "Registered",
+  "n_comuni": 7
+ },
+ "Vin de Corse": {
+  "regione": "corsica",
+  "eu": "PDO-FR-A0145",
+  "eu_stato": "Registered",
+  "n_comuni": 16
+ },
+ "Aloxe-Corton": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0932",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Arbois": {
+  "regione": "jura",
+  "eu": "PDO-FR-A0994",
+  "eu_stato": "Registered",
+  "n_comuni": 12
+ },
+ "Auxey-Duresses": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0647",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Bâtard-Montrachet": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0571",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Beaune": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A1022",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Bienvenues-Bâtard-Montrachet": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0657",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Blagny": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A1023",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Bonnes-Mares": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0490",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Bourgogne": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0650",
+  "eu_stato": "Registered",
+  "n_comuni": 315
+ },
+ "Bourgogne aligoté": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0739",
+  "eu_stato": "Registered",
+  "n_comuni": 301
+ },
+ "Bourgogne mousseux": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0737",
+  "eu_stato": "Registered",
+  "n_comuni": 386
+ },
+ "Bourgogne Passe-tout-grains": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0738",
+  "eu_stato": "Registered",
+  "n_comuni": 386
+ },
+ "Chablis": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0736",
+  "eu_stato": "Registered",
+  "n_comuni": 17
+ },
+ "Chablis Grand Cru": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0505",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Chambertin": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0313",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Chambertin-Clos de Bèze": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0311",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Chambolle-Musigny": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A1016",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Chapelle-Chambertin": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0316",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Charlemagne": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0492",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Charmes-Chambertin": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0560",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Chassagne-Montrachet": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A1021",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Château-Chalon": {
+  "regione": "jura",
+  "eu": "PDO-FR-A0187",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Chevalier-Montrachet": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0573",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Chorey-lès-Beaune": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0659",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Clos de la Roche": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0580",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Clos des Lambrays": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0324",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Clos de Tart": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0491",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Clos de Vougeot": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0310",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Clos Saint-Denis": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0323",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Corton": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0319",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Corton-Charlemagne": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0307",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Coteaux Bourguignons": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0931",
+  "eu_stato": "Registered",
+  "n_comuni": 386
+ },
+ "Côte de Beaune": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0592",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Côte de Beaune-Villages": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0401",
+  "eu_stato": "Registered",
+  "n_comuni": 16
+ },
+ "Côte de Nuits-Villages": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0409",
+  "eu_stato": "Registered",
+  "n_comuni": 5
+ },
+ "Côtes du Jura": {
+  "regione": "jura",
+  "eu": "PDO-FR-A0155",
+  "eu_stato": "Registered",
+  "n_comuni": 100
+ },
+ "Crémant de Bourgogne": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0676",
+  "eu_stato": "Registered",
+  "n_comuni": 390
+ },
+ "Crémant du Jura": {
+  "regione": "jura",
+  "eu": "PDO-FR-A0740",
+  "eu_stato": "Registered",
+  "n_comuni": 109
+ },
+ "Criots-Bâtard-Montrachet": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0574",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Echezeaux": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0321",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Fixin": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0642",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Gevrey-Chambertin": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0168",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Grands-Echezeaux": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0583",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Griotte-Chambertin": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0562",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Irancy": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0591",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Ladoix": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0590",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "La Grande Rue": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0581",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "La Romanée": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0314",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "La Tâche": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0322",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Latricières-Chambertin": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0564",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "L'Etoile": {
+  "regione": "jura",
+  "eu": "PDO-FR-A0598",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Macvin du Jura": {
+  "regione": "jura",
+  "eu": "PDO-FR-A0192",
+  "eu_stato": "Registered",
+  "n_comuni": 139
+ },
+ "Maranges": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0718",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Marsannay": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0175",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Mazis-Chambertin": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0315",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Mazoyères-Chambertin": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0317",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Meursault": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A1017",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Monthélie": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0654",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Montrachet": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0402",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Morey-Saint-Denis": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0913",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Musigny": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0582",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Nuits-Saint-Georges": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0579",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Pernand-Vergelesses": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0643",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Petit Chablis": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0656",
+  "eu_stato": "Registered",
+  "n_comuni": 17
+ },
+ "Pommard": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0193",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Puligny-Montrachet": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0308",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Richebourg": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0388",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Romanée-Conti": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0584",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Romanée-Saint-Vivant": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0309",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Ruchottes-Chambertin": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0559",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Saint-Aubin": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0822",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Saint-Bris": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0197",
+  "eu_stato": "Registered",
+  "n_comuni": 5
+ },
+ "Saint-Romain": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0167",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Santenay": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0589",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Savigny-lès-Beaune": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0660",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Vézelay": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-02406",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Volnay": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0198",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Vosne-Romanée": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0504",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Vougeot": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0176",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Champagne": {
+  "regione": "champagne",
+  "eu": "PDO-FR-A1359",
+  "eu_stato": "Registered",
+  "n_comuni": 635
+ },
+ "Coteaux champenois": {
+  "regione": "champagne",
+  "eu": "PDO-FR-A1364",
+  "eu_stato": "Registered",
+  "n_comuni": 635
+ },
+ "Rosé des Riceys": {
+  "regione": "champagne",
+  "eu": "PDO-FR-A1363",
+  "eu_stato": "Registered",
+  "n_comuni": 8
+ },
+ "Brulhois": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0984",
+  "eu_stato": "Registered",
+  "n_comuni": 22
+ },
+ "Cahors": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0302",
+  "eu_stato": "Registered",
+  "n_comuni": 45
+ },
+ "Coteaux du Quercy": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0499",
+  "eu_stato": "Registered",
+  "n_comuni": 38
+ },
+ "Côtes de Millau": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0596",
+  "eu_stato": "Registered",
+  "n_comuni": 17
+ },
+ "Entraygues - Le Fel": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0986",
+  "eu_stato": "Registered",
+  "n_comuni": 8
+ },
+ "Estaing": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A1000",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Fronton": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0595",
+  "eu_stato": "Registered",
+  "n_comuni": 20
+ },
+ "Gaillac": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0502",
+  "eu_stato": "Registered",
+  "n_comuni": 73
+ },
+ "Gaillac premières côtes": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0326",
+  "eu_stato": "Registered",
+  "n_comuni": 64
+ },
+ "Marcillac": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0818",
+  "eu_stato": "Registered",
+  "n_comuni": 11
+ },
+ "Bandol": {
+  "regione": "provenza",
+  "eu": "PDO-FR-A0485",
+  "eu_stato": "Registered",
+  "n_comuni": 8
+ },
+ "Bellet": {
+  "regione": "provenza",
+  "eu": "PDO-FR-A0663",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Cassis": {
+  "regione": "provenza",
+  "eu": "PDO-FR-A0396",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Coteaux d'Aix-en-Provence": {
+  "regione": "provenza",
+  "eu": "PDO-FR-A0159",
+  "eu_stato": "Registered",
+  "n_comuni": 49
+ },
+ "Coteaux varois en Provence": {
+  "regione": "provenza",
+  "eu": "PDO-FR-A0725",
+  "eu_stato": "Registered",
+  "n_comuni": 28
+ },
+ "Côtes de Provence": {
+  "regione": "provenza",
+  "eu": "PDO-FR-A0392",
+  "eu_stato": "Registered",
+  "n_comuni": 84
+ },
+ "Les Baux de Provence": {
+  "regione": "provenza",
+  "eu": "PDO-FR-A0272",
+  "eu_stato": "Registered",
+  "n_comuni": 7
+ },
+ "Palette": {
+  "regione": "provenza",
+  "eu": "PDO-FR-A0185",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Beaujolais": {
+  "regione": "beaujolais",
+  "eu": "PDO-FR-A0934",
+  "eu_stato": "Registered",
+  "n_comuni": 96
+ },
+ "Bouzeron": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0576",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Brouilly": {
+  "regione": "beaujolais",
+  "eu": "PDO-FR-A0935",
+  "eu_stato": "Registered",
+  "n_comuni": 6
+ },
+ "Bugey": {
+  "regione": "savoia-e-bugey",
+  "eu": "PDO-FR-A0174",
+  "eu_stato": "Registered",
+  "n_comuni": 68
+ },
+ "Chénas": {
+  "regione": "beaujolais",
+  "eu": "PDO-FR-A1029",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Chiroubles": {
+  "regione": "beaujolais",
+  "eu": "PDO-FR-A0911",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Coteaux du Lyonnais": {
+  "regione": "beaujolais",
+  "eu": "PDO-FR-A0202",
+  "eu_stato": "Registered",
+  "n_comuni": 49
+ },
+ "Côte de Brouilly": {
+  "regione": "beaujolais",
+  "eu": "PDO-FR-A1027",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Fleurie": {
+  "regione": "beaujolais",
+  "eu": "PDO-FR-A0930",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Givry": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0578",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Juliénas": {
+  "regione": "beaujolais",
+  "eu": "PDO-FR-A1025",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Mâcon": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0649",
+  "eu_stato": "Registered",
+  "n_comuni": 91
+ },
+ "Mercurey": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0404",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Montagny": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0403",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Morgon": {
+  "regione": "beaujolais",
+  "eu": "PDO-FR-A1024",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Moulin-à-Vent": {
+  "regione": "beaujolais",
+  "eu": "PDO-FR-A0933",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Pouilly-Fuissé": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0653",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Pouilly-Loché": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0652",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Pouilly-Vinzelles": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0936",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Régnié": {
+  "regione": "beaujolais",
+  "eu": "PDO-FR-A0912",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Roussette de Savoie": {
+  "regione": "savoia-e-bugey",
+  "eu": "PDO-FR-A0173",
+  "eu_stato": "Registered",
+  "n_comuni": 52
+ },
+ "Roussette du Bugey": {
+  "regione": "savoia-e-bugey",
+  "eu": "PDO-FR-A0588",
+  "eu_stato": "Registered",
+  "n_comuni": 68
+ },
+ "Rully": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0937",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Saint-Amour": {
+  "regione": "beaujolais",
+  "eu": "PDO-FR-A1028",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Saint-Véran": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0577",
+  "eu_stato": "Registered",
+  "n_comuni": 7
+ },
+ "Seyssel": {
+  "regione": "savoia-e-bugey",
+  "eu": "PDO-FR-A0679",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Vin de Savoie": {
+  "regione": "savoia-e-bugey",
+  "eu": "PDO-FR-A0681",
+  "eu_stato": "Registered",
+  "n_comuni": 50
+ },
+ "Viré-Clessé": {
+  "regione": "borgogna",
+  "eu": "PDO-FR-A0661",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Clairette du Languedoc": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0486",
+  "eu_stato": "Registered",
+  "n_comuni": 11
+ },
+ "Faugères": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0996",
+  "eu_stato": "Registered",
+  "n_comuni": 7
+ },
+ "Grés de Montpellier": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-03288",
+  "eu_stato": "Applied",
+  "n_comuni": 45
+ },
+ "Languedoc": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0922",
+  "eu_stato": "Registered",
+  "n_comuni": 530
+ },
+ "Montpeyroux": {
+  "regione": "languedoc-roussillon",
+  "eu": null,
+  "eu_stato": null,
+  "n_comuni": 1
+ },
+ "Muscat de Frontignan": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0675",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Muscat de Lunel": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0717",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Muscat de Mireval": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0715",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Picpoul de Pinet": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-N1672",
+  "eu_stato": "Registered",
+  "n_comuni": 6
+ },
+ "Pic Saint-Loup": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-02354",
+  "eu_stato": "Registered",
+  "n_comuni": 17
+ },
+ "Sable de Camargue": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-02848",
+  "eu_stato": "Registered",
+  "n_comuni": 14
+ },
+ "Saint-Chinian": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0203",
+  "eu_stato": "Registered",
+  "n_comuni": 20
+ },
+ "Terrasses du Larzac": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-02084",
+  "eu_stato": "Registered",
+  "n_comuni": 32
+ },
+ "Banyuls": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0672",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Banyuls grand cru": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0673",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Boutenac": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0670",
+  "eu_stato": "Registered",
+  "n_comuni": 10
+ },
+ "Cabardès": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A1011",
+  "eu_stato": "Registered",
+  "n_comuni": 18
+ },
+ "Collioure": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A1049",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Corbières": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0671",
+  "eu_stato": "Registered",
+  "n_comuni": 87
+ },
+ "Côtes du Roussillon": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0919",
+  "eu_stato": "Registered",
+  "n_comuni": 117
+ },
+ "Côtes du Roussillon Villages": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0999",
+  "eu_stato": "Registered",
+  "n_comuni": 36
+ },
+ "Crémant de Limoux": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A1003",
+  "eu_stato": "Registered",
+  "n_comuni": 41
+ },
+ "Fitou": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0195",
+  "eu_stato": "Registered",
+  "n_comuni": 9
+ },
+ "Grand Roussillon": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0721",
+  "eu_stato": "Registered",
+  "n_comuni": 98
+ },
+ "La Clape": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-02113",
+  "eu_stato": "Registered",
+  "n_comuni": 6
+ },
+ "La Livinière": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0667",
+  "eu_stato": "Registered",
+  "n_comuni": 6
+ },
+ "Limoux": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0921",
+  "eu_stato": "Registered",
+  "n_comuni": 41
+ },
+ "Malepère": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0196",
+  "eu_stato": "Registered",
+  "n_comuni": 39
+ },
+ "Maury": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0719",
+  "eu_stato": "Registered",
+  "n_comuni": 4
+ },
+ "Minervois": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0330",
+  "eu_stato": "Registered",
+  "n_comuni": 61
+ },
+ "Muscat de Rivesaltes": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A1102",
+  "eu_stato": "Registered",
+  "n_comuni": 98
+ },
+ "Muscat de Saint-Jean-de-Minervois": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0666",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Rivesaltes": {
+  "regione": "languedoc-roussillon",
+  "eu": "PDO-FR-A0623",
+  "eu_stato": "Registered",
+  "n_comuni": 94
+ },
+ "Béarn": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0597",
+  "eu_stato": "Registered",
+  "n_comuni": 82
+ },
+ "Floc de Gascogne": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0503",
+  "eu_stato": "Registered",
+  "n_comuni": 289
+ },
+ "Irouléguy": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0708",
+  "eu_stato": "Registered",
+  "n_comuni": 15
+ },
+ "Jurançon": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0827",
+  "eu_stato": "Registered",
+  "n_comuni": 25
+ },
+ "Madiran": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0687",
+  "eu_stato": "Registered",
+  "n_comuni": 37
+ },
+ "Pacherenc du Vic-Bilh": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0593",
+  "eu_stato": "Registered",
+  "n_comuni": 37
+ },
+ "Saint-Mont": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0711",
+  "eu_stato": "Registered",
+  "n_comuni": 46
+ },
+ "Tursan": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0734",
+  "eu_stato": "Registered",
+  "n_comuni": 36
+ },
+ "Bourgueil": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0729",
+  "eu_stato": "Registered",
+  "n_comuni": 8
+ },
+ "Châteaumeillant": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0154",
+  "eu_stato": "Registered",
+  "n_comuni": 7
+ },
+ "Cheverny": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0164",
+  "eu_stato": "Registered",
+  "n_comuni": 24
+ },
+ "Chinon": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0395",
+  "eu_stato": "Registered",
+  "n_comuni": 26
+ },
+ "Coteaux du Giennois": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0394",
+  "eu_stato": "Registered",
+  "n_comuni": 14
+ },
+ "Coteaux du Loir": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0299",
+  "eu_stato": "Registered",
+  "n_comuni": 21
+ },
+ "Coteaux du Vendômois": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0166",
+  "eu_stato": "Registered",
+  "n_comuni": 27
+ },
+ "Côte roannaise": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0201",
+  "eu_stato": "Registered",
+  "n_comuni": 14
+ },
+ "Côtes d'Auvergne": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0925",
+  "eu_stato": "Registered",
+  "n_comuni": 59
+ },
+ "Côtes du Forez": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0172",
+  "eu_stato": "Registered",
+  "n_comuni": 17
+ },
+ "Cour-Cheverny": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0304",
+  "eu_stato": "Registered",
+  "n_comuni": 11
+ },
+ "Jasnières": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0393",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Menetou-Salon": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0300",
+  "eu_stato": "Registered",
+  "n_comuni": 10
+ },
+ "Montlouis-sur-Loire": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0169",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Orléans": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0303",
+  "eu_stato": "Registered",
+  "n_comuni": 13
+ },
+ "Orléans-Cléry": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0400",
+  "eu_stato": "Registered",
+  "n_comuni": 5
+ },
+ "Pouilly-Fumé": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0824",
+  "eu_stato": "Registered",
+  "n_comuni": 7
+ },
+ "Pouilly-sur-Loire": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0825",
+  "eu_stato": "Registered",
+  "n_comuni": 7
+ },
+ "Quincy": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0498",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Reuilly": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0727",
+  "eu_stato": "Registered",
+  "n_comuni": 6
+ },
+ "Saint-Nicolas-de-Bourgueil": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0585",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Saint-Pourçain": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0586",
+  "eu_stato": "Registered",
+  "n_comuni": 19
+ },
+ "Sancerre": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0194",
+  "eu_stato": "Registered",
+  "n_comuni": 14
+ },
+ "Touraine": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0501",
+  "eu_stato": "Registered",
+  "n_comuni": 143
+ },
+ "Touraine Noble Joué": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0594",
+  "eu_stato": "Registered",
+  "n_comuni": 5
+ },
+ "Valençay": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0320",
+  "eu_stato": "Registered",
+  "n_comuni": 233
+ },
+ "Vouvray": {
+  "regione": "loira",
+  "eu": "PDO-FR-A0146",
+  "eu_stato": "Registered",
+  "n_comuni": 8
+ },
+ "Château-Grillet": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0587",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Châtillon-en-Diois": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0177",
+  "eu_stato": "Registered",
+  "n_comuni": 11
+ },
+ "Clairette de Die": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0301",
+  "eu_stato": "Registered",
+  "n_comuni": 30
+ },
+ "Condrieu": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0685",
+  "eu_stato": "Registered",
+  "n_comuni": 7
+ },
+ "Cornas": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0697",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Coteaux de Die": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0397",
+  "eu_stato": "Registered",
+  "n_comuni": 31
+ },
+ "Côte Rôtie": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0199",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Côtes du Vivarais": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0390",
+  "eu_stato": "Registered",
+  "n_comuni": 14
+ },
+ "Crémant de Die": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0487",
+  "eu_stato": "Registered",
+  "n_comuni": 30
+ },
+ "Crozes-Hermitage": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0389",
+  "eu_stato": "Registered",
+  "n_comuni": 11
+ },
+ "Grignan-les-Adhémar": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0929",
+  "eu_stato": "Registered",
+  "n_comuni": 21
+ },
+ "Hermitage": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A1002",
+  "eu_stato": "Registered",
+  "n_comuni": 3
+ },
+ "Saint-Joseph": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0200",
+  "eu_stato": "Registered",
+  "n_comuni": 26
+ },
+ "Saint-Péray": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0398",
+  "eu_stato": "Registered",
+  "n_comuni": 2
+ },
+ "Vinsobres": {
+  "regione": "rodano",
+  "eu": "PDO-FR-A0690",
+  "eu_stato": "Registered",
+  "n_comuni": 1
+ },
+ "Saint-Sardos": {
+  "regione": "sud-ovest",
+  "eu": "PDO-FR-A0408",
+  "eu_stato": "Registered",
+  "n_comuni": 23
+ },
+ "Blaye": {
+  "regione": "bordeaux",
+  "eu": "PDO-FR-A0712",
+  "eu_stato": "Registered",
+  "n_comuni": 41
+ }
+}
