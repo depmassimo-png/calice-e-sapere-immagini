@@ -1,0 +1,3309 @@
+[
+ {
+  "nome": "Asti e Moscato d’Asti",
+  "tipo": "DOCG",
+  "n_mappa": 51,
+  "n_dataset": 51,
+  "comuni": [
+   "Acqui Terme",
+   "Alba",
+   "Alice Bel Colle",
+   "Bistagno",
+   "Bubbio",
+   "Calamandrana",
+   "Calosso",
+   "Canelli",
+   "Cassinasco",
+   "Cassine",
+   "Castagnole delle Lanze",
+   "Castel Boglione",
+   "Castel Rocchero",
+   "Castelletto Molina",
+   "Castelnuovo Belbo",
+   "Castiglione Tinella",
+   "Castino",
+   "Cessole",
+   "Coazzolo",
+   "Cossano Belbo",
+   "Costigliole d'Asti",
+   "Fontanile",
+   "Grognardo",
+   "Incisa Scapaccino",
+   "Loazzolo",
+   "Mango",
+   "Maranzana",
+   "Moasca",
+   "Mombaruzzo",
+   "Monastero Bormida",
+   "Montabone",
+   "Neive",
+   "Neviglie",
+   "Nizza Monferrato",
+   "Perletto",
+   "Quaranti",
+   "Ricaldone",
+   "Rocchetta Belbo",
+   "Rocchetta Palafea",
+   "San Giorgio Scarampi",
+   "San Marzano Oliveto",
+   "Santa Vittoria d'Alba",
+   "Santo Stefano Belbo",
+   "Serralunga d'Alba",
+   "Sessame",
+   "Strevi",
+   "Terzo",
+   "Treiso",
+   "Trezzo Tinella",
+   "Vesime",
+   "Visone"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2026-11/disciplinare-asti-13.03.26-gu-68.pdf",
+  "area": [
+   "9 communes in the province of Alessandria, 28 in Asti and 13 in Cuneo whole, plus the frazioni Como and San Rocco Seno d'Elvio of Alba (art. 3)"
+  ],
+  "refs": [
+   [
+    "AIS copy of the disciplinare Asti DOCG (consolidated text, last amendment DM 26.08.2024)",
+    "https://aisitalia.it/Disciplinari/Piemonte/DOCG/Asti.pdf"
+   ],
+   [
+    "AIS copy of the Canelli DOCG disciplinare (Reg. (EU) 2023/1327)",
+    "https://aisitalia.it/Disciplinari/Piemonte/DOCG/Canelli.pdf"
+   ],
+   [
+    "Regione Piemonte, Qualche dato sul vino piemontese oggi (2024 harvest; bottles from Valoritalia)",
+    "https://www.regione.piemonte.it/web/media/48028/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Asti DOCG",
+    "https://italianwinecentral.com/denomination/asti-docg/"
+   ],
+   [
+    "Winemag.it, Docg del Piemonte: 622 nuovi ettari",
+    "https://www.winemag.it/cresce-vigneto-docg-piemonte-622-ettari-barolo-barbaresco-gavi-asti-alta-langa/"
+   ],
+   [
+    "Vignaioli Piemontesi, L'Annata Vitivinicola in Piemonte 2025",
+    "https://www.vignaioli.it/wp-content/uploads/2025/12/L_Annata-Vitivinicola-in-Piemonte-2025.pdf"
+   ]
+  ]
+ },
+ {
+  "nome": "Barbaresco",
+  "tipo": "DOCG",
+  "n_mappa": 4,
+  "n_dataset": 4,
+  "comuni": [
+   "Alba",
+   "Barbaresco",
+   "Neive",
+   "Treiso"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/docg_barbaresco_.pdf",
+  "area": [
+   "Barbaresco, Neive and Treiso whole, plus part of the frazione San Rocco Seno d'Elvio, once in Barbaresco and now in the commune of Alba (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Barbaresco DOCG (consolidated text, last amendment DM 17.04.2015)",
+    "https://www.regione.piemonte.it/web/media/6408/download"
+   ],
+   [
+    "Gazzetta d'Alba, L'analisi: le nuove annate di Barbaresco, Barolo e Roero (G. Montaldo, 26 Jan 2026)",
+    "https://www.gazzettadalba.it/2026/01/lanalisi-le-nuove-annate-di-barbaresco-barolo-e-roero/"
+   ],
+   [
+    "Gazzetta d'Alba, Barolo, Barbaresco e Roero: il debutto di annate di valore (G. Montaldo, 16 Jan 2025)",
+    "https://www.gazzettadalba.it/2025/01/barolo-barbaresco-e-roero-per-i-grandi-rossi-ce-il-debutto-di-annate-di-valore/"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Vertdevin, Grandi Langhe 2025 (Consorzio Barolo Barbaresco Alba Langhe e Dogliani key figures)",
+    "https://vertdevin.com/en/grandi-langhe-2025-and-barolo-barbaresco-world-opening-2025/"
+   ],
+   [
+    "Italian Wine Central, Barbaresco DOCG",
+    "https://italianwinecentral.com/denomination/barbaresco-docg/"
+   ],
+   [
+    "Gambero Rosso, interview with Sergio Germano (Jul 2025)",
+    "https://www.gamberorosso.it/notizie/vino/crisi-vino-piemonte-sergio-germano/"
+   ]
+  ]
+ },
+ {
+  "nome": "Barolo",
+  "tipo": "DOCG",
+  "n_mappa": 11,
+  "n_dataset": 11,
+  "comuni": [
+   "Barolo",
+   "Castiglione Falletto",
+   "Cherasco",
+   "Diano d'Alba",
+   "Grinzane Cavour",
+   "La Morra",
+   "Monforte d'Alba",
+   "Novello",
+   "Roddi",
+   "Serralunga d'Alba",
+   "Verduno"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/docg_barolo.pdf",
+  "area": [
+   "11 communes in the province of Cuneo: Barolo, Castiglione Falletto and Serralunga d'Alba whole; Monforte d'Alba, Novello, La Morra, Verduno, Grinzane Cavour, Diano d'Alba, Cherasco and Roddi in part (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Barolo DOCG (consolidated text, last amendment DM 17.04.2015)",
+    "https://www.regione.piemonte.it/web/media/6424/download"
+   ],
+   [
+    "Gazzetta d'Alba, L'analisi: le nuove annate di Barbaresco, Barolo e Roero (G. Montaldo, 26 Jan 2026)",
+    "https://www.gazzettadalba.it/2026/01/lanalisi-le-nuove-annate-di-barbaresco-barolo-e-roero/"
+   ],
+   [
+    "Gazzetta d'Alba, Barolo, Barbaresco e Roero: il debutto di annate di valore (G. Montaldo, 16 Jan 2025)",
+    "https://www.gazzettadalba.it/2025/01/barolo-barbaresco-e-roero-per-i-grandi-rossi-ce-il-debutto-di-annate-di-valore/"
+   ],
+   [
+    "Regione Piemonte, Qualche dato sul vino piemontese oggi (2024 harvest; bottles from Valoritalia)",
+    "https://www.regione.piemonte.it/web/media/48028/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Vertdevin, Grandi Langhe 2025 (Consorzio Barolo Barbaresco Alba Langhe e Dogliani key figures)",
+    "https://vertdevin.com/en/grandi-langhe-2025-and-barolo-barbaresco-world-opening-2025/"
+   ],
+   [
+    "Italian Wine Central, Barolo DOCG",
+    "https://italianwinecentral.com/denomination/barolo-docg/"
+   ],
+   [
+    "Regione Piemonte, DD 642/A1701B/2026, graduatoria Barolo 2026",
+    "https://www.regione.piemonte.it/web/media/57310/download"
+   ],
+   [
+    "Winefriend, Barolo",
+    "https://winefriend.org/barolo/"
+   ]
+  ]
+ },
+ {
+  "nome": "Dolcetto di Diano d’Alba o Diano d’Alba",
+  "tipo": "DOCG",
+  "n_mappa": 1,
+  "n_dataset": 1,
+  "comuni": [
+   "Diano d'Alba"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/docg_dolcetto_di_diano_dalba_o_diano_dalba.pdf",
+  "area": [
+   "the whole commune of Diano d'Alba, province of Cuneo (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Dolcetto di Diano d'Alba DOCG (consolidated text, last amendment DM 17.04.2015)",
+    "https://www.regione.piemonte.it/web/media/6413/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Vertdevin, Grandi Langhe 2025 (Consorzio Barolo Barbaresco Alba Langhe e Dogliani key figures)",
+    "https://vertdevin.com/en/grandi-langhe-2025-and-barolo-barbaresco-world-opening-2025/"
+   ],
+   [
+    "Italian Wine Central, Dolcetto di Diano d'Alba / Diano d'Alba DOCG",
+    "https://italianwinecentral.com/denomination/dolcetto-di-diano-dalba-diano-dalba-docg/"
+   ]
+  ]
+ },
+ {
+  "nome": "Gattinara",
+  "tipo": "DOCG",
+  "n_mappa": 1,
+  "n_dataset": 1,
+  "comuni": [
+   "Gattinara"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/docg_gattinara.pdf",
+  "area": [
+   "the commune of Gattinara, province of Vercelli (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Gattinara DOCG (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6416/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Gattinara DOCG",
+    "https://italianwinecentral.com/denomination/gattinara-docg/"
+   ],
+   [
+    "Winefriend, Northern Piemonte Report 2026",
+    "https://winefriend.org/wp-content/uploads/2026/06/N-Piemonte-report-2026.pdf"
+   ]
+  ]
+ },
+ {
+  "nome": "Gavi o Cortese di Gavi",
+  "tipo": "DOCG",
+  "n_mappa": 11,
+  "n_dataset": 11,
+  "comuni": [
+   "Bosio",
+   "Capriata d'Orba",
+   "Carrosio",
+   "Francavilla Bisio",
+   "Gavi",
+   "Novi Ligure",
+   "Parodi Ligure",
+   "Pasturana",
+   "San Cristoforo",
+   "Serravalle Scrivia",
+   "Tassarolo"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2021-09/d.m._6_agosto_2021_-_g.u._n._201_del_23.08.21.pdf",
+  "area": [
+   "5 communes whole and 6 in part, province of Alessandria (art. 3)"
+  ],
+  "refs": [
+   [
+    "AIS copy of the disciplinare Gavi DOCG (consolidated text, last amendment DM 06.08.2021)",
+    "https://aisitalia.it/Disciplinari/Piemonte/DOCG/Gavi o Cortese di Gavi.pdf"
+   ],
+   [
+    "Regione Piemonte, Qualche dato sul vino piemontese oggi (2024 harvest; bottles from Valoritalia)",
+    "https://www.regione.piemonte.it/web/media/48028/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Gavi / Cortese di Gavi DOCG",
+    "https://italianwinecentral.com/denomination/gavi-docg/"
+   ],
+   [
+    "The Buyer, Consorzio reveals first insights from Gavi DOCG 2024 vintage",
+    "https://the-buyer.net/insight/consorzio-reveals-first-insights-from-gavi-docg-2024-vintage"
+   ],
+   [
+    "Wine with Seth, Gavi / Cortese di Gavi DOCG",
+    "https://www.winewithseth.com/winewiki/gavi-cortese-di-gavi-docg/"
+   ],
+   [
+    "Regione Piemonte, Gavi DOCG graduatoria 2024",
+    "https://www.regione.piemonte.it/web/media/42068/download"
+   ]
+  ]
+ },
+ {
+  "nome": "Ghemme",
+  "tipo": "DOCG",
+  "n_mappa": 2,
+  "n_dataset": 2,
+  "comuni": [
+   "Ghemme",
+   "Romagnano Sesia"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2025-10/docg_ghemme_disciplinare_consolidato_2025.pdf",
+  "area": [
+   "parts of Ghemme and Romagnano Sesia, province of Novara (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Ghemme DOCG (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6417/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Ghemme DOCG",
+    "https://italianwinecentral.com/denomination/ghemme-docg/"
+   ]
+  ]
+ },
+ {
+  "nome": "Nizza",
+  "tipo": "DOCG",
+  "n_mappa": 18,
+  "n_dataset": 18,
+  "comuni": [
+   "Agliano Terme",
+   "Belveglio",
+   "Bruno",
+   "Calamandrana",
+   "Castel Boglione",
+   "Castel Rocchero",
+   "Castelnuovo Belbo",
+   "Castelnuovo Calcea",
+   "Cortiglione",
+   "Incisa Scapaccino",
+   "Moasca",
+   "Mombaruzzo",
+   "Mombercelli",
+   "Nizza Monferrato",
+   "Rocchetta Palafea",
+   "San Marzano Oliveto",
+   "Vaglio Serra",
+   "Vinchio"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2021-04/mipaaf_2021_0122832_dm_nizza_dopmodificaordinariadisciplinarediproduzione.pdf",
+  "area": [
+   "18 communes in the province of Asti (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Nizza DOCG (consolidated text, last amendment Provvedimento 19.11.2014)",
+    "https://www.regione.piemonte.it/web/media/6426/download"
+   ],
+   [
+    "Nizza DOCG disciplinare with EU publication (Reg. (EU) 2019/953), hosted by Cantina di Vinchio",
+    "https://cdn.vinchio.com/wp-content/uploads/2023/04/Disciplinare-con-pubblicazione-europea-Nizza-DOCG.pdf"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Nizza DOCG",
+    "https://italianwinecentral.com/denomination/nizza-docg/"
+   ],
+   [
+    "Il Nizza, Press kit 2025",
+    "https://ilnizza.net/public/file/press/-20251006113314-PRESSKIT2025.pdf"
+   ],
+   [
+    "Michele Chiarlo, The Consorzio del Nizza DOCG is officially recognized",
+    "https://www.michelechiarlo.it/en/news-en/the-consorzio-del-nizza-docg-is-officially-recognized/"
+   ]
+  ]
+ },
+ {
+  "nome": "Roero",
+  "tipo": "DOCG",
+  "n_mappa": 19,
+  "n_dataset": 19,
+  "comuni": [
+   "Baldissero d'Alba",
+   "Canale",
+   "Castagnito",
+   "Castellinaldo d'Alba",
+   "Corneliano d'Alba",
+   "Govone",
+   "Guarene",
+   "Magliano Alfieri",
+   "Montaldo Roero",
+   "Monteu Roero",
+   "Monticello d'Alba",
+   "Montà",
+   "Piobesi d'Alba",
+   "Pocapaglia",
+   "Priocca",
+   "Santa Vittoria d'Alba",
+   "Santo Stefano Roero",
+   "Sommariva Perno",
+   "Vezza d'Alba"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/docg_roero_disciplinare_con_revisioni_accettate.pdf",
+  "area": [
+   "4 communes whole and 15 in part, province of Cuneo (art. 3)"
+  ],
+  "refs": [
+   [
+    "AIS copy of the disciplinare Roero DOCG (consolidated text, last amendment Reg. (EU) 2022/2044)",
+    "https://aisitalia.it/Disciplinari/Piemonte/DOCG/Roero.pdf"
+   ],
+   [
+    "Gazzetta d'Alba, L'analisi: le nuove annate di Barbaresco, Barolo e Roero (G. Montaldo, 26 Jan 2026)",
+    "https://www.gazzettadalba.it/2026/01/lanalisi-le-nuove-annate-di-barbaresco-barolo-e-roero/"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Roero DOCG",
+    "https://italianwinecentral.com/denomination/roero-docg/"
+   ],
+   [
+    "Regione Piemonte, DD 396/2024, graduatoria Roero Arneis 2024",
+    "https://www.regione.piemonte.it/governo/bollettino/abbonati/2024/22/attach/dda1700000396_10400.pdf"
+   ],
+   [
+    "Winefriend, Is Piemonte becoming a white wine region?",
+    "https://winefriend.org/piemonte-white-wine-region/"
+   ]
+  ]
+ },
+ {
+  "nome": "Ruchè di Castagnole Monferrato",
+  "tipo": "DOCG",
+  "n_mappa": 7,
+  "n_dataset": 7,
+  "comuni": [
+   "Castagnole Monferrato",
+   "Grana Monferrato",
+   "Montemagno Monferrato",
+   "Portacomaro",
+   "Refrancore",
+   "Scurzolengo",
+   "Viarigi"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/docg_ruche_di_castagnole_monferrato.pdf",
+  "area": [
+   "7 communes in the province of Asti (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Ruchè di Castagnole Monferrato DOCG (consolidated text, last amendment DM 09.07.2014)",
+    "https://www.regione.piemonte.it/web/media/6418/download"
+   ],
+   [
+    "Vignaioli Piemontesi and Regione Piemonte, L'Annata Vitivinicola in Piemonte 2025",
+    "https://www.vignaioli.it/wp-content/uploads/2025/12/L_Annata-Vitivinicola-in-Piemonte-2025.pdf"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Ruchè di Castagnole Monferrato DOCG",
+    "https://italianwinecentral.com/denomination/ruche-di-castagnole-monferrato-docg/"
+   ],
+   [
+    "Winefriend, Is Piemonte becoming a white wine region?",
+    "https://winefriend.org/piemonte-white-wine-region/"
+   ]
+  ]
+ },
+ {
+  "nome": "Alba",
+  "tipo": "DOC",
+  "n_mappa": 54,
+  "n_dataset": 54,
+  "comuni": [
+   "Alba",
+   "Baldissero d'Alba",
+   "Barbaresco",
+   "Barolo",
+   "Bastia Mondovì",
+   "Bra",
+   "Canale",
+   "Castagnito",
+   "Castellinaldo d'Alba",
+   "Castiglione Falletto",
+   "Castiglione Tinella",
+   "Cherasco",
+   "Cigliè",
+   "Clavesana",
+   "Corneliano d'Alba",
+   "Cossano Belbo",
+   "Diano d'Alba",
+   "Dogliani",
+   "Farigliano",
+   "Govone",
+   "Grinzane Cavour",
+   "Guarene",
+   "La Morra",
+   "Magliano Alfieri",
+   "Mango",
+   "Monchiero",
+   "Monforte d'Alba",
+   "Montaldo Roero",
+   "Montelupo Albese",
+   "Monteu Roero",
+   "Monticello d'Alba",
+   "Montà",
+   "Narzole",
+   "Neive",
+   "Neviglie",
+   "Novello",
+   "Piobesi d'Alba",
+   "Pocapaglia",
+   "Priocca",
+   "Rocca Cigliè",
+   "Rocchetta Belbo",
+   "Roddi",
+   "Roddino",
+   "Rodello",
+   "Santa Vittoria d'Alba",
+   "Santo Stefano Belbo",
+   "Santo Stefano Roero",
+   "Serralunga d'Alba",
+   "Sinio",
+   "Sommariva Perno",
+   "Treiso",
+   "Trezzo Tinella",
+   "Verduno",
+   "Vezza d'Alba"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_alba.pdf",
+  "area": [
+   "34 communes whole (Camo now part of Santo Stefano Belbo) and 21 in part, province of Cuneo (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Alba DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6439/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Alba DOC",
+    "https://italianwinecentral.com/denomination/alba-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Albugnano",
+  "tipo": "DOC",
+  "n_mappa": 4,
+  "n_dataset": 4,
+  "comuni": [
+   "Albugnano",
+   "Castelnuovo Don Bosco",
+   "Passerano Marmorito",
+   "Pino d'Asti"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_albugnano.pdf",
+  "area": [
+   "4 communes in the province of Asti (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Albugnano DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6427/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Albugnano DOC",
+    "https://italianwinecentral.com/denomination/albugnano-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Barbera del Monferrato",
+  "tipo": "DOC",
+  "n_mappa": 212,
+  "n_dataset": 212,
+  "comuni": [
+   "Acqui Terme",
+   "Agliano Terme",
+   "Albugnano",
+   "Alfiano Natta",
+   "Alice Bel Colle",
+   "Altavilla Monferrato",
+   "Antignano",
+   "Aramengo",
+   "Asti",
+   "Azzano d'Asti",
+   "Baldichieri d'Asti",
+   "Bassignana",
+   "Belforte Monferrato",
+   "Belveglio",
+   "Bergamasco",
+   "Berzano di San Pietro",
+   "Bistagno",
+   "Borgoratto Alessandrino",
+   "Bruno",
+   "Bubbio",
+   "Buttigliera d'Asti",
+   "Calamandrana",
+   "Calliano Monferrato",
+   "Calosso",
+   "Camagna Monferrato",
+   "Camerano Casasco",
+   "Camino",
+   "Canelli",
+   "Cantarana",
+   "Capriata d'Orba",
+   "Capriglio",
+   "Carentino",
+   "Carpeneto",
+   "Cartosio",
+   "Casale Monferrato",
+   "Casorzo Monferrato",
+   "Cassinasco",
+   "Cassine",
+   "Cassinelle",
+   "Castagnole Monferrato",
+   "Castagnole delle Lanze",
+   "Castel Boglione",
+   "Castel Rocchero",
+   "Castell'Alfero",
+   "Castellero",
+   "Castelletto Merli",
+   "Castelletto Molina",
+   "Castelletto Monferrato",
+   "Castelletto d'Erro",
+   "Castelletto d'Orba",
+   "Castello di Annone",
+   "Castelnuovo Belbo",
+   "Castelnuovo Bormida",
+   "Castelnuovo Calcea",
+   "Castelnuovo Don Bosco",
+   "Cavatore",
+   "Cella Monte",
+   "Celle Enomondo",
+   "Cereseto",
+   "Cerreto d'Asti",
+   "Cerrina Monferrato",
+   "Cerro Tanaro",
+   "Cessole",
+   "Chiusano d'Asti",
+   "Cinaglio",
+   "Cisterna d'Asti",
+   "Coazzolo",
+   "Cocconato",
+   "Coniolo",
+   "Conzano",
+   "Corsione",
+   "Cortandone",
+   "Cortanze",
+   "Cortazzone",
+   "Cortiglione",
+   "Cossombrato",
+   "Costigliole d'Asti",
+   "Cremolino",
+   "Cunico",
+   "Denice",
+   "Dusino San Michele",
+   "Ferrere",
+   "Fontanile",
+   "Frascaro",
+   "Frassinello Monferrato",
+   "Frinco",
+   "Fubine Monferrato",
+   "Gabiano",
+   "Gamalero",
+   "Grana Monferrato",
+   "Grazzano Badoglio",
+   "Grognardo",
+   "Incisa Scapaccino",
+   "Isola d'Asti",
+   "Lerma",
+   "Loazzolo",
+   "Lu e Cuccaro Monferrato",
+   "Malvicino",
+   "Maranzana",
+   "Maretto",
+   "Masio",
+   "Melazzo",
+   "Merana",
+   "Mirabello Monferrato",
+   "Moasca",
+   "Molare",
+   "Mombaldone",
+   "Mombaruzzo",
+   "Mombello Monferrato",
+   "Mombercelli",
+   "Monale",
+   "Monastero Bormida",
+   "Moncalvo",
+   "Moncestino",
+   "Moncucco Torinese",
+   "Mongardino",
+   "Montabone",
+   "Montafia",
+   "Montaldeo",
+   "Montaldo Bormida",
+   "Montaldo Scarampi",
+   "Montecastello",
+   "Montechiaro d'Acqui",
+   "Montechiaro d'Asti",
+   "Montegrosso d'Asti",
+   "Montemagno Monferrato",
+   "Montiglio Monferrato",
+   "Moransengo-Tonengo",
+   "Morbello",
+   "Morsasco",
+   "Murisengo Monferrato",
+   "Nizza Monferrato",
+   "Occimiano",
+   "Odalengo Grande",
+   "Odalengo Piccolo",
+   "Olivola",
+   "Olmo Gentile",
+   "Orsara Bormida",
+   "Ottiglio",
+   "Ovada",
+   "Ozzano Monferrato",
+   "Pareto",
+   "Passerano Marmorito",
+   "Pecetto di Valenza",
+   "Penango",
+   "Piea",
+   "Pietra Marazzi",
+   "Pino d'Asti",
+   "Piovà Massaia",
+   "Pomaro Monferrato",
+   "Pontestura",
+   "Ponti",
+   "Ponzano Monferrato",
+   "Ponzone",
+   "Portacomaro",
+   "Prasco",
+   "Predosa",
+   "Quaranti",
+   "Quargnento",
+   "Refrancore",
+   "Revigliasco d'Asti",
+   "Ricaldone",
+   "Rivalta Bormida",
+   "Rivarone",
+   "Roatto",
+   "Robella",
+   "Rocca Grimalda",
+   "Rocca d'Arazzo",
+   "Roccaverano",
+   "Rocchetta Palafea",
+   "Rocchetta Tanaro",
+   "Rosignano Monferrato",
+   "Sala Monferrato",
+   "San Damiano d'Asti",
+   "San Giorgio Monferrato",
+   "San Giorgio Scarampi",
+   "San Martino Alfieri",
+   "San Marzano Oliveto",
+   "San Paolo Solbrito",
+   "San Salvatore Monferrato",
+   "Scurzolengo",
+   "Serole",
+   "Serralunga di Crea",
+   "Sessame",
+   "Settime",
+   "Sezzadio",
+   "Silvano d'Orba",
+   "Soglio",
+   "Solonghello",
+   "Spigno Monferrato",
+   "Strevi",
+   "Tagliolo Monferrato",
+   "Terruggia",
+   "Terzo",
+   "Tigliole",
+   "Tonco",
+   "Treville",
+   "Trisobbio",
+   "Vaglio Serra",
+   "Valenza",
+   "Valfenera",
+   "Vesime",
+   "Viale",
+   "Viarigi",
+   "Vigliano d'Asti",
+   "Vignale Monferrato",
+   "Villa San Secondo",
+   "Villadeati",
+   "Villafranca d'Asti",
+   "Villamiroglio",
+   "Vinchio",
+   "Visone"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_barbera_del_monferrato.pdf",
+  "area": [
+   "Alto and Basso Monferrato communes of the province of Alessandria and the Barbera communes of the province of Asti; Casale Monferrato, Coniolo, Occimiano and Mirabello Monferrato only on the hills right of the Po (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Barbera del Monferrato DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6429/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Barbera del Monferrato DOC",
+    "https://italianwinecentral.com/denomination/barbera-del-monferrato-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Barbera d’Alba",
+  "tipo": "DOC",
+  "n_mappa": 53,
+  "n_dataset": 53,
+  "comuni": [
+   "Alba",
+   "Albaretto della Torre",
+   "Baldissero d'Alba",
+   "Barbaresco",
+   "Barolo",
+   "Borgomale",
+   "Bra",
+   "Canale",
+   "Castagnito",
+   "Castellinaldo d'Alba",
+   "Castiglione Falletto",
+   "Castiglione Tinella",
+   "Castino",
+   "Cherasco",
+   "Corneliano d'Alba",
+   "Cortemilia",
+   "Cossano Belbo",
+   "Diano d'Alba",
+   "Govone",
+   "Grinzane Cavour",
+   "Guarene",
+   "La Morra",
+   "Magliano Alfieri",
+   "Mango",
+   "Monchiero",
+   "Monforte d'Alba",
+   "Montaldo Roero",
+   "Montelupo Albese",
+   "Monteu Roero",
+   "Monticello d'Alba",
+   "Montà",
+   "Narzole",
+   "Neive",
+   "Neviglie",
+   "Novello",
+   "Perletto",
+   "Piobesi d'Alba",
+   "Pocapaglia",
+   "Priocca",
+   "Rocchetta Belbo",
+   "Roddi",
+   "Roddino",
+   "Rodello",
+   "Santa Vittoria d'Alba",
+   "Santo Stefano Belbo",
+   "Santo Stefano Roero",
+   "Serralunga d'Alba",
+   "Sinio",
+   "Sommariva Perno",
+   "Treiso",
+   "Trezzo Tinella",
+   "Verduno",
+   "Vezza d'Alba"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2021-09/barbara_dalba_doc-_dm_6.08.2021_di_modifica_ordinaria.pdf",
+  "area": [
+   "41 communes whole and 13 in part, province of Cuneo (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, Barbera d'Alba DOC, DM 6 August 2021 with consolidated disciplinare",
+    "https://www.regione.piemonte.it/web/media/24707/download"
+   ],
+   [
+    "Regione Piemonte, disciplinare Barbera d'Alba DOC (consolidated text, last amendment DM 17.04.2015)",
+    "https://www.regione.piemonte.it/web/media/6428/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Barbera d'Alba DOC",
+    "https://italianwinecentral.com/denomination/barbera-dalba-doc/"
+   ],
+   [
+    "Vertdevin, Grandi Langhe 2025 (Consorzio Barolo Barbaresco Alba Langhe e Dogliani key figures)",
+    "https://vertdevin.com/en/grandi-langhe-2025-and-barolo-barbaresco-world-opening-2025/"
+   ]
+  ]
+ },
+ {
+  "nome": "Boca",
+  "tipo": "DOC",
+  "n_mappa": 5,
+  "n_dataset": 5,
+  "comuni": [
+   "Boca",
+   "Cavallirio",
+   "Grignasco",
+   "Maggiora",
+   "Prato Sesia"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_boca.pdf",
+  "area": [
+   "Boca whole; parts of Maggiora, Cavallirio, Prato Sesia and Grignasco, province of Novara (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Boca DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6430/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Boca DOC",
+    "https://italianwinecentral.com/denomination/boca-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Bramaterra",
+  "tipo": "DOC",
+  "n_mappa": 7,
+  "n_dataset": 7,
+  "comuni": [
+   "Brusnengo",
+   "Curino",
+   "Lozzolo",
+   "Masserano",
+   "Roasio",
+   "Sostegno",
+   "Villa del Bosco"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_bramaterra.pdf",
+  "area": [
+   "7 communes in the provinces of Biella and Vercelli, hill land north of SS 142 (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Bramaterra DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6431/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Bramaterra DOC",
+    "https://italianwinecentral.com/denomination/bramaterra-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Calosso",
+  "tipo": "DOC",
+  "n_mappa": 3,
+  "n_dataset": 3,
+  "comuni": [
+   "Calosso",
+   "Castagnole delle Lanze",
+   "Costigliole d'Asti"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_calosso.pdf",
+  "area": [
+   "3 communes in the province of Asti (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Calosso DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6432/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Calosso DOC",
+    "https://italianwinecentral.com/denomination/calosso-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Canavese",
+  "tipo": "DOC",
+  "n_mappa": 104,
+  "n_dataset": 104,
+  "comuni": [
+   "Agliè",
+   "Albiano d'Ivrea",
+   "Alice Castello",
+   "Andrate",
+   "Azeglio",
+   "Bairo",
+   "Balangero",
+   "Baldissero Canavese",
+   "Banchette",
+   "Barbania",
+   "Barone Canavese",
+   "Bollengo",
+   "Borgiallo",
+   "Borgofranco d'Ivrea",
+   "Borgomasino",
+   "Burolo",
+   "Busano",
+   "Cafasse",
+   "Caluso",
+   "Candia Canavese",
+   "Caravino",
+   "Carema",
+   "Cascinette d'Ivrea",
+   "Castellamonte",
+   "Castelnuovo Nigra",
+   "Cavaglià",
+   "Chiaverano",
+   "Chiesanuova",
+   "Ciconio",
+   "Cintano",
+   "Coassolo Torinese",
+   "Colleretto Castelnuovo",
+   "Colleretto Giacosa",
+   "Corio",
+   "Cossano Canavese",
+   "Cuceglio",
+   "Cuorgnè",
+   "Dorzano",
+   "Favria",
+   "Feletto",
+   "Fiorano Canavese",
+   "Forno Canavese",
+   "Front",
+   "Germagnano",
+   "Ivrea",
+   "Lanzo Torinese",
+   "Lessolo",
+   "Levone",
+   "Loranzè",
+   "Lusigliè",
+   "Maglione",
+   "Mazzè",
+   "Mercenasco",
+   "Moncrivello",
+   "Montalenghe",
+   "Montalto Dora",
+   "Nomaglio",
+   "Oglianico",
+   "Orio Canavese",
+   "Ozegna",
+   "Palazzo Canavese",
+   "Parella",
+   "Pavone Canavese",
+   "Perosa Canavese",
+   "Pertusio",
+   "Piverone",
+   "Pont Canavese",
+   "Prascorsano",
+   "Pratiglione",
+   "Quagliuzzo",
+   "Quassolo",
+   "Quincinetto",
+   "Rivara",
+   "Rivarolo Canavese",
+   "Romano Canavese",
+   "Roppolo",
+   "Salassa",
+   "Salerano Canavese",
+   "Salussola",
+   "Samone",
+   "San Carlo Canavese",
+   "San Colombano Belmonte",
+   "San Giorgio Canavese",
+   "San Giusto Canavese",
+   "San Martino Canavese",
+   "San Ponso",
+   "Scarmagno",
+   "Settimo Rottaro",
+   "Settimo Vittone",
+   "Strambinello",
+   "Strambino",
+   "Tavagnasco",
+   "Torre Canavese",
+   "Val di Chy",
+   "Valperga",
+   "Vauda Canavese",
+   "Vestignè",
+   "Vialfrè",
+   "Vidracco",
+   "Villareggia",
+   "Vische",
+   "Vistrorio",
+   "Viverone",
+   "Zimone"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_canavese.pdf",
+  "area": [
+   "104 communes after the 2019 merger that created Val di Chy: most in the province of Turin, plus Cavaglià, Dorzano, Roppolo, Salussola, Viverone and Zimone (Biella) and Alice Castello and Moncrivello (Vercelli), all whole (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Canavese DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6433/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Canavese DOC",
+    "https://italianwinecentral.com/denomination/canavese-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Carema",
+  "tipo": "DOC",
+  "n_mappa": 1,
+  "n_dataset": 1,
+  "comuni": [
+   "Carema"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_carema.pdf",
+  "area": [
+   "the commune of Carema, province of Turin (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Carema DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6434/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Carema DOC",
+    "https://italianwinecentral.com/denomination/carema-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Cisterna d’Asti",
+  "tipo": "DOC",
+  "n_mappa": 13,
+  "n_dataset": 13,
+  "comuni": [
+   "Antignano",
+   "Canale",
+   "Cantarana",
+   "Castellinaldo d'Alba",
+   "Cisterna d'Asti",
+   "Ferrere",
+   "Govone",
+   "Monteu Roero",
+   "Montà",
+   "San Damiano d'Asti",
+   "San Martino Alfieri",
+   "Santo Stefano Roero",
+   "Vezza d'Alba"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_cisterna_dasti.pdf",
+  "area": [
+   "6 communes in the province of Asti and 7 in the province of Cuneo (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Cisterna d'Asti DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6435/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Cisterna d'Asti DOC",
+    "https://italianwinecentral.com/denomination/cisterna-dasti-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Colli Tortonesi",
+  "tipo": "DOC",
+  "n_mappa": 46,
+  "n_dataset": 46,
+  "comuni": [
+   "Albera Ligure",
+   "Arquata Scrivia",
+   "Avolasca",
+   "Berzano di Tortona",
+   "Borghetto di Borbera",
+   "Brignano-Frascata",
+   "Cabella Ligure",
+   "Cantalupo Ligure",
+   "Carbonara Scrivia",
+   "Carezzano",
+   "Carrega Ligure",
+   "Casalnoceto",
+   "Casasco",
+   "Cassano Spinola",
+   "Castellania Coppi",
+   "Castellar Guidobono",
+   "Cerreto Grue",
+   "Costa Vescovato",
+   "Dernice",
+   "Fabbrica Curone",
+   "Garbagna",
+   "Gremiasco",
+   "Grondona",
+   "Momperone",
+   "Mongiardino Ligure",
+   "Monleale",
+   "Montacuto",
+   "Montegioco",
+   "Montemarzino",
+   "Paderna",
+   "Pozzol Groppo",
+   "Roccaforte Ligure",
+   "Rocchetta Ligure",
+   "San Sebastiano Curone",
+   "Sant'Agata Fossili",
+   "Sardigliano",
+   "Sarezzano",
+   "Spineto Scrivia",
+   "Stazzano",
+   "Tortona",
+   "Vignole Borbera",
+   "Viguzzolo",
+   "Villalvernia",
+   "Villaromagnano",
+   "Volpedo",
+   "Volpeglino"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_colli_tortonesi.pdf",
+  "area": [
+   "46 communes in the province of Alessandria and part of Arquata Scrivia, right bank of the Scrivia (art. 3; art. 9 speaks of thirty communes)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Colli Tortonesi DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6436/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Colli Tortonesi DOC",
+    "https://italianwinecentral.com/denomination/colli-tortonesi-doc/"
+   ],
+   [
+    "Winefriend, Is Piemonte becoming a white wine region?",
+    "https://winefriend.org/piemonte-white-wine-region/"
+   ]
+  ]
+ },
+ {
+  "nome": "Collina Torinese",
+  "tipo": "DOC",
+  "n_mappa": 28,
+  "n_dataset": 28,
+  "comuni": [
+   "Andezeno",
+   "Arignano",
+   "Baldissero Torinese",
+   "Brozolo",
+   "Brusasco",
+   "Casalborgone",
+   "Castagneto Po",
+   "Castiglione Torinese",
+   "Cavagnolo",
+   "Chieri",
+   "Cinzano",
+   "Gassino Torinese",
+   "Lauriano",
+   "Marentino",
+   "Mombello di Torino",
+   "Moncalieri",
+   "Montaldo Torinese",
+   "Monteu da Po",
+   "Moriondo Torinese",
+   "Pavarolo",
+   "Pecetto Torinese",
+   "Pino Torinese",
+   "Riva presso Chieri",
+   "Rivalba",
+   "San Raffaele Cimena",
+   "San Sebastiano da Po",
+   "Sciolze",
+   "Verrua Savoia"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_collina_torinese.pdf",
+  "area": [
+   "28 communes in the province of Turin; Pelaverga or Cari only in Baldissero Torinese, Montaldo Torinese, Pavarolo and parts of six others (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Collina Torinese DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6437/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Collina Torinese DOC",
+    "https://italianwinecentral.com/denomination/collina-torinese-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Colline Novaresi",
+  "tipo": "DOC",
+  "n_mappa": 25,
+  "n_dataset": 25,
+  "comuni": [
+   "Agrate Conturbia",
+   "Barengo",
+   "Boca",
+   "Bogogno",
+   "Borgomanero",
+   "Briona",
+   "Cavaglietto",
+   "Cavaglio d'Agogna",
+   "Cavallirio",
+   "Cressa",
+   "Cureggio",
+   "Fara Novarese",
+   "Fontaneto d'Agogna",
+   "Gattico-Veruno",
+   "Ghemme",
+   "Grignasco",
+   "Maggiora",
+   "Marano Ticino",
+   "Mezzomerico",
+   "Oleggio",
+   "Prato Sesia",
+   "Romagnano Sesia",
+   "Sizzano",
+   "Suno",
+   "Vaprio d'Agogna"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_colline_novaresi.pdf",
+  "area": [
+   "26 communes in the province of Novara as listed in 2014 (Gattico and Veruno have since merged) (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Colline Novaresi DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6438/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Colline Novaresi DOC",
+    "https://italianwinecentral.com/denomination/colline-novaresi-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Colline Saluzzesi",
+  "tipo": "DOC",
+  "n_mappa": 13,
+  "n_dataset": 13,
+  "comuni": [
+   "Brondello",
+   "Busca",
+   "Costigliole Saluzzo",
+   "Dronero",
+   "Envie",
+   "Manta",
+   "Martiniana Po",
+   "Pagno",
+   "Piasco",
+   "Revello",
+   "Saluzzo",
+   "Verzuolo",
+   "Villar San Costanzo"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_colline_saluzzesi.pdf",
+  "area": [
+   "Pagno and Piasco whole and 12 communes in part, province of Cuneo (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Colline Saluzzesi DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6440/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Colline Saluzzesi DOC",
+    "https://italianwinecentral.com/denomination/colline-saluzzesi-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Cortese dell’Alto Monferrato",
+  "tipo": "DOC",
+  "n_mappa": 86,
+  "n_dataset": 86,
+  "comuni": [
+   "Acqui Terme",
+   "Alice Bel Colle",
+   "Basaluzzo",
+   "Belforte Monferrato",
+   "Belveglio",
+   "Bistagno",
+   "Bruno",
+   "Bubbio",
+   "Calamandrana",
+   "Canelli",
+   "Capriata D'Orba",
+   "Carpeneto",
+   "Cartosio",
+   "Casaleggio Boiro",
+   "Cassinasco",
+   "Cassine",
+   "Cassinelle",
+   "Castel Boglione",
+   "Castel Rocchero",
+   "Castelletto Molina",
+   "Castelletto D'Erro",
+   "Castelletto D'Orba",
+   "Castelnuovo Belbo",
+   "Castelnuovo Bormida",
+   "Castelnuovo Calcea",
+   "Cavatore",
+   "Cessole",
+   "Cortiglione",
+   "Cremolino",
+   "Denice",
+   "Fontanile",
+   "Francavilla Bisio",
+   "Gamalero",
+   "Grognardo",
+   "Incisa Scapaccino",
+   "Lerma",
+   "Loazzolo",
+   "Malvicino",
+   "Maranzana",
+   "Melazzo",
+   "Merana",
+   "Molare",
+   "Mombaldone",
+   "Mombaruzzo",
+   "Mombercelli",
+   "Monastero Bormida",
+   "Montabone",
+   "Montaldeo",
+   "Montaldo Bormida",
+   "Montechiaro D'Acqui",
+   "Morbello",
+   "Mornese",
+   "Morsasco",
+   "Nizza Monferrato",
+   "Novi Ligure",
+   "Olmo Gentile",
+   "Orsara Bormida",
+   "Ovada",
+   "Pareto",
+   "Pasturana",
+   "Ponti",
+   "Ponzone",
+   "Prasco",
+   "Predosa",
+   "Quaranti",
+   "Ricaldone",
+   "Rivalta Bormida",
+   "Rocca Grimalda",
+   "Roccaverano",
+   "Rocchetta Palafea",
+   "Rocchetta Tanaro",
+   "San Giorgio Scarampi",
+   "San Marzano Oliveto",
+   "Serole",
+   "Sessame",
+   "Sezzadio",
+   "Silvano D'Orba",
+   "Spigno Monferrato",
+   "Strevi",
+   "Tagliolo Monferrato",
+   "Terzo",
+   "Trisobbio",
+   "Vaglio Serra",
+   "Vesime",
+   "Vinchio",
+   "Visone"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_cortese_dellalto_monferrato.pdf",
+  "area": [
+   "35 communes in the province of Asti and 46 in the province of Alessandria whole; Capriata d'Orba, Francavilla Bisio, Novi Ligure, Pasturana and Sezzadio in part (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Cortese dell'Alto Monferrato DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6441/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Cortese dell'Alto Monferrato DOC",
+    "https://italianwinecentral.com/denomination/cortese-dellalto-monferrato-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Coste della Sesia",
+  "tipo": "DOC",
+  "n_mappa": 16,
+  "n_dataset": 16,
+  "comuni": [
+   "Brusnengo",
+   "Candelo",
+   "Cossato",
+   "Curino",
+   "Gattinara",
+   "Lessona",
+   "Lozzolo",
+   "Masserano",
+   "Mottalciata",
+   "Quaregna Cerreto",
+   "Roasio",
+   "Serravalle Sesia",
+   "Sostegno",
+   "Valdengo",
+   "Vigliano Biellese",
+   "Villa del Bosco"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_coste_della_sesia.pdf",
+  "area": [
+   "4 communes in the province of Vercelli and 13 in Biella as listed in 2014 (Quaregna and Cerreto Castello have since merged) (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Coste della Sesia DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6442/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Coste della Sesia DOC",
+    "https://italianwinecentral.com/denomination/coste-della-sesia-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Dolcetto di Ovada",
+  "tipo": "DOC",
+  "n_mappa": 22,
+  "n_dataset": 22,
+  "comuni": [
+   "Belforte Monferrato",
+   "Bosio",
+   "Capriata d'Orba",
+   "Carpeneto",
+   "Casaleggio Boiro",
+   "Cassinelle",
+   "Castelletto d'Orba",
+   "Cremolino",
+   "Lerma",
+   "Molare",
+   "Montaldeo",
+   "Montaldo Bormida",
+   "Mornese",
+   "Morsasco",
+   "Ovada",
+   "Parodi Ligure",
+   "Prasco",
+   "Rocca Grimalda",
+   "San Cristoforo",
+   "Silvano d'Orba",
+   "Tagliolo Monferrato",
+   "Trisobbio"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_dolcetto_di_ovada.pdf",
+  "area": [
+   "22 communes in the province of Alessandria, the same as the DOCG (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Dolcetto di Ovada DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6446/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Dolcetto di Ovada DOC",
+    "https://italianwinecentral.com/denomination/dolcetto-di-ovada-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Dolcetto d’Acqui",
+  "tipo": "DOC",
+  "n_mappa": 23,
+  "n_dataset": 23,
+  "comuni": [
+   "Acqui Terme",
+   "Alice Bel Colle",
+   "Bistagno",
+   "Cartosio",
+   "Cassine",
+   "Castelletto d'Erro",
+   "Castelnuovo Bormida",
+   "Cavatore",
+   "Denice",
+   "Grognardo",
+   "Melazzo",
+   "Montechiaro d'Acqui",
+   "Morbello",
+   "Orsara Bormida",
+   "Ponti",
+   "Ponzone",
+   "Ricaldone",
+   "Rivalta Bormida",
+   "Sezzadio",
+   "Spigno Monferrato",
+   "Strevi",
+   "Terzo",
+   "Visone"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_dolcetto_dacqui.pdf",
+  "area": [
+   "23 communes in the province of Alessandria (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Dolcetto d'Acqui DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6443/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Dolcetto d'Acqui DOC",
+    "https://italianwinecentral.com/denomination/dolcetto-dacqui-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Dolcetto d’Alba",
+  "tipo": "DOC",
+  "n_mappa": 36,
+  "n_dataset": 36,
+  "comuni": [
+   "Alba",
+   "Albaretto della Torre",
+   "Arguello",
+   "Barbaresco",
+   "Barolo",
+   "Benevello",
+   "Borgomale",
+   "Bosia",
+   "Castiglione Falletto",
+   "Castiglione Tinella",
+   "Castino",
+   "Cherasco",
+   "Coazzolo",
+   "Cortemilia",
+   "Cossano Belbo",
+   "Grinzane Cavour",
+   "La Morra",
+   "Lequio Berria",
+   "Mango",
+   "Monforte d'Alba",
+   "Montelupo Albese",
+   "Narzole",
+   "Neive",
+   "Neviglie",
+   "Novello",
+   "Rocchetta Belbo",
+   "Roddi",
+   "Roddino",
+   "Rodello",
+   "Santo Stefano Belbo",
+   "Serralunga d'Alba",
+   "Sinio",
+   "Torre Bormida",
+   "Treiso",
+   "Trezzo Tinella",
+   "Verduno"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_dolcetto_dalba.pdf",
+  "area": [
+   "24 communes of the province of Cuneo and Coazzolo (Asti) whole; 11 communes in part, mostly right of the Tanaro (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Dolcetto d'Alba DOC (consolidated text, last amendment DM 17.04.2015)",
+    "https://www.regione.piemonte.it/web/media/6444/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Dolcetto d'Alba DOC",
+    "https://italianwinecentral.com/denomination/dolcetto-dalba-doc/"
+   ],
+   [
+    "Vertdevin, Grandi Langhe 2025 (Consorzio Barolo Barbaresco Alba Langhe e Dogliani key figures)",
+    "https://vertdevin.com/en/grandi-langhe-2025-and-barolo-barbaresco-world-opening-2025/"
+   ]
+  ]
+ },
+ {
+  "nome": "Dolcetto d’Asti",
+  "tipo": "DOC",
+  "n_mappa": 24,
+  "n_dataset": 24,
+  "comuni": [
+   "Bubbio",
+   "Calamandrana",
+   "Canelli",
+   "Cassinasco",
+   "Castel Boglione",
+   "Castel Rocchero",
+   "Castelletto Molina",
+   "Cessole",
+   "Fontanile",
+   "Loazzolo",
+   "Maranzana",
+   "Mombaldone",
+   "Mombaruzzo",
+   "Monastero Bormida",
+   "Montabone",
+   "Nizza Monferrato",
+   "Olmo Gentile",
+   "Quaranti",
+   "Roccaverano",
+   "Rocchetta Palafea",
+   "San Giorgio Scarampi",
+   "Serole",
+   "Sessame",
+   "Vesime"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_dolcetto_dasti.pdf",
+  "area": [
+   "21 communes in the province of Asti whole; Calamandrana, Canelli and Nizza Monferrato right of the Belbo (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Dolcetto d'Asti DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6445/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Dolcetto d'Asti DOC",
+    "https://italianwinecentral.com/denomination/dolcetto-dasti-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Fara",
+  "tipo": "DOC",
+  "n_mappa": 2,
+  "n_dataset": 2,
+  "comuni": [
+   "Briona",
+   "Fara Novarese"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_fara.pdf",
+  "area": [
+   "Fara Novarese and Briona, province of Novara (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Fara DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6447/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Fara DOC",
+    "https://italianwinecentral.com/denomination/fara-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Freisa di Chieri",
+  "tipo": "DOC",
+  "n_mappa": 13,
+  "n_dataset": 13,
+  "comuni": [
+   "Andezeno",
+   "Arignano",
+   "Baldissero Torinese",
+   "Chieri",
+   "Marentino",
+   "Mombello di Torino",
+   "Montaldo Torinese",
+   "Moriondo Torinese",
+   "Pavarolo",
+   "Pecetto Torinese",
+   "Pino Torinese",
+   "Riva presso Chieri",
+   "Torino"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_freisa_di_chieri.pdf",
+  "area": [
+   "12 communes in the province of Turin and the hills of the city of Turin around San Luca, Eremo, Santa Margherita, Villa Genero and Villa della Regina (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Freisa di Chieri DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6449/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Freisa di Chieri DOC",
+    "https://italianwinecentral.com/denomination/freisa-di-chieri-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Gabiano",
+  "tipo": "DOC",
+  "n_mappa": 2,
+  "n_dataset": 2,
+  "comuni": [
+   "Gabiano",
+   "Moncestino"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2025-10/gabiano_doc.odt",
+  "area": [
+   "Gabiano and Moncestino, province of Alessandria (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Gabiano DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6451/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Gabiano DOC",
+    "https://italianwinecentral.com/denomination/gabiano-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Grignolino del Monferrato Casalese",
+  "tipo": "DOC",
+  "n_mappa": 34,
+  "n_dataset": 34,
+  "comuni": [
+   "Alfiano Natta",
+   "Altavilla Monferrato",
+   "Camagna Monferrato",
+   "Camino",
+   "Casale Monferrato",
+   "Castelletto Merli",
+   "Cella Monte",
+   "Cereseto",
+   "Cerrina Monferrato",
+   "Coniolo",
+   "Conzano",
+   "Frassinello Monferrato",
+   "Gabiano",
+   "Lu e Cuccaro Monferrato",
+   "Mombello Monferrato",
+   "Moncestino",
+   "Murisengo Monferrato",
+   "Odalengo Grande",
+   "Odalengo Piccolo",
+   "Olivola",
+   "Ottiglio",
+   "Ozzano Monferrato",
+   "Pontestura",
+   "Ponzano Monferrato",
+   "Rosignano Monferrato",
+   "Sala Monferrato",
+   "San Giorgio Monferrato",
+   "Serralunga di Crea",
+   "Solonghello",
+   "Terruggia",
+   "Treville",
+   "Vignale Monferrato",
+   "Villadeati",
+   "Villamiroglio"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2026-11/grignolino_monferrato_canavese.pdf",
+  "area": [
+   "32 communes in the province of Alessandria whole; Casale Monferrato and Coniolo except the left bank of the Po (art. 3)"
+  ],
+  "refs": [
+   [
+    "AIS copy of the disciplinare Grignolino del Monferrato Casalese DOC (Reg. (EU) 2024/2155)",
+    "https://aisitalia.it/Disciplinari/Piemonte/DOC/Grignolino del Monferrato Casalese.pdf"
+   ],
+   [
+    "Regione Piemonte, disciplinare Grignolino del Monferrato Casalese DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6452/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Grignolino del Monferrato Casalese DOC",
+    "https://italianwinecentral.com/denomination/grignolino-del-monferrato-casalese-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Grignolino d’Asti",
+  "tipo": "DOC",
+  "n_mappa": 34,
+  "n_dataset": 34,
+  "comuni": [
+   "Agliano Terme",
+   "Antignano",
+   "Asti",
+   "Azzano d'Asti",
+   "Belveglio",
+   "Calliano Monferrato",
+   "Casorzo Monferrato",
+   "Castagnole Monferrato",
+   "Castagnole delle Lanze",
+   "Castell'Alfero",
+   "Castello di Annone",
+   "Castelnuovo Calcea",
+   "Cerro Tanaro",
+   "Costigliole d'Asti",
+   "Grana Monferrato",
+   "Grazzano Badoglio",
+   "Isola d'Asti",
+   "Mombercelli",
+   "Moncalvo",
+   "Mongardino",
+   "Montaldo Scarampi",
+   "Montegrosso d'Asti",
+   "Montemagno Monferrato",
+   "Penango",
+   "Portacomaro",
+   "Refrancore",
+   "Revigliasco d'Asti",
+   "Rocca d'Arazzo",
+   "Rocchetta Tanaro",
+   "Scurzolengo",
+   "Tonco",
+   "Viarigi",
+   "Vigliano d'Asti",
+   "Vinchio"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_grignolino_dasti.pdf",
+  "area": [
+   "35 communes in the province of Asti, some abbreviated in the text (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Grignolino d'Asti DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6450/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Grignolino d'Asti DOC",
+    "https://italianwinecentral.com/denomination/grignolino-dasti-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Langhe",
+  "tipo": "DOC",
+  "n_mappa": 93,
+  "n_dataset": 93,
+  "comuni": [
+   "Alba",
+   "Albaretto della Torre",
+   "Arguello",
+   "Baldissero d'Alba",
+   "Barbaresco",
+   "Barolo",
+   "Bastia Mondovì",
+   "Belvedere Langhe",
+   "Benevello",
+   "Bergolo",
+   "Bonvicino",
+   "Borgomale",
+   "Bosia",
+   "Bossolasco",
+   "Bra",
+   "Briaglia",
+   "Canale",
+   "Carrù",
+   "Castagnito",
+   "Castellinaldo d'Alba",
+   "Castellino Tanaro",
+   "Castiglione Falletto",
+   "Castiglione Tinella",
+   "Castino",
+   "Cerretto Langhe",
+   "Cherasco",
+   "Cigliè",
+   "Cissone",
+   "Clavesana",
+   "Corneliano d'Alba",
+   "Cortemilia",
+   "Cossano Belbo",
+   "Cravanzana",
+   "Diano d'Alba",
+   "Dogliani",
+   "Farigliano",
+   "Feisoglio",
+   "Gorzegno",
+   "Govone",
+   "Grinzane Cavour",
+   "Guarene",
+   "Igliano",
+   "La Morra",
+   "Lequio Berria",
+   "Levice",
+   "Magliano Alfieri",
+   "Mango",
+   "Marsaglia",
+   "Mombarcaro",
+   "Monchiero",
+   "Mondovì",
+   "Monforte d'Alba",
+   "Montaldo Roero",
+   "Montelupo Albese",
+   "Monteu Roero",
+   "Monticello d'Alba",
+   "Montà",
+   "Murazzano",
+   "Narzole",
+   "Neive",
+   "Neviglie",
+   "Niella Belbo",
+   "Niella Tanaro",
+   "Novello",
+   "Perletto",
+   "Pezzolo Valle Uzzone",
+   "Piobesi d'Alba",
+   "Piozzo",
+   "Pocapaglia",
+   "Priocca",
+   "Prunetto",
+   "Roascio",
+   "Rocca Cigliè",
+   "Rocchetta Belbo",
+   "Roddi",
+   "Roddino",
+   "Rodello",
+   "San Benedetto Belbo",
+   "San Michele Mondovì",
+   "Santa Vittoria d'Alba",
+   "Santo Stefano Belbo",
+   "Santo Stefano Roero",
+   "Serralunga d'Alba",
+   "Serravalle Langhe",
+   "Sinio",
+   "Somano",
+   "Sommariva Perno",
+   "Torre Bormida",
+   "Treiso",
+   "Trezzo Tinella",
+   "Verduno",
+   "Vezza d'Alba",
+   "Vicoforte"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2023-10/disciplinare_di_produzione_-_langhe.pdf",
+  "area": [
+   "94 communes of the province of Cuneo as listed in 2014, all whole (Camo is now part of Santo Stefano Belbo); Langhe Arneis only in 31 of them (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Langhe DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6453/download"
+   ],
+   [
+    "Gazzetta d'Alba, Il valore dell'universo Doc Langhe in numeri e risultati (7 Apr 2025)",
+    "https://www.gazzettadalba.it/2025/04/il-valore-delluniverso-doc-langhe-in-numeri-e-risultati/"
+   ],
+   [
+    "Regione Piemonte, Qualche dato sul vino piemontese oggi (2024 harvest; bottles from Valoritalia)",
+    "https://www.regione.piemonte.it/web/media/48028/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Langhe DOC",
+    "https://italianwinecentral.com/denomination/langhe-doc/"
+   ],
+   [
+    "Vertdevin, Grandi Langhe 2025 (Consorzio Barolo Barbaresco Alba Langhe e Dogliani key figures)",
+    "https://vertdevin.com/en/grandi-langhe-2025-and-barolo-barbaresco-world-opening-2025/"
+   ],
+   [
+    "Regione Piemonte, bando 2026 Langhe Nebbiolo",
+    "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/09/attach/dda1700000203_10400.pdf"
+   ]
+  ]
+ },
+ {
+  "nome": "Lessona",
+  "tipo": "DOC",
+  "n_mappa": 1,
+  "n_dataset": 1,
+  "comuni": [
+   "Lessona"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_lessona.pdf",
+  "area": [
+   "the commune of Lessona, province of Biella (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Lessona DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6454/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Lessona DOC",
+    "https://italianwinecentral.com/denomination/lessona-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Loazzolo",
+  "tipo": "DOC",
+  "n_mappa": 1,
+  "n_dataset": 1,
+  "comuni": [
+   "Loazzolo"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_loazzolo.pdf",
+  "area": [
+   "the commune of Loazzolo, province of Asti; vinification and bottling there too (art. 3, art. 5)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Loazzolo DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6455/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Loazzolo DOC",
+    "https://italianwinecentral.com/denomination/loazzolo-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Malvasia di Casorzo d’Asti o Malvasia di Casorzo o Casorzo",
+  "tipo": "DOC",
+  "n_mappa": 7,
+  "n_dataset": 7,
+  "comuni": [
+   "Altavilla Monferrato",
+   "Casorzo Monferrato",
+   "Grana Monferrato",
+   "Grazzano Badoglio",
+   "Olivola",
+   "Ottiglio",
+   "Vignale Monferrato"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_malvasia_di_casorzo_dasti_o_malvasia_di_casorzo_o_casorzo.pdf",
+  "area": [
+   "Casorzo, Grana and Grazzano Badoglio (Asti) and Vignale Monferrato, Altavilla Monferrato, Ottiglio and Olivola (Alessandria); the text does not separate whole and partial communes (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Malvasia di Casorzo d'Asti DOC (consolidated text, last amendment DM 18.12.2014)",
+    "https://www.regione.piemonte.it/web/media/6457/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Malvasia di Casorzo d'Asti DOC",
+    "https://italianwinecentral.com/denomination/malvasia-di-casorzo-dasti-malvasia-di-casorzo-casorzo-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Malvasia di Castelnuovo Don Bosco",
+  "tipo": "DOC",
+  "n_mappa": 6,
+  "n_dataset": 6,
+  "comuni": [
+   "Albugnano",
+   "Berzano di San Pietro",
+   "Castelnuovo Don Bosco",
+   "Moncucco Torinese",
+   "Passerano Marmorito",
+   "Pino d'Asti"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_malvasia_di_castelnuovo_don_bosco.pdf",
+  "area": [
+   "5 communes in the province of Asti and Moncucco Torinese (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Malvasia di Castelnuovo Don Bosco DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6456/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Malvasia di Castelnuovo Don Bosco DOC",
+    "https://italianwinecentral.com/denomination/malvasia-di-castelnuovo-don-bosco-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Monferrato",
+  "tipo": "DOC",
+  "n_mappa": 225,
+  "n_dataset": 225,
+  "comuni": [
+   "Acqui Terme",
+   "Agliano Terme",
+   "Albugnano",
+   "Alfiano Natta",
+   "Alice Bel Colle",
+   "Altavilla Monferrato",
+   "Antignano",
+   "Aramengo",
+   "Asti",
+   "Azzano d'Asti",
+   "Baldichieri d'Asti",
+   "Basaluzzo",
+   "Bassignana",
+   "Belforte Monferrato",
+   "Belveglio",
+   "Bergamasco",
+   "Berzano di San Pietro",
+   "Bistagno",
+   "Borgoratto Alessandrino",
+   "Bosio",
+   "Bruno",
+   "Bubbio",
+   "Buttigliera d'Asti",
+   "Calamandrana",
+   "Calliano Monferrato",
+   "Calosso",
+   "Camagna Monferrato",
+   "Camerano Casasco",
+   "Camino",
+   "Canelli",
+   "Cantarana",
+   "Capriata d'Orba",
+   "Capriglio",
+   "Carentino",
+   "Carpeneto",
+   "Carrosio",
+   "Cartosio",
+   "Casale Monferrato",
+   "Casaleggio Boiro",
+   "Casorzo Monferrato",
+   "Cassinasco",
+   "Cassine",
+   "Cassinelle",
+   "Castagnole Monferrato",
+   "Castagnole delle Lanze",
+   "Castel Boglione",
+   "Castel Rocchero",
+   "Castell'Alfero",
+   "Castellero",
+   "Castelletto Merli",
+   "Castelletto Molina",
+   "Castelletto Monferrato",
+   "Castelletto d'Erro",
+   "Castelletto d'Orba",
+   "Castello di Annone",
+   "Castelnuovo Belbo",
+   "Castelnuovo Bormida",
+   "Castelnuovo Calcea",
+   "Castelnuovo Don Bosco",
+   "Cavatore",
+   "Cella Monte",
+   "Celle Enomondo",
+   "Cereseto",
+   "Cerreto d'Asti",
+   "Cerrina Monferrato",
+   "Cerro Tanaro",
+   "Cessole",
+   "Chiusano d'Asti",
+   "Cinaglio",
+   "Cisterna d'Asti",
+   "Coazzolo",
+   "Cocconato",
+   "Coniolo",
+   "Conzano",
+   "Corsione",
+   "Cortandone",
+   "Cortanze",
+   "Cortazzone",
+   "Cortiglione",
+   "Cossombrato",
+   "Costigliole d'Asti",
+   "Cremolino",
+   "Cunico",
+   "Denice",
+   "Dusino San Michele",
+   "Ferrere",
+   "Fontanile",
+   "Francavilla Bisio",
+   "Frascaro",
+   "Frassinello Monferrato",
+   "Frinco",
+   "Fubine Monferrato",
+   "Gabiano",
+   "Gamalero",
+   "Gavi",
+   "Grana Monferrato",
+   "Grazzano Badoglio",
+   "Grognardo",
+   "Incisa Scapaccino",
+   "Isola d'Asti",
+   "Lerma",
+   "Loazzolo",
+   "Lu e Cuccaro Monferrato",
+   "Malvicino",
+   "Maranzana",
+   "Maretto",
+   "Masio",
+   "Melazzo",
+   "Merana",
+   "Mirabello Monferrato",
+   "Moasca",
+   "Molare",
+   "Mombaldone",
+   "Mombaruzzo",
+   "Mombello Monferrato",
+   "Mombercelli",
+   "Monale",
+   "Monastero Bormida",
+   "Moncalvo",
+   "Moncestino",
+   "Moncucco Torinese",
+   "Mongardino",
+   "Montabone",
+   "Montafia",
+   "Montaldeo",
+   "Montaldo Bormida",
+   "Montaldo Scarampi",
+   "Montecastello",
+   "Montechiaro d'Acqui",
+   "Montechiaro d'Asti",
+   "Montegrosso d'Asti",
+   "Montemagno Monferrato",
+   "Montiglio Monferrato",
+   "Moransengo-Tonengo",
+   "Morbello",
+   "Mornese",
+   "Morsasco",
+   "Murisengo Monferrato",
+   "Nizza Monferrato",
+   "Novi Ligure",
+   "Occimiano",
+   "Odalengo Grande",
+   "Odalengo Piccolo",
+   "Olivola",
+   "Olmo Gentile",
+   "Orsara Bormida",
+   "Ottiglio",
+   "Ovada",
+   "Ozzano Monferrato",
+   "Pareto",
+   "Parodi Ligure",
+   "Passerano Marmorito",
+   "Pasturana",
+   "Pecetto di Valenza",
+   "Penango",
+   "Piea",
+   "Pietra Marazzi",
+   "Pino d'Asti",
+   "Piovà Massaia",
+   "Pomaro Monferrato",
+   "Pontestura",
+   "Ponti",
+   "Ponzano Monferrato",
+   "Ponzone",
+   "Portacomaro",
+   "Prasco",
+   "Predosa",
+   "Quaranti",
+   "Quargnento",
+   "Refrancore",
+   "Revigliasco d'Asti",
+   "Ricaldone",
+   "Rivalta Bormida",
+   "Rivarone",
+   "Roatto",
+   "Robella",
+   "Rocca Grimalda",
+   "Rocca d'Arazzo",
+   "Roccaverano",
+   "Rocchetta Palafea",
+   "Rocchetta Tanaro",
+   "Rosignano Monferrato",
+   "Sala Monferrato",
+   "San Cristoforo",
+   "San Damiano d'Asti",
+   "San Giorgio Monferrato",
+   "San Giorgio Scarampi",
+   "San Martino Alfieri",
+   "San Marzano Oliveto",
+   "San Paolo Solbrito",
+   "San Salvatore Monferrato",
+   "Scurzolengo",
+   "Serole",
+   "Serralunga di Crea",
+   "Serravalle Scrivia",
+   "Sessame",
+   "Settime",
+   "Sezzadio",
+   "Silvano d'Orba",
+   "Soglio",
+   "Solonghello",
+   "Spigno Monferrato",
+   "Strevi",
+   "Tagliolo Monferrato",
+   "Tassarolo",
+   "Terruggia",
+   "Terzo",
+   "Tigliole",
+   "Tonco",
+   "Treville",
+   "Trisobbio",
+   "Vaglio Serra",
+   "Valenza",
+   "Valfenera",
+   "Vesime",
+   "Viale",
+   "Viarigi",
+   "Vigliano d'Asti",
+   "Vignale Monferrato",
+   "Villa San Secondo",
+   "Villadeati",
+   "Villafranca d'Asti",
+   "Villamiroglio",
+   "Vinchio",
+   "Visone"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-10/dm_monferrato_2019_per_sito.pdf",
+  "area": [
+   "225 communes listed in art. 3 after the commune mergers since 2019, all whole: the Monferrato hills of the provinces of Alessandria and Asti; the Casalese mention for Cortese only in the Casale area (art. 3)"
+  ],
+  "refs": [
+   [
+    "AIS copy of the disciplinare Monferrato DOC (last amendment DM 07.06.2019)",
+    "https://aisitalia.it/Disciplinari/Piemonte/DOC/Monferrato.pdf"
+   ],
+   [
+    "Regione Piemonte, disciplinare Monferrato DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6421/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Monferrato DOC",
+    "https://italianwinecentral.com/denomination/monferrato-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Nebbiolo d’Alba",
+  "tipo": "DOC",
+  "n_mappa": 32,
+  "n_dataset": 32,
+  "comuni": [
+   "Alba",
+   "Baldissero d'Alba",
+   "Bra",
+   "Canale",
+   "Castagnito",
+   "Castellinaldo d'Alba",
+   "Corneliano d'Alba",
+   "Diano d'Alba",
+   "Govone",
+   "Grinzane Cavour",
+   "Guarene",
+   "La Morra",
+   "Magliano Alfieri",
+   "Monchiero",
+   "Monforte d'Alba",
+   "Montaldo Roero",
+   "Montelupo Albese",
+   "Monteu Roero",
+   "Monticello d'Alba",
+   "Montà",
+   "Novello",
+   "Piobesi d'Alba",
+   "Pocapaglia",
+   "Priocca",
+   "Roddi",
+   "Roddino",
+   "Santa Vittoria d'Alba",
+   "Santo Stefano Roero",
+   "Sinio",
+   "Sommariva Perno",
+   "Verduno",
+   "Vezza d'Alba"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2026-11/nebbiolo_dalba_2025_0.pdf",
+  "area": [
+   "10 communes whole and 22 in part, province of Cuneo (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Nebbiolo d'Alba DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6459/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Nebbiolo d'Alba DOC",
+    "https://italianwinecentral.com/denomination/nebbiolo-dalba-doc/"
+   ],
+   [
+    "Vertdevin, Grandi Langhe 2025 (Consorzio Barolo Barbaresco Alba Langhe e Dogliani key figures)",
+    "https://vertdevin.com/en/grandi-langhe-2025-and-barolo-barbaresco-world-opening-2025/"
+   ],
+   [
+    "Regione Piemonte, bando 2026 Nebbiolo d'Alba",
+    "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/09/attach/dda1700000201_10400.pdf"
+   ]
+  ]
+ },
+ {
+  "nome": "Piemonte",
+  "tipo": "DOC",
+  "n_mappa": 400,
+  "n_dataset": 400,
+  "comuni": [
+   "Acqui Terme",
+   "Agliano Terme",
+   "Agliè",
+   "Agrate Conturbia",
+   "Alba",
+   "Albaretto Della Torre",
+   "Albera Ligure",
+   "Albiano D'Ivrea",
+   "Albugnano",
+   "Alessandria",
+   "Alfiano Natta",
+   "Alice Bel Colle",
+   "Alice Castello",
+   "Almese",
+   "Altavilla Monferrato",
+   "Andezeno",
+   "Andrate",
+   "Angrogna",
+   "Antignano",
+   "Aramengo",
+   "Arguello",
+   "Arignano",
+   "Arquata Scrivia",
+   "Asti",
+   "Avigliana",
+   "Avolasca",
+   "Azeglio",
+   "Azzano D'Asti",
+   "Bagnasco",
+   "Bagnolo Piemonte",
+   "Bairo",
+   "Balangero",
+   "Baldichieri D'Asti",
+   "Baldissero Canavese",
+   "Baldissero Torinese",
+   "Baldissero D'Alba",
+   "Banchette",
+   "Barbania",
+   "Barbaresco",
+   "Barengo",
+   "Barge",
+   "Barolo",
+   "Barone Canavese",
+   "Basaluzzo",
+   "Bassignana",
+   "Bastia Mondovì",
+   "Belforte Monferrato",
+   "Belvedere Langhe",
+   "Belveglio",
+   "Bene Vagienna",
+   "Benevello",
+   "Bergamasco",
+   "Bergolo",
+   "Bernezzo",
+   "Berzano Di San Pietro",
+   "Berzano Di Tortona",
+   "Beura-Cardezza",
+   "Bibiana",
+   "Bistagno",
+   "Bobbio Pellice",
+   "Boca",
+   "Bognanco",
+   "Bogogno",
+   "Bollengo",
+   "Bonvicino",
+   "Borghetto Di Borbera",
+   "Borgiallo",
+   "Borgo D'Ale",
+   "Borgofranco D'Ivrea",
+   "Borgomale",
+   "Borgomanero",
+   "Borgomasino",
+   "Borgomezzavalle",
+   "Borgone Susa",
+   "Borgoratto Alessandrino",
+   "Bosia",
+   "Bosio",
+   "Bossolasco",
+   "Boves",
+   "Bra",
+   "Briaglia",
+   "Bricherasio",
+   "Brignano-Frascata",
+   "Briona",
+   "Brondello",
+   "Brovello-Carpugnino",
+   "Brozolo",
+   "Bruno",
+   "Brusasco",
+   "Brusnengo",
+   "Bruzolo",
+   "Bubbio",
+   "Buriasco",
+   "Burolo",
+   "Busano",
+   "Busca",
+   "Bussoleno",
+   "Buttigliera D'Asti",
+   "Cabella Ligure",
+   "Cafasse",
+   "Calamandrana",
+   "Calliano",
+   "Calosso",
+   "Caluso",
+   "Camagna Monferrato",
+   "Camerana",
+   "Camerano Casasco",
+   "Camino",
+   "Campiglione Fenile",
+   "Canale",
+   "Candelo",
+   "Candia Canavese",
+   "Canelli",
+   "Cantalupa",
+   "Cantalupo Ligure",
+   "Cantarana",
+   "Capriata D'Orba",
+   "Caprie",
+   "Capriglio",
+   "Caraglio",
+   "Caravino",
+   "Carbonara Scrivia",
+   "Carema",
+   "Carentino",
+   "Carezzano",
+   "Carpeneto",
+   "Carrega Ligure",
+   "Carrosio",
+   "Carrù",
+   "Cartosio",
+   "Casalborgone",
+   "Casale Monferrato",
+   "Casaleggio Boiro",
+   "Casalnoceto",
+   "Casasco",
+   "Cascinette D'Ivrea",
+   "Caselette",
+   "Casorzo",
+   "Cassano Spinola",
+   "Cassinasco",
+   "Cassine",
+   "Cassinelle",
+   "Castagneto Po",
+   "Castagnito",
+   "Castagnole Monferrato",
+   "Castagnole Delle Lanze",
+   "Castel Boglione",
+   "Castel Rocchero",
+   "Castell'Alfero",
+   "Castellamonte",
+   "Castellania Coppi",
+   "Castellar Guidobono",
+   "Castellero",
+   "Castelletto Merli",
+   "Castelletto Molina",
+   "Castelletto Monferrato",
+   "Castelletto Uzzone",
+   "Castelletto D'Erro",
+   "Castelletto D'Orba",
+   "Castellinaldo D'Alba",
+   "Castellino Tanaro",
+   "Castello Di Annone",
+   "Castelnuovo Belbo",
+   "Castelnuovo Bormida",
+   "Castelnuovo Calcea",
+   "Castelnuovo Don Bosco",
+   "Castelnuovo Nigra",
+   "Castelnuovo Scrivia",
+   "Castiglione Falletto",
+   "Castiglione Tinella",
+   "Castiglione Torinese",
+   "Castino",
+   "Cavaglietto",
+   "Cavaglio D'Agogna",
+   "Cavaglià",
+   "Cavagnolo",
+   "Cavallirio",
+   "Cavatore",
+   "Cavour",
+   "Cella Monte",
+   "Cellarengo",
+   "Celle Enomondo",
+   "Cereseto",
+   "Cerreto Grue",
+   "Cerreto D'Asti",
+   "Cerretto Langhe",
+   "Cerrina Monferrato",
+   "Cerro Tanaro",
+   "Cessole",
+   "Ceva",
+   "Cherasco",
+   "Chianocco",
+   "Chiaverano",
+   "Chieri",
+   "Chiesanuova",
+   "Chiomonte",
+   "Chiusano D'Asti",
+   "Ciconio",
+   "Cigliè",
+   "Cinaglio",
+   "Cintano",
+   "Cinzano",
+   "Cissone",
+   "Cisterna D'Asti",
+   "Clavesana",
+   "Coassolo Torinese",
+   "Coazzolo",
+   "Cocconato",
+   "Colleretto Castelnuovo",
+   "Colleretto Giacosa",
+   "Condove",
+   "Coniolo",
+   "Conzano",
+   "Corio",
+   "Corneliano D'Alba",
+   "Corsione",
+   "Cortandone",
+   "Cortanze",
+   "Cortazzone",
+   "Cortemilia",
+   "Cortiglione",
+   "Cossano Belbo",
+   "Cossano Canavese",
+   "Cossato",
+   "Cossombrato",
+   "Costa Vescovato",
+   "Costigliole Saluzzo",
+   "Costigliole D'Asti",
+   "Cravanzana",
+   "Cremolino",
+   "Cressa",
+   "Crevoladossola",
+   "Crodo",
+   "Cuceglio",
+   "Cumiana",
+   "Cunico",
+   "Cuorgnè",
+   "Cureggio",
+   "Curino",
+   "Denice",
+   "Dernice",
+   "Diano D'Alba",
+   "Dogliani",
+   "Domodossola",
+   "Dorzano",
+   "Dronero",
+   "Dusino San Michele",
+   "Envie",
+   "Exilles",
+   "Fabbrica Curone",
+   "Fara Novarese",
+   "Farigliano",
+   "Favria",
+   "Feisoglio",
+   "Feletto",
+   "Ferrere",
+   "Fiorano Canavese",
+   "Fontaneto D'Agogna",
+   "Fontanile",
+   "Forno Canavese",
+   "Fossano",
+   "Francavilla Bisio",
+   "Frascaro",
+   "Frassinello Monferrato",
+   "Fresonara",
+   "Frinco",
+   "Front",
+   "Frossasco",
+   "Fubine Monferrato",
+   "Gabiano",
+   "Gamalero",
+   "Garbagna",
+   "Garessio",
+   "Garzigliana",
+   "Gassino Torinese",
+   "Gattico-Veruno",
+   "Gattinara",
+   "Gavi",
+   "Germagnano",
+   "Ghemme",
+   "Giaglione",
+   "Giaveno",
+   "Gorzegno",
+   "Gottasecca",
+   "Govone",
+   "Grana",
+   "Gravere",
+   "Grazzano Badoglio",
+   "Gremiasco",
+   "Grignasco",
+   "Grinzane Cavour",
+   "Grognardo",
+   "Grondona",
+   "Guarene",
+   "Igliano",
+   "Incisa Scapaccino",
+   "Inverso Pinasca",
+   "Isola D'Asti",
+   "Ivrea",
+   "La Morra",
+   "Landiona",
+   "Lanzo Torinese",
+   "Lauriano",
+   "Lequio Berria",
+   "Lequio Tanaro",
+   "Lerma",
+   "Lesegno",
+   "Lessolo",
+   "Lessona",
+   "Levice",
+   "Levone",
+   "Loazzolo",
+   "Loranzè",
+   "Lozzolo",
+   "Lu E Cuccaro Monferrato",
+   "Luserna San Giovanni",
+   "Lusernetta",
+   "Lusigliè",
+   "Macello",
+   "Maggiora",
+   "Magliano Alfieri",
+   "Magliano Alpi",
+   "Maglione",
+   "Magnano",
+   "Malvicino",
+   "Mango",
+   "Manta",
+   "Marano Ticino",
+   "Maranzana",
+   "Marentino",
+   "Maretto",
+   "Marsaglia",
+   "Martiniana Po",
+   "Masera",
+   "Masio",
+   "Masserano",
+   "Mattie",
+   "Mazzè",
+   "Meana Di Susa",
+   "Melazzo",
+   "Merana",
+   "Mercenasco",
+   "Mezzomerico",
+   "Mirabello Monferrato",
+   "Moasca",
+   "Molare",
+   "Mombaldone",
+   "Mombarcaro",
+   "Mombaruzzo",
+   "Mombasiglio",
+   "Mombello Monferrato",
+   "Mombello Di Torino",
+   "Mombercelli",
+   "Mompantero",
+   "Momperone",
+   "Monale",
+   "Monastero Bormida",
+   "Monastero Di Vasco",
+   "Moncalieri",
+   "Moncalvo",
+   "Moncestino",
+   "Monchiero",
+   "Moncrivello",
+   "Moncucco Torinese",
+   "Mondovì",
+   "Monesiglio",
+   "Monforte D'Alba",
+   "Mongardino",
+   "Mongiardino Ligure",
+   "Monleale",
+   "Montabone",
+   "Montacuto",
+   "Montafia",
+   "Montaldeo",
+   "Montaldo Bormida",
+   "Montaldo Roero",
+   "Montaldo Scarampi",
+   "Montaldo Torinese",
+   "Montaldo Di Mondovì",
+   "Montalenghe",
+   "Montalto Dora",
+   "Montecastello",
+   "Montechiaro D'Acqui",
+   "Montechiaro D'Asti",
+   "Montecrestese",
+   "Montegioco",
+   "Montegrosso D'Asti",
+   "Montelupo Albese",
+   "Montemagno",
+   "Montemarzino",
+   "Montescheno",
+   "Monteu Roero",
+   "Monteu Da Po",
+   "Monticello D'Alba",
+   "Montiglio Monferrato",
+   "Montà",
+   "Moransengo",
+   "Morbello",
+   "Moriondo Torinese",
+   "Mornese"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2020-06/piemonte.pdf",
+  "area": [
+   "listed communes of the provinces of Alessandria, Asti, Cuneo, Turin, Novara, Biella, Verbano-Cusio-Ossola and Vercelli, all whole; separate lists for Cortese, Barbera and others, Freisa, and Moscato and Brachetto (art. 3)"
+  ],
+  "refs": [
+   [
+    "AIS copy of the disciplinare Piemonte DOC (last amendment DM 08.08.2019)",
+    "https://aisitalia.it/Disciplinari/Piemonte/DOC/Piemonte.pdf"
+   ],
+   [
+    "Regione Piemonte, disciplinare Piemonte DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6460/download"
+   ],
+   [
+    "Regione Piemonte, Qualche dato sul vino piemontese oggi (2024 harvest; bottles from Valoritalia)",
+    "https://www.regione.piemonte.it/web/media/48028/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Piemonte DOC",
+    "https://italianwinecentral.com/denomination/piemonte-doc/"
+   ],
+   [
+    "Regione Piemonte, DD 1053/A1701B/2024, Piemonte Moscato",
+    "https://www.regione.piemonte.it/web/media/47093/download"
+   ],
+   [
+    "Regione Piemonte, DD 1054/A1701B/2024, Piemonte Brachetto",
+    "https://www.regione.piemonte.it/web/media/47092/download"
+   ]
+  ]
+ },
+ {
+  "nome": "Pinerolese",
+  "tipo": "DOC",
+  "n_mappa": 34,
+  "n_dataset": 34,
+  "comuni": [
+   "Angrogna",
+   "Bagnolo Piemonte",
+   "Barge",
+   "Bibiana",
+   "Bobbio Pellice",
+   "Bricherasio",
+   "Buriasco",
+   "Campiglione Fenile",
+   "Cantalupa",
+   "Cavour",
+   "Cumiana",
+   "Frossasco",
+   "Garzigliana",
+   "Inverso Pinasca",
+   "Luserna San Giovanni",
+   "Lusernetta",
+   "Macello",
+   "Osasco",
+   "Perosa Argentina",
+   "Perrero",
+   "Pinasca",
+   "Pinerolo",
+   "Pomaretto",
+   "Porte",
+   "Pramollo",
+   "Prarostino",
+   "Roletto",
+   "Rorà",
+   "San Germano Chisone",
+   "San Pietro Val Lemina",
+   "San Secondo di Pinerolo",
+   "Torre Pellice",
+   "Villar Pellice",
+   "Villar Perosa"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2024-07/pinerolese_doc_per_sito.pdf",
+  "area": [
+   "32 communes in the province of Turin and Bagnolo Piemonte and Barge in the province of Cuneo; Ramie only in Pomaretto and Perosa Argentina (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Pinerolese DOC (consolidated text, last amendment DM 13.11.2014)",
+    "https://www.regione.piemonte.it/web/media/6461/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Pinerolese DOC",
+    "https://italianwinecentral.com/denomination/pinerolese-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Rubino di Cantavenna",
+  "tipo": "DOC",
+  "n_mappa": 2,
+  "n_dataset": 2,
+  "comuni": [
+   "Camino",
+   "Gabiano"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2026-11/rubino_di_cantavenna.pdf",
+  "area": [
+   "Gabiano with the frazioni Cantavenna, Moncestino and Villamiroglio (now separate communes), and the former Castel San Pietro Monferrato in the commune of Camino, province of Alessandria (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Rubino di Cantavenna DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6462/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Rubino di Cantavenna DOC",
+    "https://italianwinecentral.com/denomination/rubino-di-cantavenna-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Sizzano",
+  "tipo": "DOC",
+  "n_mappa": 1,
+  "n_dataset": 1,
+  "comuni": [
+   "Sizzano"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_sizzano.pdf",
+  "area": [
+   "the commune of Sizzano, province of Novara (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Sizzano DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6463/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Sizzano DOC",
+    "https://italianwinecentral.com/denomination/sizzano-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Strevi",
+  "tipo": "DOC",
+  "n_mappa": 1,
+  "n_dataset": 1,
+  "comuni": [
+   "Strevi"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_strevi.pdf",
+  "area": [
+   "the commune of Strevi, province of Alessandria (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Strevi DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6465/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Strevi DOC",
+    "https://italianwinecentral.com/denomination/strevi-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Valli Ossolane",
+  "tipo": "DOC",
+  "n_mappa": 17,
+  "n_dataset": 17,
+  "comuni": [
+   "Beura-Cardezza",
+   "Bognanco",
+   "Borgomezzavalle",
+   "Crevoladossola",
+   "Crodo",
+   "Domodossola",
+   "Masera",
+   "Montecrestese",
+   "Montescheno",
+   "Ornavasso",
+   "Pallanzeno",
+   "Piedimulera",
+   "Pieve Vergonte",
+   "Premosello-Chiovenda",
+   "Trontano",
+   "Villadossola",
+   "Vogogna"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_valli_ossolane.pdf",
+  "area": [
+   "17 communes in the province of Verbano-Cusio-Ossola (art. 3)"
+  ],
+  "refs": [
+   [
+    "AIS copy of the disciplinare Valli Ossolane DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://aisitalia.it/Disciplinari/Piemonte/DOC/Valli Ossolane.pdf"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Valli Ossolane DOC",
+    "https://italianwinecentral.com/denomination/valli-ossolane-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Valsusa",
+  "tipo": "DOC",
+  "n_mappa": 19,
+  "n_dataset": 19,
+  "comuni": [
+   "Almese",
+   "Borgone Susa",
+   "Bruzolo",
+   "Bussoleno",
+   "Caprie",
+   "Chianocco",
+   "Chiomonte",
+   "Condove",
+   "Exilles",
+   "Giaglione",
+   "Gravere",
+   "Mattie",
+   "Meana di Susa",
+   "Mompantero",
+   "Rubiana",
+   "San Didero",
+   "San Giorio di Susa",
+   "Susa",
+   "Villar Focchiardo"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-10/doc_valsusa_approvazione_2019.pdf",
+  "area": [
+   "19 communes in the province of Turin (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Valsusa DOC (consolidated text, last amendment DM 07.03.2014)",
+    "https://www.regione.piemonte.it/web/media/6466/download"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Valsusa DOC",
+    "https://italianwinecentral.com/denomination/valsusa-doc/"
+   ]
+  ]
+ },
+ {
+  "nome": "Verduno Pelaverga o Verduno",
+  "tipo": "DOC",
+  "n_mappa": 3,
+  "n_dataset": 3,
+  "comuni": [
+   "La Morra",
+   "Roddi",
+   "Verduno"
+  ],
+  "disciplinare": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-01/doc_verduno_pelaverga_o_verduno.pdf",
+  "area": [
+   "Verduno whole; Roddi and La Morra in part, province of Cuneo (art. 3)"
+  ],
+  "refs": [
+   [
+    "Regione Piemonte, disciplinare Verduno Pelaverga DOC (consolidated text, last amendment DM 17.04.2015)",
+    "https://www.regione.piemonte.it/web/media/6468/download"
+   ],
+   [
+    "Vignaioli Piemontesi and Regione Piemonte, L'Annata Vitivinicola in Piemonte 2025",
+    "https://www.vignaioli.it/wp-content/uploads/2025/12/L_Annata-Vitivinicola-in-Piemonte-2025.pdf"
+   ],
+   [
+    "Federdoc, V.Q.P.R.D. d'Italia 2024 (2023 harvest data from Valoritalia and Agroqualità)",
+    "https://www.federdoc.com/new/wp-content/uploads/2025/09/VQPRDed2024.pdf"
+   ],
+   [
+    "Italian Wine Central, Verduno Pelaverga DOC",
+    "https://italianwinecentral.com/denomination/verduno-pelaverga-verduno-doc/"
+   ]
+  ]
+ }
+]
