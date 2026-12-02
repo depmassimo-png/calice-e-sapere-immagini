@@ -85,7 +85,7 @@ function pagina(modello, d, slug) {
   const P = d.prep || ("del " + R);
   const conDoc = d.conteggi.doc > 0;
   const titolo = "Geografia del vino: le denominazioni " + P;
-  const descr = conDoc ? "Mappa delle " + d.conteggi.docg + " DOCG e delle " + d.conteggi.doc + " DOC " + P + ": dove nascono, su che territorio, in quali province e il disciplinare di ciascuna."
+  const descr = conDoc ? "Mappa " + (d.conteggi.docg === 1 ? "della DOCG" : "delle " + d.conteggi.docg + " DOCG") + " e del relativo disciplinare e delle " + d.conteggi.doc + " DOC " + P + ": dove nascono, su che territorio, in quali province."
     : "Mappa delle DOCG " + P + " verificate sul disciplinare: dove nascono, su colline, pianure o montagne, in quali province e in quali comuni.";
   const url = DOMINIO + "/geografia-del-vino/" + slug;
   const iMain = modello.indexOf("<main>");
