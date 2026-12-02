@@ -95,7 +95,7 @@ def costruisci(code):
     inter=[z['nome'] for z in nuove if z['nota'] and 'continua in' in z['nota']]
     intro=L['intro'].replace(" Le DOC si aggiungeranno più avanti.","")
     intro=intro.replace("Sulla mappa ci sono le DOCG "+L['prep']+" di cui abbiamo controllato i comuni sull’articolo 3 del disciplinare.",
-        "Sulla mappa ci sono le "+str(len(docg))+" DOCG e le "+str(len(nuove))+" DOC "+L['prep']+", con i comuni controllati sull’articolo 3 del disciplinare.")
+        "Sulla mappa ci sono "+("l’unica DOCG" if len(docg)==1 else "le "+str(len(docg))+" DOCG")+" e le "+str(len(nuove))+" DOC "+L['prep']+", con i comuni controllati sull’articolo 3 del disciplinare.")
     intro+=" Le zone si sovrappongono spesso: conviene guardarle una alla volta."
     if inter: intro+=" "+("La DOC " if len(inter)==1 else "Le DOC ")+", ".join(inter[:-1])+(" e " if len(inter)>1 else "")+inter[-1]+(" continua" if len(inter)==1 else " continuano")+" in altre regioni e "+("è disegnata intera" if len(inter)==1 else "sono disegnate intere")+"."
     if appr: intro+=" "+("La DOC " if len(appr)==1 else "Le DOC ")+", ".join(appr[:-1])+(" e " if len(appr)>1 else "")+appr[-1]+(" è disegnata" if len(appr)==1 else " sono disegnate")+" in modo approssimato, con il bordo tratteggiato."
