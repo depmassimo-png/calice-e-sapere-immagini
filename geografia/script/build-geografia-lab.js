@@ -8,7 +8,7 @@
 const fs = require("fs");
 const path = require("path");
 const PUB = "public";
-const COMMIT = "bd150eb3d38af2fe9c690ff53fd6b0f021ef7fb5";
+const COMMIT = "cd9ec90f196e9cc2320b6770f55871b0ec4f403f";
 const BASE = "https://raw.githubusercontent.com/depmassimo-png/calice-e-sapere-immagini/" + COMMIT + "/geografia/";
 const DOMINIO = "https://caliceesapere.it";
 const Q = String.fromCharCode(34);
@@ -175,10 +175,15 @@ function paginaTesti(modello, d, slug) {
   const ib = testa.indexOf(bs);
   if (ib >= 0) { const fb = testa.indexOf("</script>", ib); testa = testa.slice(0, ib) + testa.slice(fb + 9); }
   const voci = [{ "@type": "ListItem", "position": 1, "name": "Calice e Sapere", "item": DOMINIO + "/" }];
-  for (const b of T.briciole || []) voci.push({ "@type": "ListItem", "position": voci.length + 1, "name": b[0], "item": DOMINIO + b[1] });
-  voci.push({ "@type": "ListItem", "position": voci.length + 1, "name": titolo, "item": url });
+  const BR = d.paese === "francia" && SEZ ? bricioleFr(d, slug) : null;
+  if (BR) {
+    for (const b of BR) voci.push({ "@type": "ListItem", "position": voci.length + 1, "name": b[0], "item": DOMINIO + b[1] });
+  } else {
+    for (const b of T.briciole || []) voci.push({ "@type": "ListItem", "position": voci.length + 1, "name": b[0], "item": DOMINIO + b[1] });
+    voci.push({ "@type": "ListItem", "position": voci.length + 1, "name": titolo, "item": url });
+  }
   const ld = { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": voci };
-  testa = testa.replace("</head>", "<link rel=" + Q + "stylesheet" + Q + " href=" + Q + "/geografia-del-vino/mappa.css" + Q + " data-geografia><script type=" + Q + "application/ld+json" + Q + ">" + JSON.stringify(ld) + "</script></head>");
+  testa = testa.replace("</head>", "<link rel=" + Q + "stylesheet" + Q + " href=" + Q + "/geografia-del-vino/mappa.css" + Q + " data-geografia><script type=" + Q + "application/ld+json" + Q + ">" + JSON.stringify(ld) + "</script>" + (BR ? STILE_FR : "") + "</head>");
   const ib2 = testa.indexOf("<body data-page=");
   if (ib2 >= 0) { const fb2 = testa.indexOf(">", ib2); testa = testa.slice(0, ib2) + "<body data-page=" + Q + "geografia" + Q + testa.slice(fb2); }
 
@@ -198,14 +203,24 @@ function paginaTesti(modello, d, slug) {
     return "<div data-gruppo='" + esc(g.f) + "'><h3>" + g.titolo + "</h3><ul>" + g.ids.map(function (id) { return "<li><button type='button' data-z='" + id + "'>" + esc(perId[id].nome) + "</button></li>"; }).join("") + "</ul></div>";
   }).join("") + "</div>";
   const regioni = d.regioni ? "<p class='geo-regioni'><span>" + esc(T.regioni_tit || "Le regioni:") + "</span> " + d.regioni.map(function (x) { return PAGINE.indexOf(x.slug) >= 0 ? "<a href='/geografia-del-vino/" + x.slug + "'>" + esc(x.nome) + "</a>" : "<span class='muted'>" + esc(x.nome) + "</span>"; }).join(" · ") + "</p>" : "";
-  const collegamenti = "<p class='geo-link'>" + T.collegamenti.map(function (x) { return "<a href='" + esc(x[0]) + "'>" + esc(x[1]) + "</a>"; }).join("") + "</p>";
+  const RF = BR ? regioneDi(slug) : null;
+  const REG_PAG = RF && !RF.zona ? RF.r : null;
+  let colleg = T.collegamenti.slice();
+  if (BR) {
+    colleg = colleg.map(function (x) { return x[0] === "/mondo" ? ["/mondo#francia-regioni", "Le regioni di Francia"] : x; });
+    if (REG_PAG) {
+      const k = colleg.length && colleg[0][0].indexOf("/approfondimenti/") === 0 ? 1 : 0;
+      colleg.splice(k, 0, ["#aoc", (REG_PAG.n_aoc === 1 ? "L’AOC " : "Le AOC ") + (REG_PAG.prep || "")]);
+    }
+  }
+  const collegamenti = "<p class='geo-link'>" + colleg.map(function (x) { return "<a href='" + esc(x[0]) + "'>" + esc(x[1]) + "</a>"; }).join("") + "</p>";
   const json = JSON.stringify(dati);
   const attr = " data-vista='" + esc(T.vista) + "' data-ordine='" + esc(T.ordine) + "' data-soglie='" + esc(JSON.stringify(T.soglie)) + "' data-unita='" + esc(T.unita) + "'";
 
   const corpo = [
     "<main>",
     "<div class='page on'><div class='banner'><div class='art' data-ill='" + esc(d.ill || "langhe") + "'></div><div class='shade'></div>",
-    "<div class='wrap'><div class='txt'><div class='eyebrow'>Geografia del vino</div><h1>" + esc(d.titolo) + "</h1>",
+    "<div class='wrap'><div class='txt'>" + (BR ? navBriciole(BR) : "") + "<div class='eyebrow'>Geografia del vino</div><h1>" + esc(d.titolo) + "</h1>",
     "<p class='lead'>" + esc(T.lead) + "</p></div></div></div>",
     "<section class='blk chiaro'><div class='wrap'>",
     "<p style='max-width:820px;margin-bottom:26px'>" + esc(d.intro) + "</p>",
@@ -223,9 +238,10 @@ function paginaTesti(modello, d, slug) {
     collegamenti,
     "<p class='small muted'>Fonti: " + esc(d.fonti) + "</p>",
     "<p class='small muted'>Per i dettagli normativi fa fede il disciplinare (cahier des charges) in vigore.</p>",
-    "</div></section></div>",
+    "</div></section>" + (REG_PAG ? elencoAoc(REG_PAG) : "") + "</div>",
     "<script type='application/json' id='geo-dati'>" + json + "</script>",
     "<script src='/geografia-del-vino/mappa.js' defer></script>",
+    BR ? SCRIPT_HASH : "",
     "</main>"
   ].join("");
   return testa + corpo + coda.slice(7);
@@ -269,46 +285,285 @@ function vetrinaItalia(d) {
 }
 
 
-// Collegamenti verso le mappe francesi (2/12/2026, punto 22 approvato da Massimo):
-// un riquadro nella pagina /mondo e un riquadro nella colonna laterale degli approfondimenti sulle regioni francesi.
-// Si scrivono alla fine, perché /mondo fa da modello alle pagine francesi.
-function rimandoMondo(fr) {
+// Sezione Francia (2/12/2026): Massimo ha chiesto di replicare la navigazione dell'Italia.
+// - /mondo: al posto di «Le regioni in sintesi», la mappa delle regioni del vino cliccabile e le schede delle regioni
+//   (sagoma, vitigni e nota presi da app.js, numero di AOC, link a mappa, elenco delle AOC e approfondimento). Nessun filtro.
+// - pagine delle regioni: briciole e l'elenco delle AOC prodotte, diviso per zona, con il link alla tavola.
+// - tavole delle zone e mappa della Francia: briciole.
+// - approfondimenti sulle regioni francesi: briciole e riquadro «La regione sul sito», come per l'Italia.
+// - vino della settimana francese: riquadro «Sulla mappa».
+// Dati: sezione-francia.json (script/sezione_francia.py). Stessi stili della sezione Italia (classi it-*).
+let SEZ = null;
+const SEGNO_FR = "data-sezione-francia";
+const STILE_FR = "<style " + SEGNO_FR + ">" +
+  "html .briciole{font-family:var(--sans,system-ui,sans-serif);font-size:.82rem;line-height:1.4;color:#555;margin:0 0 20px;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}" +
+  "html .briciole a{color:#111;text-decoration:none;border-bottom:1px solid #c41e3a}" +
+  "html .briciole a:hover{color:#c41e3a}" +
+  "html .briciole span[aria-hidden]{color:#999}" +
+  "html .collega-sito ul{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px}" +
+  "html .collega-sito a{font-weight:600}" +
+  "html .fr-gruppi{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:26px 32px}" +
+  "html .fr-gruppi h3{font-size:1.1rem;margin:0 0 8px;padding-top:10px;border-top:1px solid #111}" +
+  "html .fr-gruppi h3 a{color:#111;text-decoration:none}" +
+  "html .fr-gruppi h3 a:hover{color:#c41e3a}" +
+  "html .fr-gruppi ul{list-style:none;padding:0;margin:0;font-family:var(--sans,system-ui,sans-serif);font-size:.92rem;line-height:1.35}" +
+  "html .fr-gruppi li{margin:0 0 5px}" +
+  "html .fr-gruppi .fr-nota{font-family:var(--sans,system-ui,sans-serif);font-size:.78rem;color:#555;margin:0 0 8px}" +
+  "html .fr-uno ul{columns:3 210px;column-gap:32px}" +
+  "html .fr-uno li{break-inside:avoid}" +
+  "</style>";
+const SCRIPT_HASH = "<script " + SEGNO_FR + ">(function(){function va(){var id=location.hash.slice(1);if(!id||id==='aoc')return;" +
+  "var b=document.querySelector('.geo-elenco [data-z=' + JSON.stringify(id) + ']');if(!b)return;b.click();" +
+  "var m=document.querySelector('.geo-mappa');if(m)m.scrollIntoView({behavior:'smooth',block:'start'});}" +
+  "window.addEventListener('hashchange',va);})();</script>";
+
+function regioneDi(slug) {
+  if (!SEZ) return null;
+  for (const r of SEZ.regioni) if (r.slug === slug) return { r: r, zona: false };
+  for (const r of SEZ.regioni) if (r.zonata && slug.indexOf(r.slug + "-") === 0) return { r: r, zona: true };
+  return null;
+}
+// Briciole come quelle dell'Italia (Italia › Toscana): qui la radice e' /mondo, dove sta la sezione Francia.
+function bricioleFr(d, slug) {
+  const p = "/geografia-del-vino/" + slug;
+  if (slug === "francia") return [["Mondo", "/mondo"], ["Geografia del vino", p]];
+  const x = regioneDi(slug);
+  if (!x) return [["Mondo", "/mondo"], [d.regione, p]];
+  if (x.zona) return [["Mondo", "/mondo"], [x.r.nome, "/geografia-del-vino/" + x.r.slug], [d.regione, p]];
+  return [["Mondo", "/mondo"], [x.r.nome, p]];
+}
+function navBriciole(voci) {
+  return "<nav class=" + Q + "briciole" + Q + " aria-label=" + Q + "Percorso" + Q + ">" + voci.map(function (v, i) {
+    const sep = i ? "<span aria-hidden=" + Q + "true" + Q + ">›</span>" : "";
+    return sep + (i === voci.length - 1 ? "<span aria-current=" + Q + "page" + Q + ">" + esc(v[0]) + "</span>" : "<a href=" + Q + v[1] + Q + ">" + esc(v[0]) + "</a>");
+  }).join("") + "</nav>";
+}
+// Briciole su una pagina gia' fatta (approfondimenti): stessa logica di build-sezione-italia.js.
+function briciolePagina(h, voci) {
+  if (h.indexOf("class=" + Q + "briciole" + Q) >= 0) return h;
+  let i = h.indexOf("<div class=" + Q + "txt" + Q + ">");
+  const lung = ("<div class=" + Q + "txt" + Q + ">").length;
+  if (i < 0) return h;
+  h = h.slice(0, i + lung) + navBriciole(voci) + h.slice(i + lung);
+  let out = "", p = 0;
+  while (true) {
+    const a = h.indexOf("<script", p);
+    if (a < 0) break;
+    const b = h.indexOf(">", a);
+    const c = h.indexOf("</script>", b);
+    if (b < 0 || c < 0) break;
+    const tag = h.slice(a, b);
+    const testo = h.slice(b + 1, c);
+    if (tag.indexOf("ld+json") >= 0 && testo.indexOf("BreadcrumbList") >= 0) { out += h.slice(p, a); p = c + 9; continue; }
+    out += h.slice(p, c + 9);
+    p = c + 9;
+  }
+  h = out + h.slice(p);
+  const ld = { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [["Calice e Sapere", "/"]].concat(voci).map(function (v, k) {
+    return { "@type": "ListItem", "position": k + 1, "name": v[0], "item": DOMINIO + (v[1] || "") };
+  }) };
+  return h.replace("</head>", "<script type=" + Q + "application/ld+json" + Q + " " + SEGNO_FR + ">" + JSON.stringify(ld) + "</script></head>");
+}
+function stileFr(h) {
+  return h.indexOf("<style " + SEGNO_FR + ">") >= 0 ? h : h.replace("</head>", STILE_FR + "</head>");
+}
+
+// Elenco delle AOC nella pagina della regione.
+function elencoAoc(r) {
+  const n = r.n_aoc;
+  const tit = (n === 1 ? "L’AOC " : "Le " + n + " AOC ") + (r.prep || "");
+  const testo = r.zonata
+    ? "Tutte le AOC della regione, divise per zona: ogni nome apre la tavola della zona con l’AOC in evidenza. Le AOC che coprono più zone si aprono sulla mappa della Francia."
+    : (n === 1 ? "Tocca il nome per vederla sulla mappa." : "Tutte le AOC della regione: tocca un nome per vederla sulla mappa.");
+  const gr = r.gruppi.map(function (g) {
+    const voci = "<ul>" + g.voci.map(function (v) { return "<li><a href='" + esc(v.href) + "'>" + esc(v.nome) + "</a></li>"; }).join("") + "</ul>";
+    if (!g.titolo) return "<div>" + voci + "</div>";
+    const t = g.href ? "<a href='" + esc(g.href) + "'>" + esc(g.titolo) + "</a>" : esc(g.titolo);
+    const nota = g.regionali ? "<p class='fr-nota'>AOC regionali, sulla mappa della Francia</p>" : "";
+    return "<div><h3>" + t + "</h3>" + nota + voci + "</div>";
+  }).join("");
+  const uno = r.gruppi.length === 1 && !r.gruppi[0].titolo;
+  return "<section class='blk' id='aoc' " + SEGNO_FR + "><div class='wrap'><div class='head'><div class='eyebrow'>I vini</div><h2>" + esc(tit) + "</h2><p>" + esc(testo) + "</p></div>" +
+    "<div class='fr-gruppi" + (uno ? " fr-uno" : "") + "'>" + gr + "</div></div></section>";
+}
+
+// Testi delle schede regione gia' pubblicati in /mondo (app.js, elenco «francia»).
+const NOMI_APP = { "Giura": "jura", "Linguadoca-Rossiglione": "languedoc-roussillon", "Sud-Ovest": "sud-ovest" };
+function testiApp() {
+  const f = path.join(PUB, "app.js");
+  if (!fs.existsSync(f)) return {};
+  const t = fs.readFileSync(f, "utf8");
+  const segno = "a(" + Q + "francia" + Q + ").innerHTML=";
+  const a = t.indexOf(segno);
+  if (a < 0) return {};
+  const b = t.indexOf("].map(", a);
+  if (b < 0) return {};
+  const v = JSON.parse(t.slice(a + segno.length, b + 1));
+  const o = {};
+  for (const x of v) o[NOMI_APP[x[0]] || x[0].toLowerCase()] = { vitigni: x[1], nota: x[2], nome_app: x[0] };
+  return o;
+}
+function riquadroFr(box) {
+  const m = Math.max(box[2], box[3]) * 0.06 + 2;
+  return [box[0] - m, box[1] - m, box[2] + 2 * m, box[3] + 2 * m].map(function (n) { return Math.round(n * 10) / 10; }).join(" ");
+}
+
+function sezioneMondo(S) {
   const mod = path.join(PUB, "mondo.html");
   if (!fs.existsSync(mod)) return "pagina mondo assente";
   let h = fs.readFileSync(mod, "utf8");
-  if (h.indexOf("data-geo-mondo") >= 0) return "gia presente";
-  const i = h.indexOf("<div class=" + Q + "eyebrow" + Q + ">Classificazioni</div>");
-  if (i < 0) return "punto di inserimento non trovato";
-  const j = h.lastIndexOf("<section", i);
-  if (j < 0) return "punto di inserimento non trovato";
-  const reg = (fr.regioni || []).map(function (r) { return "<a href='/geografia-del-vino/" + esc(r.slug) + "'>" + esc(r.nome) + "</a>"; }).join(" · ");
-  const box = "<section class='blk' data-geo-mondo><div class='wrap'><div class='head'><div class='eyebrow'>Geografia del vino</div><h2>La Francia sulla mappa</h2>" +
-    "<p>Le " + fr.zone.length + " AOC francesi sulla mappa, con le regioni del vino e, dove ci sono, le loro zone: ogni AOC disegnata con i dati dell’INAO.</p></div>" +
-    "<p><a class='btn' href='/geografia-del-vino/francia'>Apri la mappa della Francia</a></p>" +
-    (reg ? "<p class='small'>Le regioni: " + reg + "</p>" : "") + "</div></section>";
-  h = h.slice(0, j) + box + h.slice(j);
+  if (h.indexOf("francia-regioni") >= 0) return "gia presente";
+  const i = h.indexOf("id=" + Q + "francia" + Q);
+  if (i < 0) return "sezione Francia non trovata";
+  const a = h.lastIndexOf("<section", i);
+  const b = h.indexOf("</section>", i);
+  if (a < 0 || b < 0) return "sezione Francia non trovata";
+  const vecchia = h.slice(a, b + 10);
+  let intro = "";
+  const pA = vecchia.indexOf("<p>"), pB = vecchia.indexOf("</p>", pA);
+  if (pA >= 0 && pB > pA) intro = vecchia.slice(pA + 3, pB);
+  const APP = testiApp();
+  const n = S.regioni.reduce(function (t, r) { return t + r.n_aoc; }, 0);
+  const etichetta = function (r) { return r.nome + ": " + r.n_aoc + " AOC"; };
+  const mappa = ["<svg viewBox='" + S.viewBox + "' role='group' aria-label='Mappa delle regioni del vino di Francia: scegli una regione'>",
+    "<path class='fr-paese' fill='#f6f3ee' stroke='#d9d2c4' stroke-width='0.8' vector-effect='non-scaling-stroke' d='" + S.contorno + "'/>",
+    "<g class='it-regioni'>"];
+  S.regioni.slice().sort(function (x, y) { return y.area - x.area; }).forEach(function (r) {
+    mappa.push("<a href='/geografia-del-vino/" + r.slug + "' data-reg='" + r.slug + "' aria-label='" + esc(etichetta(r)) + "'><path class='it-r' id='fr-r-" + r.slug + "' fill='#ebe5d9' stroke='#c41e3a' stroke-width='0.9' vector-effect='non-scaling-stroke' d='" + r.d + "'/><title>" + esc(etichetta(r)) + "</title></a>");
+  });
+  mappa.push("</g></svg>");
+  const usati = [];
+  const carte = S.regioni.slice().sort(function (x, y) { return x.cy - y.cy; }).map(function (r) {
+    const geo = "/geografia-del-vino/" + r.slug;
+    const app = APP[r.slug] || {};
+    if (app.nome_app) usati.push(r.slug);
+    const link = ["<a href='" + geo + "'>La mappa</a>", "<a href='" + geo + "#aoc'>" + (r.n_aoc === 1 ? "L’AOC" : "Le " + r.n_aoc + " AOC") + "</a>"];
+    if (r.approfondimento) link.push("<a href='/approfondimenti/" + esc(r.approfondimento) + "'>L’approfondimento</a>");
+    return "<article class='it-card' id='regione-" + r.slug + "'>" +
+      "<a class='it-card-main' href='" + geo + "'><svg class='it-sag' viewBox='" + riquadroFr(r.box) + "' aria-hidden='true'><use href='#fr-r-" + r.slug + "'/></svg>" +
+      "<h3>" + esc(r.nome) + "</h3><span class='it-n'>" + r.n_aoc + " AOC</span></a>" +
+      (app.vitigni ? "<p class='it-vit'>" + esc(app.vitigni) + "</p>" : "") +
+      (app.nota ? "<p class='it-nota'>" + esc(app.nota) + "</p>" : "") +
+      "<p class='it-link'>" + link.join("") + "</p></article>";
+  }).join("");
+  const nuove = [
+    "<section class='blk chiaro it-sez-mappa' id='francia-regioni'><div class='wrap'><div class='head'><div class='eyebrow'>Francia</div><h2>Scegli una regione</h2>",
+    "<p>Tocca una regione sulla mappa o nell’elenco: si apre la sua pagina geografica, con le zone, le AOC e l’approfondimento. Le linee rosse sono i confini delle aree delle " + n + " AOC, raggruppate per regione.</p></div>",
+    "<div class='it-mappa'>" + mappa.join("") + "<p class='it-nome' aria-live='polite'></p></div>",
+    "<p class='it-tutta'><a href='/geografia-del-vino/francia'>Apri la mappa delle AOC di Francia, con rilievo, fiumi e laghi &#8594;</a></p>",
+    "<p class='small muted' style='max-width:640px;margin:14px auto 0;text-align:center'>Alcune aree appartengono a due regioni: le AOC regionali della Borgogna comprendono anche i comuni del Beaujolais, e Costières de Nîmes (Valle del Rodano) si sovrappone alle AOC Languedoc e Sable de Camargue. Sulla mappa la regione più piccola sta sopra.</p></div></section>",
+    "<section class='blk it-sez-regioni'><div class='wrap'><div class='head'><div class='eyebrow'>Le " + S.regioni.length + " regioni</div><h2>Le regioni del vino</h2>",
+    "<p>" + (intro ? intro + " " : "") + "Per ogni regione i vitigni simbolo, una nota da ricordare e le strade per approfondire: la mappa, l’elenco delle AOC e l’articolo dedicato.</p></div>",
+    "<div class='it-griglia'>" + carte + "</div></div></section>"
+  ].join("");
+  h = h.slice(0, a) + nuove + h.slice(b + 10);
+  const stile = "<style " + SEGNO_FR + "-pagina>" +
+    "html .it-mappa{max-width:620px;margin:0 auto}" +
+    "html .it-mappa svg{width:100%;height:auto;display:block}" +
+    "html .it-r{fill:#ebe5d9;cursor:pointer;transition:fill .15s}" +
+    "html .it-regioni a:hover .it-r,html .it-regioni a:focus .it-r,html .it-regioni a.on .it-r{fill:#d6c7ab}" +
+    "html .it-regioni a:focus{outline:none}" +
+    "html .it-regioni a:focus-visible .it-r{stroke:#111;stroke-width:2px}" +
+    "html .it-nome{min-height:1.6em;text-align:center;font-family:var(--sans,system-ui,sans-serif);font-size:.95rem;margin:10px 0 0}" +
+    "html .it-tutta{text-align:center;margin-top:18px;font-family:var(--sans,system-ui,sans-serif)}" +
+    "html .it-griglia{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:36px 28px}" +
+    "html .it-card{border-top:1px solid #111;padding-top:14px}" +
+    "html .it-card-main{display:block;color:#111;text-decoration:none}" +
+    "html .it-card-main:hover h3{color:#c41e3a}" +
+    "html .it-sag{width:100%;height:130px;display:block;margin-bottom:12px}" +
+    "html .it-sag .it-r{cursor:inherit}" +
+    "html .it-card h3{margin:0 0 2px;font-size:1.3rem}" +
+    "html .it-n{font-family:var(--sans,system-ui,sans-serif);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:#555}" +
+    "html .it-vit{font-family:var(--sans,system-ui,sans-serif);font-size:.88rem;font-weight:600;margin:10px 0 4px}" +
+    "html .it-nota{font-size:.95rem;line-height:1.5;margin:0 0 8px;color:#333}" +
+    "html .it-link{font-family:var(--sans,system-ui,sans-serif);font-size:.82rem;display:flex;flex-wrap:wrap;gap:4px 14px;margin:0}" +
+    "@media (max-width:700px){html .it-griglia{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}html .it-sag{height:92px}html .it-card h3{font-size:1.1rem}html .it-nota{font-size:.88rem}}" +
+    "</style>";
+  const script = "<script " + SEGNO_FR + ">(function(){" +
+    "var m=document.querySelector('.it-mappa');if(!m)return;var n=m.querySelector('.it-nome');" +
+    "m.querySelectorAll('.it-regioni a').forEach(function(a){function su(){n.textContent=a.getAttribute('aria-label');}a.addEventListener('mouseenter',su);a.addEventListener('focus',su);a.addEventListener('mouseleave',function(){n.textContent='';});});" +
+    "document.querySelectorAll('.it-card').forEach(function(c){var r=m.querySelector('[data-reg=' + JSON.stringify(c.id.slice(8)) + ']');if(!r)return;c.addEventListener('mouseenter',function(){r.classList.add('on');});c.addEventListener('mouseleave',function(){r.classList.remove('on');});});" +
+    "})();</script>";
+  h = h.replace("</head>", stile + "</head>");
+  h = h.replace("</body>", script + "</body>");
   fs.writeFileSync(mod, h);
+  esito.mondo_dettagli = { regioni: S.regioni.length, aoc: n, testi_da_app: usati.length, senza_testi: S.regioni.filter(function (r) { return usati.indexOf(r.slug) < 0; }).map(function (r) { return r.slug; }) };
   return "ok";
 }
 
-function rimandoApprofondimento(appr, slug, d) {
-  const mod = path.join(PUB, "approfondimenti", appr + ".html");
-  if (!fs.existsSync(mod)) return "pagina assente";
-  let h = fs.readFileSync(mod, "utf8");
-  if (h.indexOf("data-geo-rimando") >= 0) return "gia presente";
-  const segno = "<aside class=" + Q + "lato" + Q + ">";
-  if (h.split(segno).length !== 2) return "punto di inserimento non trovato";
-  const card = "<div class='card' data-geo-rimando><div class='eyebrow'>Geografia del vino</div>" +
-    "<p class='small'>" + esc(d.testi && d.testi.lead ? d.testi.lead : "Le AOC " + (d.prep || "") + " sulla mappa.") + "</p>" +
-    "<a class='btn' href='/geografia-del-vino/" + esc(slug) + "'>Apri la mappa</a></div>";
-  h = h.replace(segno, segno + card);
-  fs.writeFileSync(mod, h);
-  return "ok";
+// Approfondimenti sulle regioni francesi: briciole e riquadro «La regione sul sito».
+function articoliFr(S) {
+  const per = {};
+  for (const r of S.regioni) if (r.approfondimento) (per[r.approfondimento] = per[r.approfondimento] || []).push(r);
+  const out = [];
+  for (const appr in per) {
+    const mod = path.join(PUB, "approfondimenti", appr + ".html");
+    if (!fs.existsSync(mod)) { out.push(appr + ": pagina assente"); continue; }
+    let h = fs.readFileSync(mod, "utf8");
+    if (h.indexOf(SEGNO_FR) >= 0) { out.push(appr + ": gia presente"); continue; }
+    const segno = "<aside class=" + Q + "lato" + Q + ">";
+    if (h.split(segno).length !== 2) { out.push(appr + ": punto di inserimento non trovato"); continue; }
+    const regs = per[appr];
+    const voci = [];
+    for (const r of regs) {
+      const geo = "/geografia-del-vino/" + r.slug;
+      const pre = regs.length > 1 ? " " + (r.prep || r.nome) : " della regione";
+      voci.push("<li><a href='" + geo + "'>La mappa" + esc(pre) + " &#8594;</a></li>");
+      voci.push("<li><a href='" + geo + "#aoc'>Le AOC" + esc(pre) + " &#8594;</a></li>");
+    }
+    voci.push("<li><a href='/geografia-del-vino/francia'>La mappa della Francia &#8594;</a></li>");
+    const box = "<div class='card collega-sito' " + SEGNO_FR + "><div class='eyebrow'>La regione sul sito</div><ul class='small'>" + voci.join("") + "</ul></div>";
+    h = h.replace(segno, segno + box);
+    h = briciolePagina(h, [["Mondo", "/mondo"], [regs[0].nome, "/geografia-del-vino/" + regs[0].slug], ["Approfondimento", "/approfondimenti/" + appr]]);
+    h = stileFr(h);
+    fs.writeFileSync(mod, h);
+    out.push(appr + ": ok");
+  }
+  return out;
+}
+
+// Vino della settimana francese: riquadro «Sulla mappa» dopo la scheda tecnica, come per l'Italia.
+function viniFr(S) {
+  const dir = path.join(PUB, "vino-della-settimana");
+  if (!fs.existsSync(dir)) return ["cartella assente"];
+  const dove = {};
+  for (const r of S.regioni) for (const g of r.gruppi) for (const v of g.voci) {
+    const k = v.href.lastIndexOf("#");
+    if (k < 0) continue;
+    const id = v.href.slice(k + 1);
+    const href = v.href.charAt(0) === "#" ? "/geografia-del-vino/" + r.slug + v.href : v.href;
+    if (!dove[id]) dove[id] = { r: r, href: href };
+  }
+  const out = [];
+  for (const f of fs.readdirSync(dir)) {
+    if (!f.endsWith(".html")) continue;
+    const s = f.slice(0, -5);
+    const x = dove[s];
+    if (!x) continue;
+    const mod = path.join(dir, f);
+    let h = fs.readFileSync(mod, "utf8");
+    if (h.indexOf(SEGNO_FR) >= 0) { out.push(s + ": gia presente"); continue; }
+    const segno = "<aside class=" + Q + "lato" + Q + ">";
+    const iSeg = h.indexOf(segno);
+    if (iSeg < 0) { out.push(s + ": punto di inserimento non trovato"); continue; }
+    const geo = "/geografia-del-vino/" + x.r.slug;
+    const voci = ["<li><a href='" + esc(x.href) + "'>La zona sulla mappa &#8594;</a></li>", "<li><a href='" + geo + "#aoc'>Le AOC " + esc(x.r.prep || "") + " &#8594;</a></li>"];
+    if (x.r.approfondimento) voci.push("<li><a href='/approfondimenti/" + esc(x.r.approfondimento) + "'>L’approfondimento sulla regione &#8594;</a></li>");
+    const box = "<div class='card collega-sito' " + SEGNO_FR + "><div class='eyebrow'>Sulla mappa</div><ul class='small'>" + voci.join("") + "</ul></div>";
+    const iTab = h.indexOf("</table>", iSeg);
+    const iFine = h.indexOf("</aside>", iSeg);
+    const fineScheda = iTab > 0 && iTab < iFine ? h.indexOf("</div>", iTab) : -1;
+    const pos = fineScheda > 0 ? fineScheda + 6 : iSeg + segno.length;
+    h = h.slice(0, pos) + box + h.slice(pos);
+    h = stileFr(h);
+    fs.writeFileSync(mod, h);
+    out.push(s + ": ok");
+  }
+  return out;
 }
 
 let PAGINE = [];
 let FRANCIA = null;
-const APPR_FR = [];
 async function main() {
   let indice = [];
   try {
@@ -316,6 +571,12 @@ async function main() {
     PAGINE = indice.map(function (x) { return x.slug; });
   } catch (e) {
     esito.errori.push("indice: " + String(e && e.message || e));
+  }
+  try {
+    SEZ = JSON.parse(await scarica("sezione-francia.json"));
+  } catch (e) {
+    SEZ = null;
+    esito.errori.push("sezione Francia: " + String(e && e.message || e));
   }
   try {
     fs.mkdirSync(path.join(PUB, "geografia-del-vino"), { recursive: true });
@@ -345,10 +606,7 @@ async function main() {
         }
       }
       esito.rimando = d.testi ? "non previsto" : rimando(mod, slug, d);
-      if (d.paese === "francia") {
-        if (slug === "francia") FRANCIA = d;
-        else if (d.approfondimento && d.titolo !== d.regione) APPR_FR.push([d.approfondimento, slug, d]);
-      }
+      if (slug === "francia") FRANCIA = d;
       if (slug === "italia") esito.vetrina_italia = vetrinaItalia(d);
       esito.pagine.push({ p: "/geografia-del-vino/" + slug, zone: d.zone.length, docg: d.conteggi.docg, doc: d.conteggi.doc, rimando: esito.rimando, fiumi: (d.fiumi || []).length, laghi: (d.laghi || []).length, byte: html.length });
     } catch (e) {
@@ -356,8 +614,9 @@ async function main() {
     }
   }
   try {
-    esito.mondo = FRANCIA ? rimandoMondo(FRANCIA) : "mappa della Francia assente";
-    esito.approfondimenti_francia = APPR_FR.map(function (x) { return x[0] + ": " + rimandoApprofondimento(x[0], x[1], x[2]); });
+    esito.mondo = FRANCIA && SEZ ? sezioneMondo(SEZ) : "mappa della Francia o dati della sezione assenti";
+    esito.approfondimenti_francia = SEZ ? articoliFr(SEZ) : [];
+    esito.vini_francia = SEZ ? viniFr(SEZ) : [];
   } catch (e) {
     esito.errori.push("collegamenti Francia: " + String(e && e.message || e));
   }
