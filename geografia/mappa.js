@@ -20,6 +20,7 @@
   var scelta = null;
   var MAX = +M.getAttribute("data-max") || 8;
   var SOGLIA = +M.getAttribute("data-soglia") || 1.5;
+  var SOGLIA_COMUNI = 1.6;
   var ACQUA = +M.getAttribute("data-acqua") || 1;
 
   function tutti(s, el) { return Array.prototype.slice.call((el || document).querySelectorAll(s)); }
@@ -91,6 +92,27 @@
       var r = [b.x - m, b.y - m, b.x + b.width + m, b.y + b.height + m];
       var urta = occupati.some(function (o) { return r[0] < o[2] && r[2] > o[0] && r[1] < o[3] && r[3] > o[1]; });
       if (urta && id !== scelta) { t.style.display = "none"; return; }
+      occupati.push(r);
+    });
+    /* Nomi dei comuni (solo mappe che li hanno): dopo i vini, dal primo ingrandimento, mai sovrapposti. */
+    var gc = svg.querySelector(".comuni");
+    if (!gc) return;
+    tutti(".citta text", svg).forEach(function (t) {
+      var b = t.getBBox();
+      occupati.push([b.x, b.y, b.x + b.width, b.y + b.height]);
+    });
+    tutti("text", gc).forEach(function (t) {
+      var x = +t.getAttribute("x"), y = +t.getAttribute("y");
+      var dentro = x > vb[0] && x < vb[0] + vb[2] && y > vb[1] && y < vb[1] + vb[3];
+      var mostra = dentro && s >= SOGLIA_COMUNI;
+      t.setAttribute("font-size", (12 * u).toFixed(2));
+      t.style.strokeWidth = (3 * u).toFixed(2);
+      t.style.display = mostra ? "" : "none";
+      if (!mostra) return;
+      var b = t.getBBox();
+      var m = 2 * u;
+      var r = [b.x - m, b.y - m, b.x + b.width + m, b.y + b.height + m];
+      if (occupati.some(function (o) { return r[0] < o[2] && r[2] > o[0] && r[1] < o[3] && r[3] > o[1]; })) { t.style.display = "none"; return; }
       occupati.push(r);
     });
   }

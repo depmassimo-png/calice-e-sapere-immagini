@@ -16,7 +16,7 @@ html body .geo-mappa .z.via{display:none}
 html body .geo-mappa .z:hover{fill-opacity:.3}
 html body .geo-mappa.scelta .z{fill-opacity:.05;stroke-opacity:.2}
 html body .geo-mappa.scelta .z.on{fill-opacity:.5;stroke-opacity:1;stroke-width:1.8}
-html body .geo-mappa .acqua,html body .geo-mappa .cime,html body .geo-mappa .citta,html body .geo-mappa .nomi{pointer-events:none}
+html body .geo-mappa .acqua,html body .geo-mappa .cime,html body .geo-mappa .citta,html body .geo-mappa .comuni,html body .geo-mappa .nomi{pointer-events:none}
 html body .geo-mappa .fiume{fill:none;stroke:#4f7fae;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round}
 html body .geo-mappa .lago{fill:#d4e3f1;stroke:#4f7fae;stroke-width:.8}
 html body .geo-mappa .acqua text{font-family:var(--body);font-style:italic;fill:#2f5f8f;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
@@ -92,3 +92,4 @@ html body .geo-mappa .z.t-zona.zc-6{fill:#c9a35c}
 html body .geo-mappa .z.t-zona:hover,html body .geo-mappa .z.t-zona.on{fill-opacity:.7}
 html body .geo-mappa .nomi text.t-zona{fill:#111;font-weight:700;letter-spacing:.02em}
 html body .geo-legenda i.l-zona{background:#a5384d;opacity:.5}
+html body .geo-mappa .comuni text{font-family:var(--sans);font-style:italic;fill:#6b6b6b;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
