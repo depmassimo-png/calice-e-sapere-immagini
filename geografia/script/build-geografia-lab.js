@@ -441,13 +441,21 @@ function sezioneMondo(S) {
   const APP = testiApp();
   const n = S.regioni.reduce(function (t, r) { return t + r.n_aoc; }, 0);
   const etichetta = function (r) { return r.nome + ": " + r.n_aoc + " AOC"; };
+  /* Un colore per regione (richiesta di Massimo, 2/12/2026), con legenda accanto alla mappa. */
+  const COLORI = { "alsazia": "#e3bf4a", "lorena": "#b7c79a", "champagne": "#f0d9a4", "borgogna": "#9b2335", "beaujolais": "#cf6f8c",
+    "jura": "#d6a874", "savoia-e-bugey": "#86aacb", "loira": "#6f9a52", "rodano": "#c0504d", "provenza": "#f1a9b8", "corsica": "#9484c2",
+    "languedoc-roussillon": "#e0845f", "sud-ovest": "#a88566", "bordeaux": "#5e2b4f", "charente": "#4f8a8b" };
+  const colore = function (r) { return COLORI[r.slug] || "#ebe5d9"; };
   const mappa = ["<svg viewBox='" + S.viewBox + "' role='group' aria-label='Mappa delle regioni del vino di Francia: scegli una regione'>",
     "<path class='fr-paese' fill='#f6f3ee' stroke='#d9d2c4' stroke-width='0.8' vector-effect='non-scaling-stroke' d='" + S.contorno + "'/>",
     "<g class='it-regioni'>"];
   S.regioni.slice().sort(function (x, y) { return y.area - x.area; }).forEach(function (r) {
-    mappa.push("<a href='/geografia-del-vino/" + r.slug + "' data-reg='" + r.slug + "' aria-label='" + esc(etichetta(r)) + "'><path class='it-r' id='fr-r-" + r.slug + "' fill='#ebe5d9' stroke='#c41e3a' stroke-width='0.9' vector-effect='non-scaling-stroke' d='" + r.d + "'/><title>" + esc(etichetta(r)) + "</title></a>");
+    mappa.push("<a href='/geografia-del-vino/" + r.slug + "' data-reg='" + r.slug + "' aria-label='" + esc(etichetta(r)) + "'><path class='it-r' id='fr-r-" + r.slug + "' style='--c:" + colore(r) + "' fill='" + colore(r) + "' stroke='#ffffff' stroke-width='0.7' vector-effect='non-scaling-stroke' d='" + r.d + "'/><title>" + esc(etichetta(r)) + "</title></a>");
   });
   mappa.push("</g></svg>");
+  const legenda = "<ul class='fr-legenda' aria-label='Legenda: le regioni del vino'>" + S.regioni.slice().sort(function (x, y) { return x.cy - y.cy; }).map(function (r) {
+    return "<li><a href='/geografia-del-vino/" + r.slug + "' data-leg='" + r.slug + "'><i style='background:" + colore(r) + "'></i><span>" + esc(r.nome) + "</span><em>" + (r.n_aoc === 1 ? "1 AOC" : r.n_aoc + " AOC") + "</em></a></li>";
+  }).join("") + "</ul>";
   const usati = [];
   const carte = S.regioni.slice().sort(function (x, y) { return x.cy - y.cy; }).map(function (r) {
     const geo = "/geografia-del-vino/" + r.slug;
@@ -464,8 +472,8 @@ function sezioneMondo(S) {
   }).join("");
   const nuove = [
     "<section class='blk chiaro it-sez-mappa' id='francia-regioni'><div class='wrap'><div class='head'><div class='eyebrow'>Francia</div><h2>Scegli una regione</h2>",
-    "<p>Tocca una regione sulla mappa o nell’elenco: si apre la sua pagina geografica, con le zone, le AOC e l’approfondimento. Le linee rosse sono i confini delle aree delle " + n + " AOC, raggruppate per regione.</p></div>",
-    "<div class='it-mappa'>" + mappa.join("") + "<p class='it-nome' aria-live='polite'></p></div>",
+    "<p>Tocca una regione sulla mappa o nell’elenco: si apre la sua pagina geografica, con le zone, le AOC e l’approfondimento. Ogni colore è una regione e raccoglie le aree delle sue AOC (" + n + " in tutto): la legenda dice a quale regione corrisponde.</p></div>",
+    "<div class='fr-mappa-leg'><div class='it-mappa'>" + mappa.join("") + "<p class='it-nome' aria-live='polite'></p></div>" + legenda + "</div>",
     "<p class='it-tutta'><a href='/geografia-del-vino/francia'>Apri la mappa delle AOC di Francia, con rilievo, fiumi e laghi &#8594;</a></p>",
     "<p class='small muted' style='max-width:640px;margin:14px auto 0;text-align:center'>Alcune aree appartengono a due regioni: le AOC regionali della Borgogna comprendono anche i comuni del Beaujolais, e Costières de Nîmes (Valle del Rodano) si sovrappone alle AOC Languedoc e Sable de Camargue. Sulla mappa la regione più piccola sta sopra.</p></div></section>",
     "<section class='blk it-sez-regioni'><div class='wrap'><div class='head'><div class='eyebrow'>Le " + S.regioni.length + " regioni</div><h2>Le regioni del vino</h2>",
@@ -475,9 +483,18 @@ function sezioneMondo(S) {
   h = h.slice(0, a) + nuove + h.slice(b + 10);
   const stile = "<style " + SEGNO_FR + "-pagina>" +
     "html .it-mappa{max-width:620px;margin:0 auto}" +
+    "html .fr-mappa-leg{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:28px;align-items:center;max-width:900px;margin:0 auto}" +
+    "html .fr-mappa-leg .it-mappa{margin:0;max-width:none}" +
+    "html .fr-legenda{list-style:none;margin:0;padding:0;display:grid;gap:2px;font-family:var(--sans,system-ui,sans-serif);font-size:.9rem}" +
+    "html .fr-legenda a{display:flex;align-items:center;gap:10px;padding:4px 6px;color:#111;text-decoration:none;border-radius:3px}" +
+    "html .fr-legenda a:hover,html .fr-legenda a:focus-visible,html .fr-legenda a.on{background:#f1ece3}" +
+    "html .fr-legenda i{flex:0 0 16px;height:16px;border-radius:3px;border:1px solid rgba(0,0,0,.15)}" +
+    "html .fr-legenda span{flex:1}" +
+    "html .fr-legenda em{font-style:normal;font-size:.75rem;color:#555;white-space:nowrap}" +
+    "@media (max-width:700px){html .fr-mappa-leg{grid-template-columns:1fr;gap:14px}html .fr-legenda{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 8px;font-size:.84rem}html .fr-legenda em{display:none}}" +
     "html .it-mappa svg{width:100%;height:auto;display:block}" +
-    "html .it-r{fill:#ebe5d9;cursor:pointer;transition:fill .15s}" +
-    "html .it-regioni a:hover .it-r,html .it-regioni a:focus .it-r,html .it-regioni a.on .it-r{fill:#d6c7ab}" +
+    "html .it-r{fill:var(--c,#ebe5d9);cursor:pointer;transition:opacity .15s,stroke-width .15s}" +
+    "html .it-regioni:hover a .it-r{opacity:.55}html .it-regioni a:hover .it-r,html .it-regioni a:focus .it-r,html .it-regioni a.on .it-r{opacity:1;stroke:#111;stroke-width:1.6px}" +
     "html .it-regioni a:focus{outline:none}" +
     "html .it-regioni a:focus-visible .it-r{stroke:#111;stroke-width:2px}" +
     "html .it-nome{min-height:1.6em;text-align:center;font-family:var(--sans,system-ui,sans-serif);font-size:.95rem;margin:10px 0 0}" +
@@ -498,6 +515,8 @@ function sezioneMondo(S) {
   const script = "<script " + SEGNO_FR + ">(function(){" +
     "var m=document.querySelector('.it-mappa');if(!m)return;var n=m.querySelector('.it-nome');" +
     "m.querySelectorAll('.it-regioni a').forEach(function(a){function su(){n.textContent=a.getAttribute('aria-label');}a.addEventListener('mouseenter',su);a.addEventListener('focus',su);a.addEventListener('mouseleave',function(){n.textContent='';});});" +
+    "document.querySelectorAll('.fr-legenda a').forEach(function(l){var r=m.querySelector('[data-reg=' + JSON.stringify(l.getAttribute('data-leg')) + ']');if(!r)return;function su(){r.classList.add('on');n.textContent=r.getAttribute('aria-label');}function giu(){r.classList.remove('on');n.textContent='';}l.addEventListener('mouseenter',su);l.addEventListener('focus',su);l.addEventListener('mouseleave',giu);l.addEventListener('blur',giu);});" +
+    "m.querySelectorAll('.it-regioni a').forEach(function(a){var l=document.querySelector('.fr-legenda [data-leg=' + JSON.stringify(a.getAttribute('data-reg')) + ']');if(!l)return;a.addEventListener('mouseenter',function(){l.classList.add('on');});a.addEventListener('mouseleave',function(){l.classList.remove('on');});});" +
     "document.querySelectorAll('.it-card').forEach(function(c){var r=m.querySelector('[data-reg=' + JSON.stringify(c.id.slice(8)) + ']');if(!r)return;c.addEventListener('mouseenter',function(){r.classList.add('on');});c.addEventListener('mouseleave',function(){r.classList.remove('on');});});" +
     "})();</script>";
   h = h.replace("</head>", stile + "</head>");
