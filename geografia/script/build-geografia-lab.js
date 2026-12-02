@@ -389,6 +389,7 @@ function elencoAoc(r) {
 
 // Testi delle schede regione gia' pubblicati in /mondo (app.js, elenco «francia»).
 const NOMI_APP = { "Giura": "jura", "Linguadoca-Rossiglione": "languedoc-roussillon", "Sud-Ovest": "sud-ovest" };
+const TESTI_EXTRA = { "savoia-e-bugey": { vitigni: "Jacquère, Altesse, Mondeuse", nota: "Vigneti alpini, per il 70% bianchi; Seyssel è l’AOC più antica (1942). Nel Bugey il Cerdon, rosato dolce metodo ancestrale.", nome_app: "Savoia e Bugey" } };
 function testiApp() {
   const f = path.join(PUB, "app.js");
   if (!fs.existsSync(f)) return {};
@@ -401,6 +402,8 @@ function testiApp() {
   const v = JSON.parse(t.slice(a + segno.length, b + 1));
   const o = {};
   for (const x of v) o[NOMI_APP[x[0]] || x[0].toLowerCase()] = { vitigni: x[1], nota: x[2], nome_app: x[0] };
+  // Regioni senza scheda in app.js: testo approvato da Massimo il 2/12/2026 (dati dall'approfondimento savoia-bugey-vini-alpini).
+  for (const k in TESTI_EXTRA) if (!o[k]) o[k] = TESTI_EXTRA[k];
   return o;
 }
 function riquadroFr(box) {
