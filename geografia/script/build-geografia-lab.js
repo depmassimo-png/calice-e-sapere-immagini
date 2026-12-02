@@ -120,7 +120,7 @@ function pagina(modello, d, slug) {
   const h1 = d.titolo || ("Il " + R + " del vino");
   const legenda = "<ul class='geo-legenda'><li><i class='l-pianura'></i>Pianura</li><li><i class='l-collina'></i>Collina</li><li><i class='l-montagna'></i>Montagna</li><li><i class='l-fiume'></i>Fiumi e laghi</li><li><i class='l-docg'></i>DOCG</li>" + (conDoc ? "<li><i class='l-doc'></i>DOC (in verifica)</li>" : "") + "</ul>";
   const filtri = conDoc ? "<div class='geo-filtri' role='group' aria-label='Che cosa mostrare'><button type='button' data-v='DOCG' aria-pressed='true'>DOCG</button><button type='button' data-v='DOC' aria-pressed='false'>DOC</button><button type='button' data-v='tutte' aria-pressed='false'>Tutte</button></div>" : "";
-  const elencoHtml = "<div class='geo-elenco'><div data-gruppo='DOCG'><h3>Le " + d.conteggi.docg + " DOCG" + (conDoc ? "" : " verificate") + "</h3>" + elenco(d, "DOCG") + "</div>" + (conDoc ? "<div data-gruppo='DOC' class='via'><h3>Le " + d.conteggi.doc + " DOC <small>zone in corso di verifica</small></h3>" + elenco(d, "DOC") + "</div>" : "") + "</div>";
+  const elencoHtml = "<div class='geo-elenco'><div data-gruppo='DOCG'><h3>Le " + d.conteggi.docg + " DOCG" + (conDoc ? "" : " verificate") + "</h3>" + elenco(d, "DOCG") + "</div>" + (conDoc ? "<div data-gruppo='DOC' class='via'><h3>Le " + d.conteggi.doc + " DOC</h3>" + elenco(d, "DOC") + "</div>" : "") + "</div>";
   const regioni = d.regioni ? "<p class='geo-regioni'><span>Le regioni:</span> " + d.regioni.map(function (x) { return PAGINE.indexOf(x.slug) >= 0 ? "<a href='/geografia-del-vino/" + x.slug + "'>" + esc(x.nome) + "</a>" : "<span class='muted'>" + esc(x.nome) + "</span>"; }).join(" · ") + "</p>" : "";
   const collegamenti = "<p class='geo-link'>" + (d.approfondimento ? "<a href='/approfondimenti/" + esc(d.approfondimento) + "'>Approfondimento sulla regione</a><a href='/docg/" + slug + "'>Le DOCG " + esc(P) + "</a><a href='/geografia-del-vino/italia'>La mappa d’Italia</a>" : "<a href='/docg'>Il catalogo delle DOCG</a>") + "<a href='/italia'>Le regioni d’Italia</a></p>";
   const json = JSON.stringify(dati);
@@ -137,7 +137,7 @@ function pagina(modello, d, slug) {
     "<div class='geo-zoom' role='group' aria-label='Ingrandimento della mappa'><button type='button' data-a='piu' aria-label='Ingrandisci'>+</button><button type='button' data-a='meno' aria-label='Riduci'>&#8722;</button><button type='button' data-a='tutto' aria-label='Vista intera'>TUTTA</button></div>",
     svgMappa(d) + "</div>",
     legenda,
-    "<p class='geo-nota'>" + esc(d.nota) + (conDoc ? " Le zone delle DOC sono in corso di verifica sui disciplinari." : "") + "</p>" + regioni + "</div>",
+    "<p class='geo-nota'>" + esc(d.nota) + "</p>" + regioni + "</div>",
     "<div class='geo-lato'>",
     filtri,
     "<div class='geo-scheda' aria-live='polite'><p class='et'>Come si usa</p><p>Ingrandisci la mappa con le dita, la rotella o il pulsante +: compaiono i nomi dei vini. Tocca un nome o una zona: la mappa la inquadra e qui trovi province, comuni e disciplinare.</p></div>",
