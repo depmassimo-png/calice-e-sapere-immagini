@@ -8,7 +8,7 @@
 const fs = require("fs");
 const path = require("path");
 const PUB = "public";
-const COMMIT = "a3c50c3b43f27d1f3d191560e02fb383658f04f7";
+const COMMIT = "01f1d6ae22cfd62367a1e75a1568ba5b7fd2b97c";
 const BASE = "https://raw.githubusercontent.com/depmassimo-png/calice-e-sapere-immagini/" + COMMIT + "/geografia/";
 const DOMINIO = "https://caliceesapere.it";
 const Q = String.fromCharCode(34);
@@ -118,7 +118,7 @@ function pagina(modello, d, slug) {
   const lead = conDoc ? d.conteggi.docg + " DOCG e " + d.conteggi.doc + " DOC sulla mappa: dove nascono, su colline, pianure o montagne, lungo quali fiumi."
     : d.conteggi.docg + " DOCG sulla mappa" + (inVer ? ", altre " + inVer + " in corso di verifica" : "") + ((d.conteggi.docg_non_disegnabili || 0) ? ", " + d.conteggi.docg_non_disegnabili + " fuori mappa perché la zona non è un elenco di comuni" : "") + ((d.conteggi.docg_approssimate || 0) ? " (" + (d.conteggi.docg_approssimate === 1 ? "una disegnata" : d.conteggi.docg_approssimate + " disegnate") + " in modo approssimato)" : "") + ": dove nascono, su colline, pianure o montagne, lungo quali fiumi.";
   const h1 = d.titolo || ("Il " + R + " del vino");
-  const legenda = "<ul class='geo-legenda'><li><i class='l-pianura'></i>Pianura</li><li><i class='l-collina'></i>Collina</li><li><i class='l-montagna'></i>Montagna</li><li><i class='l-fiume'></i>Fiumi e laghi</li><li><i class='l-docg'></i>DOCG</li>" + (conDoc ? "<li><i class='l-doc'></i>DOC (in verifica)</li>" : "") + "</ul>";
+  const legenda = "<ul class='geo-legenda'><li><i class='l-pianura'></i>Pianura</li><li><i class='l-collina'></i>Collina</li><li><i class='l-montagna'></i>Montagna</li><li><i class='l-fiume'></i>Fiumi e laghi</li><li><i class='l-docg'></i>DOCG</li>" + (conDoc ? "<li><i class='l-doc'></i>DOC</li>" : "") + "</ul>";
   const filtri = conDoc ? "<div class='geo-filtri' role='group' aria-label='Che cosa mostrare'><button type='button' data-v='DOCG' aria-pressed='true'>DOCG</button><button type='button' data-v='DOC' aria-pressed='false'>DOC</button><button type='button' data-v='tutte' aria-pressed='false'>Tutte</button></div>" : "";
   const elencoHtml = "<div class='geo-elenco'><div data-gruppo='DOCG'><h3>Le " + d.conteggi.docg + " DOCG" + (conDoc ? "" : " verificate") + "</h3>" + elenco(d, "DOCG") + "</div>" + (conDoc ? "<div data-gruppo='DOC' class='via'><h3>Le " + d.conteggi.doc + " DOC</h3>" + elenco(d, "DOC") + "</div>" : "") + "</div>";
   const regioni = d.regioni ? "<p class='geo-regioni'><span>Le regioni:</span> " + d.regioni.map(function (x) { return PAGINE.indexOf(x.slug) >= 0 ? "<a href='/geografia-del-vino/" + x.slug + "'>" + esc(x.nome) + "</a>" : "<span class='muted'>" + esc(x.nome) + "</span>"; }).join(" · ") + "</p>" : "";
