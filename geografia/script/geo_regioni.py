@@ -199,6 +199,8 @@ def citta(PR, nomi):
 def intro_zona(C, z, n):
     """prima frase della tavola di una zona"""
     breve, lungo, Art = z[1], z[2], z[4]
+    if C["ente_breve"] == "disciplinare":
+        return (Art + " è uno dei due dipartimenti del vigneto alsaziano; il disciplinare dell’Alsace grand cru elenca i grands crus dipartimento per dipartimento.")
     return (Art + " è una delle " + str(n) + " zone in cui " + C["ente"] + " " + ("dividono" if C["ente_breve"] == "CIVL e CIVR" else "divide") +
             " i vigneti " + C["prep"] + ((" (nome completo: «" + lungo + "»)") if lungo != breve else "") + ".")
 
@@ -245,6 +247,12 @@ def zonata(reg, C, link, parti=None):
     # comuni -> zona
     comuni = set(k for a in AOC for k in a["quote"] if k in _CG)
     zona = {}
+    if "comuni_file" in C:
+        import os
+        fisso = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), C["comuni_file"])))
+        if C.get("solo_elenco"):
+            comuni = set(fisso)
+        zona.update({k: v for k, v in fisso.items() if k in comuni})
     if "per_dip" in C:
         for k in comuni:
             zona[k] = C["per_dip"].get(k[:2], C["dip_resto"])
@@ -254,10 +262,10 @@ def zonata(reg, C, link, parti=None):
             for a in AOC:
                 if a["zona"] and k in a["quote"]:
                     voti[a["zona"]] = voti.get(a["zona"], 0) + a["quote"][k]
-            if voti:
+            if voti and k not in zona:
                 zona[k] = max(voti, key=voti.get)
         for k in comuni:
-            if k not in zona:
+            if k not in zona and not C.get("solo_elenco"):
                 c = _CG[k].centroid
                 zona[k] = zona[min((j for j in zona if j in _CG), key=lambda j: _CG[j].centroid.distance(c))]
     geo = {z[0]: unary_union([_CG[k] for k in zona if zona[k] == z[0]]).buffer(0.0005).buffer(-0.0005) for z in ZONE}
@@ -290,7 +298,7 @@ def insieme_zonata(reg, C, AOC, ZONE, zona, geo, zone_link):
     for i, z in enumerate(ZONE):
         g = geo[z[0]]
         mie = sorted([a for a in AOC if a["zona"] == z[0]], key=lambda a: a["nome"].lower())
-        nota = pl(len(mie), "AOC", "AOC") + ": " + ", ".join(a["nome"] for a in mie) + "."
+        nota = (pl(len(mie), "AOC", "AOC") + ": " + ", ".join(a["nome"] for a in mie) + ".") if mie else "Nessuna AOC propria della zona: la coprono le AOC regionali."
         if z[2] != z[1]:
             nota = "Nome completo nella divisione " + ("della guida" if C["ente_breve"] == "Hachette" else "di " + C["ente_breve"]) + ": " + z[2] + ". " + nota
         x = {"id": z[0], "nome": z[1], "tipo": "Zona", "cl": "t-zona zc-" + str(i + 1), "ancora": None, "province": G.dipartimenti(g),
@@ -313,8 +321,8 @@ def insieme_zonata(reg, C, AOC, ZONE, zona, geo, zone_link):
         "conteggi": {"zone": len(ZONE), "aoc": len(AOC)}, "approfondimento": C["appr"], "max": 12, "regioni": zone_link,
         "testi": {
             "titolo_seo": "Geografia del vino: " + C["nome"] + " e le sue zone",
-            "descr": "Le " + str(len(ZONE)) + " zone del vino " + C["prep"] + ": tocca una zona per aprire la sua tavola con le AOC disegnate sulle vigne.",
-            "lead": str(len(ZONE)) + " zone, " + str(len(ZONE)) + " tavole: " + elenco_z + ", ogni zona con le sue AOC, vigna per vigna.",
+            "descr": "Le " + str(len(ZONE)) + " zone del vino " + C["prep"] + ": tocca una zona per aprire la sua tavola con le AOC" + (" disegnate sulle vigne." if any(a["parc"] for a in AOC) else "."),
+            "lead": str(len(ZONE)) + " zone, " + str(len(ZONE)) + " tavole: " + elenco_z + (", ogni zona con le sue AOC, vigna per vigna." if any(a["parc"] for a in AOC) else ", ogni zona con le sue AOC."),
             "legenda": [["l-pianura", "Pianura"], ["l-collina", "Collina"], ["l-montagna", "Montagna"], ["l-fiume", "Fiumi e laghi"], ["l-zona", "Zona"]],
             "vista": "Zona", "ordine": "Zona", "soglie": {"Zona": 0},
             "unita": "Dipartimento|Dipartimenti",
@@ -325,11 +333,11 @@ def insieme_zonata(reg, C, AOC, ZONE, zona, geo, zone_link):
             "briciole": [["Mondo", "/mondo"], ["La Francia del vino", "/geografia-del-vino/francia"]],
             "come": "Tocca una zona o il suo nome: qui trovi i dipartimenti, i comuni e le AOC della zona, con il link alla sua tavola.",
         },
-        "intro": (C["ente"][0].upper() + C["ente"][1:] + " " + ("divide" if C["ente_breve"] not in ("CIVL e CIVR",) else "dividono") + " i vigneti " + C["prep"] + " in " + str(len(ZONE)) + " zone: " +
+        "intro": C["intro_insieme"] if "intro_insieme" in C else (C["ente"][0].upper() + C["ente"][1:] + " " + ("divide" if C["ente_breve"] not in ("CIVL e CIVR",) else "dividono") + " i vigneti " + C["prep"] + " in " + str(len(ZONE)) + " zone: " +
                   elenco_z + ". Ogni zona ha qui la sua tavola, con le AOC disegnate sulle vigne delimitate dall’INAO. In tutto le AOC sono " + str(len(AOC)) +
                   ((": " + pl(nreg, "regionale", "regionali") + " (" + ", ".join(reg_nomi) + "), che " + ("copre" if nreg == 1 else "coprono") + " più zone, e " + str(len(AOC) - nreg) + " di zona.") if nreg else ", ognuna in una sola zona.") +
                   C["intro_extra"]),
-        "nota": ("Le zone sono formate dai comuni con vigne AOC " + C["prep"] + ", assegnati con i dati INAO: ogni comune va alla zona le cui AOC vi hanno più vigne" +
+        "nota": (C["nota_zone"] + " " + NOTA_DEM) if "nota_zone" in C else ("Le zone sono formate dai comuni con vigne AOC " + C["prep"] + ", assegnati con i dati INAO: ogni comune va alla zona le cui AOC vi hanno più vigne" +
                  (" (nel Languedoc-Roussillon: i comuni dei Pirenei Orientali al Roussillon, gli altri al Languedoc)" if "per_dip" in C else "; i comuni con sole AOC regionali vanno alla zona più vicina") +
                  ". I confini tra le zone seguono quindi i confini dei comuni: sono una ricostruzione, non confini ufficiali. " + NOTA_DEM),
         "fonti": C["fonte"] + G.FONTI_BASE + G.FONTE_DEM + FONTE_ACQUA,
@@ -352,7 +360,10 @@ def tavola_zona(reg, C, AOC, ZONE, zona, geo, zone_link, z):
             for a in AOC:
                 if a["zona"] == zs:
                     g = geom_aoc(a, PR, False, F)
-                    x = voce(a, g, "AOC", PR, None, len([k for k in a["quote"] if k in _CG]), F)
+                    cru = C.get("cru_test", lambda n: False)(a["app"])
+                    x = voce(a, g, C["cru"] if cru else "AOC", PR, None, len([k for k in a["quote"] if k in _CG]), F)
+                    if cru:
+                        x["cl"] = "t-gc"
                 elif not a["zona"]:
                     g = geom_aoc(a, PR, True, F, gz).intersection(gz).buffer(0)
                     if g.is_empty or g.area < 1e-7:
@@ -366,17 +377,39 @@ def tavola_zona(reg, C, AOC, ZONE, zona, geo, zone_link, z):
             chiudi(Zt, gem, PR)
             return Zt
         Zt = voci(1.0)
-        nz = sum(1 for x in Zt if x["tipo"] == "AOC"); nr = sum(1 for x in Zt if x["tipo"] == "AOC regionale")
+        cru = C.get("cru")
+        tipi = [t for t in [cru, "AOC", "AOC regionale"] if t and any(x["tipo"] == t for x in Zt)]
+        n = {t: sum(1 for x in Zt if x["tipo"] == t) for t in tipi}
+        nz = n.get("AOC", 0) + (n.get(cru, 0) if cru else 0); nr = n.get("AOC regionale", 0)
+        nomi_t = {cru: (C.get("cru_leg"), C.get("cru_pl")), "AOC": ("AOC", "AOC"), "AOC regionale": ("AOC regionale", "AOC regionali")}
         prov, tipo_conf = confini(PR, com_z, area)
         alt = G.terreno(PR, [(gz, 600)], 0.6)
         fiumi, laghi = G.acqua(PR, area, 10)
         cit = citta(PR, cz)
-        leg = [["l-pianura", "Pianura"], ["l-collina", "Collina"], ["l-montagna", "Montagna"], ["l-fiume", "Fiumi e laghi"], ["l-com", "AOC"]] + ([["l-reg", "AOC regionale"]] if nr else [])
-        filtri = [["AOC", "AOC della zona"]] + ([["AOC regionale", "Regionali"]] if nr else []) + [["tutte", "Tutte"]]
-        tit = {"AOC": "Le {n} AOC della zona", "AOC regionale": "Le {n} AOC regionali"}
-        if nz == 1:
-            tit["AOC"] = "L’AOC della zona"
-        contenuto = pl(nz, "AOC", "AOC")
+        leg = [["l-pianura", "Pianura"], ["l-collina", "Collina"], ["l-montagna", "Montagna"], ["l-fiume", "Fiumi e laghi"]] + \
+              [[{"AOC": "l-com", "AOC regionale": "l-reg"}.get(t, "l-gc"), nomi_t[t][0]] for t in tipi]
+        filtri = ([[t, {"AOC": "AOC della zona", "AOC regionale": "Regionali"}.get(t, (C.get("cru_pl") or "").capitalize())] for t in tipi] + [["tutte", "Tutte"]]) if len(tipi) > 1 else []
+        tit = {"AOC": "Le {n} AOC della zona" if n.get("AOC", 0) > 1 else "L’AOC della zona", "AOC regionale": "Le {n} AOC regionali" if nr > 1 else "L’AOC regionale"}
+        if cru:
+            tit[cru] = "I {n} " + C["cru_pl"] if n.get(cru, 0) > 1 else "Il " + C["cru_leg"]
+        parti = [pl(n[t], t.lower() if t == cru else nomi_t[t][0], nomi_t[t][1]) for t in tipi if t != "AOC regionale"]
+        contenuto = elenco(parti) if parti else "nessuna AOC propria"
+        vigne = any(a["parc"] for a in mie) or any(a["parc"] for a in AOC if not a["zona"])
+        tutte_vigne = all(a["parc"] for a in mie)
+        nessuna_vigna = not any(a["parc"] for a in mie)
+        genere = "i" if (cru and tipi and tipi[0] == cru) else "e"
+        if not parti:
+            frase_aoc = "Non ci sono AOC proprie della zona"
+        else:
+            uno = nz == 1
+            frase_aoc = ("C’è " if uno else "Ci sono ") + contenuto + (", disegnat" + ("a" if uno else genere) + " sulle vigne delimitate dall’INAO" + senza_parc(mie) if not nessuna_vigna else "")
+        if nr:
+            frase_aoc += ("; " if parti else ": ") + pl(nr, "AOC regionale", "AOC regionali") + ", in blu, " + \
+                         ("copre anche altre zone ed è disegnata" if nr == 1 else "coprono anche altre zone e sono disegnate") + " solo nella parte che cade qui."
+        else:
+            frase_aoc += "."
+        if not vigne:
+            frase_aoc += " Nei dati INAO non c’è la delimitazione delle vigne: le AOC sono disegnate sui comuni."
         pagina = {
             "regione": breve, "slug": reg + "-" + zs, "ill": "chateau", "prep": "", "titolo": breve, "paese": "francia",
             "soglia": 1, "acqua": 1, "viewBox": PR.vb(), "contorno": PR.path(gz, 0.4),
@@ -385,25 +418,27 @@ def tavola_zona(reg, C, AOC, ZONE, zona, geo, zone_link, z):
             "regioni": [x for x in zone_link if x["slug"] != reg + "-" + zs],
             "testi": {
                 "titolo_seo": C["nome"] + ", " + breve + ": la mappa delle AOC",
-                "descr": "La tavola della zona " + breve + " " + C["prep"] + ": " + contenuto + " sulla mappa, con le vigne delimitate dall’INAO.",
-                "lead": "Una delle " + str(len(ZONE)) + " zone " + C["prep"] + ": " + contenuto + ", vigna per vigna.",
-                "legenda": leg, "filtri": filtri, "vista": "tutte", "ordine": "AOC,AOC regionale",
-                "soglie": {"AOC": 1, "AOC regionale": 1.5},
+                "descr": "La tavola della zona " + breve + " " + C["prep"] + ": " + (contenuto if parti else pl(nr, "AOC regionale", "AOC regionali")) + " sulla mappa" + (", con le vigne delimitate dall’INAO." if vigne else ", con i comuni dell’area di produzione."),
+                "lead": "Una delle " + str(len(ZONE)) + " zone " + C["prep"] + ": " + (contenuto if parti else pl(nr, "AOC regionale", "AOC regionali")) + (", vigna per vigna." if vigne else ", comune per comune."),
+                "legenda": leg, "vista": "tutte", "ordine": ",".join(tipi),
+                "soglie": {t: {"AOC": 1, "AOC regionale": 1.5}.get(t, 2.5) for t in tipi},
                 "unita": "Dipartimento|Dipartimenti",
-                "gruppi": G.gruppo_elenco(Zt, "tipo", ["AOC", "AOC regionale"], tit, lambda k: k),
+                "gruppi": G.gruppo_elenco(Zt, "tipo", tipi, tit, lambda k: k),
                 "regioni_tit": "Le altre zone:",
                 "collegamenti": [["/geografia-del-vino/" + reg, "Tutte le zone " + C["prep"]]] + ([["/approfondimenti/" + C["appr"], "Approfondimento sulla regione"]] if C["appr"] else []) +
                                 [["/geografia-del-vino/francia", "La mappa della Francia"]],
                 "briciole": [["Mondo", "/mondo"], ["La Francia del vino", "/geografia-del-vino/francia"], [C["titolo"], "/geografia-del-vino/" + reg]],
                 "come": "Ingrandisci la mappa con le dita, la rotella o il pulsante +: compaiono i nomi delle AOC. Tocca un nome o una zona: la mappa la inquadra e qui trovi dipartimenti, comuni e disciplinare.",
             },
-            "intro": (intro_zona(C, z, len(ZONE)) + " " +
-                      "Ci sono " + contenuto + ", disegnate sulle vigne delimitate dall’INAO" + senza_parc(mie) +
-                      ((("; " + pl(nr, "AOC regionale", "AOC regionali") + ", in blu, " + ("copre" if nr == 1 else "coprono") + " anche altre zone ed è disegnata solo nella parte che cade qui.").replace("coprono anche altre zone ed è disegnata", "coprono anche altre zone e sono disegnate")) if nr else ".") +
-                      " La zona comprende " + str(len(com_z)) + " comuni con vigne AOC " + C["prep"] + (", segnati dalle linee sottili." if tipo_conf == "comuni" else "; le linee sottili sono i confini dei dipartimenti.")),
-            "nota": ("Le AOC sono disegnate sulle vigne delimitate parcella per parcella dall’INAO. I confini della zona seguono quelli dei comuni (vedi la mappa d’insieme). " + NOTA_DEM),
+            "intro": (intro_zona(C, z, len(ZONE)) + " " + frase_aoc +
+                      " La zona comprende " + str(len(com_z)) + (" comuni con vigne AOC " + C["prep"] if not C.get("solo_elenco") else " comuni dell’area di produzione") +
+                      (", segnati dalle linee sottili." if tipo_conf == "comuni" else "; le linee sottili sono i confini dei dipartimenti.")),
+            "nota": (("Le AOC sono disegnate sulle vigne delimitate parcella per parcella dall’INAO. " if vigne else "Nei dati INAO non c’è la delimitazione delle vigne di queste AOC: sono disegnate sui comuni. ") +
+                     "I confini della zona seguono quelli dei comuni (vedi la mappa d’insieme). " + NOTA_DEM),
             "fonti": C["fonte"] + G.FONTI_BASE + G.FONTE_DEM + FONTE_ACQUA,
         }
+        if filtri:
+            pagina["testi"]["filtri"] = filtri
         F = 1.0
         while peso(pagina) > LIMITE and F < 12:
             F *= 1.5
