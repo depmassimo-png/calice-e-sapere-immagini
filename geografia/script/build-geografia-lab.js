@@ -268,7 +268,47 @@ function vetrinaItalia(d) {
   return "ok";
 }
 
+
+// Collegamenti verso le mappe francesi (2/12/2026, punto 22 approvato da Massimo):
+// un riquadro nella pagina /mondo e un riquadro nella colonna laterale degli approfondimenti sulle regioni francesi.
+// Si scrivono alla fine, perché /mondo fa da modello alle pagine francesi.
+function rimandoMondo(fr) {
+  const mod = path.join(PUB, "mondo.html");
+  if (!fs.existsSync(mod)) return "pagina mondo assente";
+  let h = fs.readFileSync(mod, "utf8");
+  if (h.indexOf("data-geo-mondo") >= 0) return "gia presente";
+  const i = h.indexOf("<div class=" + Q + "eyebrow" + Q + ">Classificazioni</div>");
+  if (i < 0) return "punto di inserimento non trovato";
+  const j = h.lastIndexOf("<section", i);
+  if (j < 0) return "punto di inserimento non trovato";
+  const reg = (fr.regioni || []).map(function (r) { return "<a href='/geografia-del-vino/" + esc(r.slug) + "'>" + esc(r.nome) + "</a>"; }).join(" · ");
+  const box = "<section class='blk' data-geo-mondo><div class='wrap'><div class='head'><div class='eyebrow'>Geografia del vino</div><h2>La Francia sulla mappa</h2>" +
+    "<p>Le " + fr.zone.length + " AOC francesi sulla mappa, con le regioni del vino e, dove ci sono, le loro zone: ogni AOC disegnata con i dati dell’INAO.</p></div>" +
+    "<p><a class='btn' href='/geografia-del-vino/francia'>Apri la mappa della Francia</a></p>" +
+    (reg ? "<p class='small'>Le regioni: " + reg + "</p>" : "") + "</div></section>";
+  h = h.slice(0, j) + box + h.slice(j);
+  fs.writeFileSync(mod, h);
+  return "ok";
+}
+
+function rimandoApprofondimento(appr, slug, d) {
+  const mod = path.join(PUB, "approfondimenti", appr + ".html");
+  if (!fs.existsSync(mod)) return "pagina assente";
+  let h = fs.readFileSync(mod, "utf8");
+  if (h.indexOf("data-geo-rimando") >= 0) return "gia presente";
+  const segno = "<aside class=" + Q + "lato" + Q + ">";
+  if (h.split(segno).length !== 2) return "punto di inserimento non trovato";
+  const card = "<div class='card' data-geo-rimando><div class='eyebrow'>Geografia del vino</div>" +
+    "<p class='small'>" + esc(d.testi && d.testi.lead ? d.testi.lead : "Le AOC " + (d.prep || "") + " sulla mappa.") + "</p>" +
+    "<a class='btn' href='/geografia-del-vino/" + esc(slug) + "'>Apri la mappa</a></div>";
+  h = h.replace(segno, segno + card);
+  fs.writeFileSync(mod, h);
+  return "ok";
+}
+
 let PAGINE = [];
+let FRANCIA = null;
+const APPR_FR = [];
 async function main() {
   let indice = [];
   try {
@@ -305,11 +345,21 @@ async function main() {
         }
       }
       esito.rimando = d.testi ? "non previsto" : rimando(mod, slug, d);
+      if (d.paese === "francia") {
+        if (slug === "francia") FRANCIA = d;
+        else if (d.approfondimento && d.titolo !== d.regione) APPR_FR.push([d.approfondimento, slug, d]);
+      }
       if (slug === "italia") esito.vetrina_italia = vetrinaItalia(d);
       esito.pagine.push({ p: "/geografia-del-vino/" + slug, zone: d.zone.length, docg: d.conteggi.docg, doc: d.conteggi.doc, rimando: esito.rimando, fiumi: (d.fiumi || []).length, laghi: (d.laghi || []).length, byte: html.length });
     } catch (e) {
       esito.errori.push(slug + ": " + String(e && e.message || e));
     }
+  }
+  try {
+    esito.mondo = FRANCIA ? rimandoMondo(FRANCIA) : "mappa della Francia assente";
+    esito.approfondimenti_francia = APPR_FR.map(function (x) { return x[0] + ": " + rimandoApprofondimento(x[0], x[1], x[2]); });
+  } catch (e) {
+    esito.errori.push("collegamenti Francia: " + String(e && e.message || e));
   }
   try { fs.mkdirSync(path.join(PUB, "_build"), { recursive: true }); fs.writeFileSync(path.join(PUB, "_build", "geografia.json"), JSON.stringify(esito, null, 1)); } catch (e) {}
   console.log("geografia: " + JSON.stringify(esito));
