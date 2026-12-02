@@ -73,10 +73,10 @@ for n, g in C.groupby("Aire géographique"):
 # ---------------------------------------------------------------- regioni del vino
 REGIONI = [  # slug, nome, approfondimento
     ("alsazia", "Alsazia", "alsazia-bianchi-aromatici"), ("lorena", "Lorena", None), ("champagne", "Champagne", "champagne-in-dettaglio"),
-    ("borgogna", "Borgogna", "borgogna-climat"), ("beaujolais", "Beaujolais", None), ("jura", "Jura", None),
-    ("savoia-e-bugey", "Savoia e Bugey", None), ("loira", "Loira", "loira-giardino-di-francia"), ("rodano", "Valle del Rodano", "valle-del-rodano"),
-    ("provenza", "Provenza", None), ("corsica", "Corsica", None), ("languedoc-roussillon", "Languedoc-Roussillon", None),
-    ("sud-ovest", "Sud-Ovest", None), ("bordeaux", "Bordeaux", "bordeaux-rive-gauche-rive-droite"), ("charente", "Charente", None)]
+    ("borgogna", "Borgogna", "borgogna-climat"), ("beaujolais", "Beaujolais", "beaujolais-gamay-cru-nouveau"), ("jura", "Jura", "jura-vin-jaune-savagnin"),
+    ("savoia-e-bugey", "Savoia e Bugey", "savoia-bugey-vini-alpini"), ("loira", "Loira", "loira-giardino-di-francia"), ("rodano", "Valle del Rodano", "valle-del-rodano"),
+    ("provenza", "Provenza", "provenza-rose-bandol-cassis"), ("corsica", "Corsica", "corsica-patrimonio-ajaccio"), ("languedoc-roussillon", "Languedoc-Roussillon", "languedoc-roussillon-vins-doux-naturels"),
+    ("sud-ovest", "Sud-Ovest", "sud-ovest-cahors-madiran-jurancon"), ("bordeaux", "Bordeaux", "bordeaux-rive-gauche-rive-droite"), ("charente", "Charente", None)]
 RN = {r[0]: r for r in REGIONI}
 DT = {"Colmar": "alsazia", "Epernay": "champagne", "Dijon": "borgogna", "Mâcon": "borgogna", "Angers": "loira", "Tours": "loira",
       "Avignon": "rodano", "Valence": "rodano", "La Valette du Var": "provenza", "Corse": "corsica", "Montpellier": "languedoc-roussillon",
