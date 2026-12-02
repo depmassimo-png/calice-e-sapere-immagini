@@ -8,7 +8,7 @@
 const fs = require("fs");
 const path = require("path");
 const PUB = "public";
-const COMMIT = "9e5145b6d1ec003b4f9904e746cdc8877d6a653f";
+const COMMIT = "9657c36b76966284bd406cef65f7bee1e8bedfba";
 const BASE = "https://raw.githubusercontent.com/depmassimo-png/calice-e-sapere-immagini/" + COMMIT + "/geografia/";
 const DOMINIO = "https://caliceesapere.it";
 const Q = String.fromCharCode(34);
@@ -64,6 +64,10 @@ function svgMappa(d) {
   for (const c of d.cime || []) p.push("<path data-x='" + c.x + "' data-y='" + c.y + "' d=''/><text data-x='" + c.x + "' data-y='" + c.y + "' x='" + (c.x + 6) + "' y='" + (c.y + 4) + "' font-size='11'>" + esc(c.nome + (c.quota ? " " + c.quota + " m" : "")) + "</text>");
   p.push("</g><g class='citta' aria-hidden='true'>");
   for (const c of d.citta) p.push("<circle cx='" + c.x + "' cy='" + c.y + "' r='2.6'/><text data-x='" + c.x + "' data-y='" + c.y + "' x='" + (c.x + 5) + "' y='" + (c.y + 4) + "' font-size='11'>" + esc(c.nome) + "</text>");
+  if (d.comuni && d.comuni.length) {
+    p.push("</g><g class='comuni' aria-hidden='true'>");
+    for (const c of d.comuni) p.push("<text x='" + c.x + "' y='" + c.y + "' text-anchor='middle' font-size='10' style='display:none'>" + esc(c.nome) + "</text>");
+  }
   p.push("</g><g class='nomi' aria-hidden='true'>");
   for (const z of d.zone) p.push("<text class='" + (z.cl ? z.cl : (z.tipo === "DOC" ? "doc" : "docg")) + "' data-z='" + z.id + "' data-a='" + z.ar + "' x='" + z.lx + "' y='" + z.ly + "' font-size='11' style='display:none'><tspan x='" + z.lx + "'>" + esc(z.nome) + "</tspan></text>");
   p.push("</g></svg>");
@@ -232,7 +236,7 @@ function paginaTesti(modello, d, slug) {
     "<p class='geo-nota'>" + esc(d.nota) + "</p>" + regioni + "</div>",
     "<div class='geo-lato'>",
     filtri,
-    "<div class='geo-scheda' aria-live='polite'><p class='et'>Come si usa</p><p>" + esc(T.come) + "</p></div>",
+    "<div class='geo-scheda' aria-live='polite'><p class='et'>Come si usa</p><p>" + esc(T.come + (d.comuni && d.comuni.length ? " Ingrandendo compaiono anche i nomi dei comuni del vino." : "")) + "</p></div>",
     elencoHtml,
     "</div></div>",
     collegamenti,
