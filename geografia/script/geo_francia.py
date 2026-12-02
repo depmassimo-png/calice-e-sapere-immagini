@@ -322,6 +322,16 @@ def gruppo_elenco(zone, chiave, ordine, titoli, filtro):
     return out
 
 
+# AOC -> zona (Borgogna e regioni con zone): la scheda dell'AOC porta alla tavola della zona, le altre alla mappa della regione
+import zone_borgogna as _ZB
+import regioni_config as _RC
+ZONA_AOC = {n: k for k, l in _ZB.AOC_ZONA.items() for n in l}
+for _c in _RC.ZONATE.values():
+    for _z in _c["zone"]:
+        for _n in _z[5]:
+            ZONA_AOC[_n] = _z[0]
+
+
 # ---------------------------------------------------------------- mappa della Francia
 def francia():
     PR = Proiezione(FRA, 620.0, 46.5)
@@ -335,12 +345,10 @@ def francia():
              "province": dipartimenti(g), "n_comuni": NCOM.get(norm(r.app)) or NCOM.get(norm(r.denom)) or conta_comuni(g),
              "disciplinare": link_eu(r.app), "nota": nota_eu(r.app), "appr": False,
              "ar": round(PR.p(g).area, 1), "ha": int(round(_tr(laea, g).area / 10000, -2)), "d": PR.path(g, 0.45, 1, 0.02)}
-        if rs == "borgogna":
-            import zone_borgogna as _ZB
-            _zz = {n: k for k, l in _ZB.AOC_ZONA.items() for n in l}.get(r.app)
-            z["regione_slug"] = "borgogna-" + _zz if _zz else "borgogna"
-            if _zz:
-                z["regione_link"] = "La tavola della zona"
+        _zz = ZONA_AOC.get(r.app)
+        z["regione_slug"] = rs + "-" + _zz if _zz else rs
+        if _zz:
+            z["regione_link"] = "La tavola della zona"
         z["lx"], z["ly"] = PR.punto(g)
         if r.app != nome:
             z["nota"] = ((z["nota"] + " ") if z["nota"] else "") + "Nome completo: " + r.app + "."
@@ -380,7 +388,7 @@ def francia():
             "unita": "Dipartimento|Dipartimenti",
             "gruppi": gruppo_elenco(Z, "regione_vino", [r[0] for r in REGIONI], titoli, lambda k: "AOC"),
             "titolo_elenco": "Le " + str(n) + " AOC, regione per regione",
-            "collegamenti": [["/geografia-del-vino/borgogna", "La mappa della Borgogna"], ["/mondo", "Il vino nel mondo"], ["/geografia-del-vino/italia", "La mappa d’Italia"]],
+            "collegamenti": [["/mondo", "Il vino nel mondo"], ["/geografia-del-vino/italia", "La mappa d’Italia"]],
             "briciole": [["Mondo", "/mondo"]],
             "come": "Ingrandisci la mappa con le dita, la rotella o il pulsante +: compaiono i nomi delle AOC. Tocca un nome o una zona: la mappa la inquadra e qui trovi dipartimenti, numero di comuni e disciplinare.",
             "regioni_tit": "Le regioni del vino:",
@@ -388,7 +396,7 @@ def francia():
         "intro": ("Le " + str(n) + " AOC francesi dei vini, disegnate sui comuni dell’area geografica indicata dall’INAO, l’istituto che le gestisce. "
                   "In Francia non c’è una scala come DOC e DOCG: tutte le AOC hanno lo stesso rango, e le più ampie (Bourgogne, Bordeaux, Alsace) contengono le più piccole, che sulla mappa compaiono ingrandendo. "
                   "Sono sulla mappa " + str(n_reg) + " AOC del registro europeo e " + str(n - n_reg) + " riconosciute in Francia in attesa della registrazione europea (" + ", ".join(naz) + "). " + fuori +
-                  " Scegli la Borgogna per vederla da vicino, vigna per vigna."),
+                  " Ogni regione ha la sua mappa, con le AOC disegnate vigna per vigna: la trovi nell’elenco delle regioni qui sotto e nella scheda di ogni AOC."),
         "nota": ("Le zone sono le aree geografiche dei cahiers des charges, cioè i comuni dove si può produrre il vino: le vigne vere occupano solo una parte di quei comuni. "
                  "Le linee sottili sono i confini delle regioni amministrative francesi. " + NOTA_DEM),
         "fonti": FONTI_BASE + FONTE_DEM + "; fiumi e laghi Natural Earth (pubblico dominio).",

@@ -21,3 +21,11 @@ Fonti e licenze:
 - Terreno: Copernicus GLO-90, montagna da 600 m (700 in Corsica). dem.py ora legge anche i riquadri a ovest di Greenwich.
 - `build-geografia.js`: le mappe con il campo `testi` nel JSON usano paginaTesti() (titoli, legenda, filtri, elenco e briciole dal JSON; modello /mondo). Le pagine italiane escono identiche (verificato byte per byte in locale).
 - `mappa.js`: attributi facoltativi data-vista, data-ordine, data-soglie, data-unita; senza attributi si comporta come prima. `mappa.css`: classi nuove t-gc, t-com, t-reg.
+- Borgogna per zone (2/12/2026): `borgogna.json` è la mappa d'insieme con le 6 zone del BIVB (nomi brevi), `borgogna-<zona>.json` le 6 tavole. Script `script/geo_borgogna.py` + `script/zone_borgogna.py`.
+- Le altre regioni (2/12/2026, stesso metodo): `script/geo_regioni.py` con la configurazione `script/regioni_config.py`.
+  - Con zone (mappa d'insieme `<regione>.json` + tavole `<regione>-<zona>.json`): Loira (5 zone, InterLoire/BIVC), Bordeaux (6, Agreste DRAAF 2020), Valle del Rodano (3, Inter Rhône), Languedoc-Roussillon (2, CIVL/CIVR, per dipartimento), Sud-Ovest (4, guida Hachette).
+  - Senza zone (una tavola `<regione>.json`): Alsazia (51 grands crus), Lorena, Champagne, Beaujolais (10 crus), Jura, Savoia e Bugey, Provenza, Corsica, Charente.
+  - AOC sulle vigne INAO; senza delimitazione parcellare nei dati INAO (Champagne, Coteaux champenois, Rosé des Riceys, Pineau des Charentes, Bellet, Cassis, Duché d'Uzès) sull'area geografica, detto nella scheda.
+  - Comuni -> zona: quota piu' alta della superficie delle AOC di zona; comuni con sole AOC regionali alla zona piu' vicina. AOC regionali = non elencate in una zona (nelle regioni senza zone: elenco esplicito o AOC che copre il 60% dei comuni e la meta' di quelli delle altre).
+  - Peso: oltre 380 KB le geometrie si semplificano di piu' (fattore 1,5 alla volta). `geo_francia.py` porta ogni AOC alla tavola della sua zona o alla mappa della regione (ZONA_AOC dalla stessa configurazione).
+  - Durata: 1-10 minuti per regione; Languedoc-Roussillon e Bordeaux le piu' lente. Non lanciarne due insieme: la memoria non basta.
