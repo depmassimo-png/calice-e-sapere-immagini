@@ -1,0 +1,292 @@
+{
+"alanodipiave": {
+"old": "Alano di Piave",
+"new": "Setteville",
+"reg": 5
+},
+"albaredoarnaboldi": {
+"old": "Albaredo Arnaboldi",
+"new": "Campospinoso Albaredo",
+"reg": 3
+},
+"bardello": {
+"old": "Bardello",
+"new": "Bardello con Malgesso e Bregano",
+"reg": 3
+},
+"bregano": {
+"old": "Bregano",
+"new": "Bardello con Malgesso e Bregano",
+"reg": 3
+},
+"brenzone": {
+"old": "Brenzone",
+"new": "Brenzone sul Garda",
+"reg": 5
+},
+"brez": {
+"old": "Brez",
+"new": "Novella",
+"reg": 4
+},
+"cagno": {
+"old": "Cagnò",
+"new": "Novella",
+"reg": 4
+},
+"campospinoso": {
+"old": "Campospinoso",
+"new": "Campospinoso Albaredo",
+"reg": 3
+},
+"capaccio": {
+"old": "Capaccio",
+"new": "Capaccio Paestum",
+"reg": 15
+},
+"carano": {
+"old": "Carano",
+"new": "Ville di Fiemme",
+"reg": 4
+},
+"carceri": {
+"old": "Carceri",
+"new": "Santa Caterina d'Este",
+"reg": 5
+},
+"casorzo": {
+"old": "Casorzo",
+"new": "Casorzo Monferrato",
+"reg": 1
+},
+"castelfondo": {
+"old": "Castelfondo",
+"new": "Borgo d'Anaunia",
+"reg": 4
+},
+"castellania": {
+"old": "Castellania",
+"new": "Castellania Coppi",
+"reg": 1
+},
+"castellinaldo": {
+"old": "Castellinaldo",
+"new": "Castellinaldo d'Alba",
+"reg": 1
+},
+"cloz": {
+"old": "Cloz",
+"new": "Novella",
+"reg": 4
+},
+"costermano": {
+"old": "Costermano",
+"new": "Costermano sul Garda",
+"reg": 5
+},
+"daiano": {
+"old": "Daiano",
+"new": "Ville di Fiemme",
+"reg": 4
+},
+"doberdodellago": {
+"old": "Doberdò del Lago",
+"new": "Doberdò del Lago-Doberdob",
+"reg": 6
+},
+"duinoaurisina": {
+"old": "Duino-Aurisina",
+"new": "Duino Aurisina-Devin Nabrežina",
+"reg": 6
+},
+"faedo": {
+"old": "Faedo",
+"new": "San Michele all'Adige",
+"reg": 4
+},
+"fondo": {
+"old": "Fondo",
+"new": "Borgo d'Anaunia",
+"reg": 4
+},
+"fubine": {
+"old": "Fubine",
+"new": "Fubine Monferrato",
+"reg": 1
+},
+"gambugliano": {
+"old": "Gambugliano",
+"new": "Sovizzo",
+"reg": 5
+},
+"godiasco": {
+"old": "Godiasco",
+"new": "Godiasco Salice Terme",
+"reg": 3
+},
+"grana": {
+"old": "Grana",
+"new": "Grana Monferrato",
+"reg": 1
+},
+"ionadi": {
+"old": "Ionadi",
+"new": "Jonadi",
+"reg": 18
+},
+"malgesso": {
+"old": "Malgesso",
+"new": "Bardello con Malgesso e Bregano",
+"reg": 3
+},
+"malosco": {
+"old": "Malosco",
+"new": "Borgo d'Anaunia",
+"reg": 4
+},
+"monrupino": {
+"old": "Monrupino",
+"new": "Monrupino-Repentabor",
+"reg": 6
+},
+"montagna": {
+"old": "Montagna",
+"new": "Montagna sulla strada del vino/Montan an der Weinstraße",
+"reg": 4
+},
+"montebelloionico": {
+"old": "Montebello Ionico",
+"new": "Montebello Jonico",
+"reg": 18
+},
+"monteciccardo": {
+"old": "Monteciccardo",
+"new": "Pesaro",
+"reg": 11
+},
+"montemagno": {
+"old": "Montemagno",
+"new": "Montemagno Monferrato",
+"reg": 1
+},
+"moransengo": {
+"old": "Moransengo",
+"new": "Moransengo-Tonengo",
+"reg": 1
+},
+"murisengo": {
+"old": "Murisengo",
+"new": "Murisengo Monferrato",
+"reg": 1
+},
+"negrar": {
+"old": "Negrar",
+"new": "Negrar di Valpolicella",
+"reg": 5
+},
+"ortonovo": {
+"old": "Ortonovo",
+"new": "Luni",
+"reg": 7
+},
+"popoli": {
+"old": "Popoli",
+"new": "Popoli Terme",
+"reg": 13
+},
+"puegnagosulgarda": {
+"old": "Puegnago sul Garda",
+"new": "Puegnago del Garda",
+"reg": 3
+},
+"querovas": {
+"old": "Quero Vas",
+"new": "Setteville",
+"reg": 5
+},
+"revo": {
+"old": "Revò",
+"new": "Novella",
+"reg": 4
+},
+"romallo": {
+"old": "Romallo",
+"new": "Novella",
+"reg": 4
+},
+"ronago": {
+"old": "Ronago",
+"new": "Uggiate con Ronago",
+"reg": 3
+},
+"salorno": {
+"old": "Salorno",
+"new": "Salorno sulla strada del vino/Salurn an der Weinstraße",
+"reg": 4
+},
+"sanflorianodelcollio": {
+"old": "San Floriano del Collio",
+"new": "San Floriano del Collio-Števerjan",
+"reg": 6
+},
+"santostinodilivenza": {
+"old": "Santo Stino di Livenza",
+"new": "San Stino di Livenza",
+"reg": 5
+},
+"savognadisonzo": {
+"old": "Savogna d'Isonzo",
+"new": "Savogna d'Isonzo-Sovodnje ob Soči",
+"reg": 6
+},
+"sgonico": {
+"old": "Sgonico",
+"new": "Sgonico-Zgonik",
+"reg": 6
+},
+"soraga": {
+"old": "Soraga",
+"new": "Soraga di Fassa",
+"reg": 4
+},
+"senjandifassa": {
+"old": "Sèn Jan di Fassa",
+"new": "San Giovanni di Fassa-Sèn Jan",
+"reg": 4
+},
+"tonengo": {
+"old": "Tonengo",
+"new": "Moransengo-Tonengo",
+"reg": 1
+},
+"tremosine": {
+"old": "Tremosine",
+"new": "Tremosine sul Garda",
+"reg": 3
+},
+"tripi": {
+"old": "Tripi",
+"new": "Tripi - Abakainon",
+"reg": 19
+},
+"uggiatetrevano": {
+"old": "Uggiate-Trevano",
+"new": "Uggiate con Ronago",
+"reg": 3
+},
+"varena": {
+"old": "Varena",
+"new": "Ville di Fiemme",
+"reg": 4
+},
+"vendrogno": {
+"old": "Vendrogno",
+"new": "Bellano",
+"reg": 3
+},
+"vighizzolodeste": {
+"old": "Vighizzolo d'Este",
+"new": "Santa Caterina d'Este",
+"reg": 5
+}
+}

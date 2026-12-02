@@ -1,0 +1,3809 @@
+[
+{
+"file": "Abruzzo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0880",
+"regs": {
+"13": 189
+},
+"manca": [
+"Popoli"
+]
+},
+{
+"file": "Aglianico del Taburno",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0277",
+"regs": {
+"15": 13
+},
+"manca": []
+},
+{
+"file": "Aglianico del Vulture",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0222",
+"regs": {
+"17": 15
+},
+"manca": []
+},
+{
+"file": "Aglianico del Vulture Superiore",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0527",
+"regs": {
+"17": 15
+},
+"manca": []
+},
+{
+"file": "Alba",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1063",
+"regs": {
+"1": 54
+},
+"manca": []
+},
+{
+"file": "Albugnano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1066",
+"regs": {
+"1": 4
+},
+"manca": []
+},
+{
+"file": "Alcamo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0774",
+"regs": {
+"19": 10
+},
+"manca": []
+},
+{
+"file": "Aleatico di Gradoli",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0689",
+"regs": {
+"12": 4
+},
+"manca": []
+},
+{
+"file": "Aleatico di Puglia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0540",
+"regs": {
+"16": 257
+},
+"manca": []
+},
+{
+"file": "Alezio",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0541",
+"regs": {
+"16": 4
+},
+"manca": []
+},
+{
+"file": "Alghero",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0904",
+"regs": {
+"20": 8
+},
+"manca": []
+},
+{
+"file": "Alta Langa",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1252",
+"regs": {
+"1": 148
+},
+"manca": []
+},
+{
+"file": "Alto Adige o dell'Alto Adige",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0293",
+"regs": {
+"4": 49
+},
+"manca": [
+"Montagna#Montan"
+]
+},
+{
+"file": "Amarone della Valpolicella",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0435",
+"regs": {
+"5": 19
+},
+"manca": []
+},
+{
+"file": "Amelia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0835",
+"regs": {
+"10": 14
+},
+"manca": []
+},
+{
+"file": "Ansonica Costa dell'Argentario",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1312",
+"regs": {
+"9": 5
+},
+"manca": []
+},
+{
+"file": "Aprilia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0691",
+"regs": {
+"12": 4
+},
+"manca": []
+},
+{
+"file": "Arborea",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0906",
+"regs": {
+"20": 50
+},
+"manca": []
+},
+{
+"file": "Arcole",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0438",
+"regs": {
+"5": 21
+},
+"manca": []
+},
+{
+"file": "Asolo Montello o Montello Asolo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0460",
+"regs": {
+"5": 18
+},
+"manca": []
+},
+{
+"file": "Asolo Prosecco o Asolo",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0514",
+"regs": {
+"5": 41
+},
+"manca": []
+},
+{
+"file": "Assisi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0837",
+"regs": {
+"10": 3
+},
+"manca": []
+},
+{
+"file": "Asti",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1396",
+"regs": {
+"1": 51
+},
+"manca": []
+},
+{
+"file": "Atina",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0692",
+"regs": {
+"12": 12
+},
+"manca": []
+},
+{
+"file": "Aversa",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0238",
+"regs": {
+"15": 22
+},
+"manca": []
+},
+{
+"file": "Bagnoli Friularo o Friularo di Bagnoli",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0467",
+"regs": {
+"5": 14
+},
+"manca": []
+},
+{
+"file": "Bagnoli di Sopra o Bagnoli",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0466",
+"regs": {
+"5": 14
+},
+"manca": []
+},
+{
+"file": "Barbaresco",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1399",
+"regs": {
+"1": 4
+},
+"manca": []
+},
+{
+"file": "Barbera d'Alba",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1068",
+"regs": {
+"1": 53
+},
+"manca": []
+},
+{
+"file": "Barbera d'Asti",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1398",
+"regs": {
+"1": 165
+},
+"manca": []
+},
+{
+"file": "Barbera del Monferrato",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1071",
+"regs": {
+"1": 212
+},
+"manca": []
+},
+{
+"file": "Barbera del Monferrato Superiore",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1397",
+"regs": {
+"1": 212
+},
+"manca": []
+},
+{
+"file": "Barco Reale di Carmignano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1325",
+"regs": {
+"9": 2
+},
+"manca": []
+},
+{
+"file": "Bardolino",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0436",
+"regs": {
+"5": 16
+},
+"manca": []
+},
+{
+"file": "Bardolino Superiore",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0437",
+"regs": {
+"5": 14
+},
+"manca": []
+},
+{
+"file": "Barletta",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0542",
+"regs": {
+"16": 5
+},
+"manca": []
+},
+{
+"file": "Barolo",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1389",
+"regs": {
+"1": 11
+},
+"manca": []
+},
+{
+"file": "Bianchello del Metauro",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0444",
+"regs": {
+"11": 13
+},
+"manca": []
+},
+{
+"file": "Bianco Capena",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0694",
+"regs": {
+"12": 4
+},
+"manca": []
+},
+{
+"file": "Bianco dell'Empolese",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1337",
+"regs": {
+"9": 6
+},
+"manca": []
+},
+{
+"file": "Bianco di Pitigliano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1339",
+"regs": {
+"9": 4
+},
+"manca": []
+},
+{
+"file": "Biferno",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0674",
+"regs": {
+"14": 42
+},
+"manca": []
+},
+{
+"file": "Bivongi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0605",
+"regs": {
+"18": 10
+},
+"manca": []
+},
+{
+"file": "Boca",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1074",
+"regs": {
+"1": 5
+},
+"manca": []
+},
+{
+"file": "Bolgheri",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1348",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "Bolgheri Sassicaia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1671",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "Bonarda dell'Oltrepò Pavese",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0973",
+"regs": {
+"3": 41
+},
+"manca": []
+},
+{
+"file": "Bosco Eliceo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0287",
+"regs": {
+"8": 8
+},
+"manca": []
+},
+{
+"file": "Botticino",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1104",
+"regs": {
+"3": 3
+},
+"manca": []
+},
+{
+"file": "Brachetto d'Acqui o Acqui",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1382",
+"regs": {
+"1": 26
+},
+"manca": []
+},
+{
+"file": "Bramaterra",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1075",
+"regs": {
+"1": 7
+},
+"manca": []
+},
+{
+"file": "Breganze",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0439",
+"regs": {
+"5": 12
+},
+"manca": []
+},
+{
+"file": "Brindisi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0543",
+"regs": {
+"16": 2
+},
+"manca": []
+},
+{
+"file": "Brunello di Montalcino",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1199",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "Buttafuoco dell'Oltrepò Pavese o Buttafuoco",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0978",
+"regs": {
+"3": 7
+},
+"manca": []
+},
+{
+"file": "Cacc'e mmitte di Lucera",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0544",
+"regs": {
+"16": 4
+},
+"manca": []
+},
+{
+"file": "Cagliari",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1313",
+"regs": {
+"20": 182
+},
+"manca": []
+},
+{
+"file": "Calosso",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1118",
+"regs": {
+"1": 3
+},
+"manca": []
+},
+{
+"file": "Campi Flegrei",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0239",
+"regs": {
+"15": 6
+},
+"manca": []
+},
+{
+"file": "Campidano di Terralba o Terralba",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1167",
+"regs": {
+"20": 23
+},
+"manca": []
+},
+{
+"file": "Canavese",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1083",
+"regs": {
+"1": 104
+},
+"manca": []
+},
+{
+"file": "Candia dei Colli Apuani",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1377",
+"regs": {
+"9": 3
+},
+"manca": []
+},
+{
+"file": "Canelli",
+"tipo": "DOCG",
+"ds": null,
+"regs": {},
+"manca": []
+},
+{
+"file": "Cannellino di Frascati",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0678",
+"regs": {
+"12": 5
+},
+"manca": [
+"Città Del Vaticano"
+]
+},
+{
+"file": "Cannonau di Sardegna",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1099",
+"regs": {
+"20": 75
+},
+"manca": []
+},
+{
+"file": "Capalbio",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1379",
+"regs": {
+"9": 4
+},
+"manca": []
+},
+{
+"file": "Capri",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0240",
+"regs": {
+"15": 2
+},
+"manca": []
+},
+{
+"file": "Capriano del Colle",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1124",
+"regs": {
+"3": 2
+},
+"manca": []
+},
+{
+"file": "Carema",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1084",
+"regs": {
+"1": 1
+},
+"manca": []
+},
+{
+"file": "Carignano del Sulcis",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1172",
+"regs": {
+"20": 17
+},
+"manca": []
+},
+{
+"file": "Carmignano",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1220",
+"regs": {
+"9": 2
+},
+"manca": []
+},
+{
+"file": "Carso o Carso-Kras",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0910",
+"regs": {
+"6": 7
+},
+"manca": [
+"Doberdò Del Lago",
+"Duino-Aurisina",
+"Monrupino",
+"Savogna D'Isonzo",
+"Sgonico"
+]
+},
+{
+"file": "Casauria",
+"tipo": "DOCG",
+"ds": null,
+"regs": {},
+"manca": []
+},
+{
+"file": "Casavecchia di Pomtelatone",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0241",
+"regs": {
+"15": 8
+},
+"manca": []
+},
+{
+"file": "Casteggio",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0974",
+"regs": {
+"3": 7
+},
+"manca": []
+},
+{
+"file": "Castel San Lorenzo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0242",
+"regs": {
+"15": 8
+},
+"manca": []
+},
+{
+"file": "Castel del Monte",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0545",
+"regs": {
+"16": 11
+},
+"manca": []
+},
+{
+"file": "Castel del Monte Bombino Nero",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0537",
+"regs": {
+"16": 10
+},
+"manca": []
+},
+{
+"file": "Castel del Monte Nero di Troia Riserva",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0538",
+"regs": {
+"16": 10
+},
+"manca": []
+},
+{
+"file": "Castel del Monte Rosso Riserva",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0539",
+"regs": {
+"16": 10
+},
+"manca": []
+},
+{
+"file": "Casteller",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0748",
+"regs": {
+"4": 42
+},
+"manca": [
+"Faedo"
+]
+},
+{
+"file": "Castelli Romani",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0695",
+"regs": {
+"12": 26
+},
+"manca": [
+"Città Del Vaticano"
+]
+},
+{
+"file": "Castelli di Jesi Verdicchio Riserva",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0483",
+"regs": {
+"11": 24
+},
+"manca": []
+},
+{
+"file": "Cellatica",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1108",
+"regs": {
+"3": 4
+},
+"manca": []
+},
+{
+"file": "Cerasuolo d'Abruzzo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0743",
+"regs": {
+"13": 173
+},
+"manca": [
+"Popoli"
+]
+},
+{
+"file": "Cerasuolo di Vittoria",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0773",
+"regs": {
+"19": 14
+},
+"manca": []
+},
+{
+"file": "Cerveteri",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0696",
+"regs": {
+"12": 8
+},
+"manca": [
+"Città Del Vaticano"
+]
+},
+{
+"file": "Cesanese del Piglio o Piglio",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0680",
+"regs": {
+"12": 5
+},
+"manca": []
+},
+{
+"file": "Cesanese di Affile o Affile",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0698",
+"regs": {
+"12": 3
+},
+"manca": []
+},
+{
+"file": "Cesanese di Olevano Romano o Olevano Romano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0699",
+"regs": {
+"12": 2
+},
+"manca": []
+},
+{
+"file": "Chianti",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1228",
+"regs": {
+"9": 91
+},
+"manca": []
+},
+{
+"file": "Chianti Classico",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1235",
+"regs": {
+"9": 8
+},
+"manca": []
+},
+{
+"file": "Cilento",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0243",
+"regs": {
+"15": 58
+},
+"manca": []
+},
+{
+"file": "Cinque Terre e Cinque Terre Sciacchetrà",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0352",
+"regs": {
+"7": 4
+},
+"manca": []
+},
+{
+"file": "Circeo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0700",
+"regs": {
+"12": 4
+},
+"manca": []
+},
+{
+"file": "Cirò Classico",
+"tipo": "DOCG",
+"ds": null,
+"regs": {},
+"manca": []
+},
+{
+"file": "Cirò",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0610",
+"regs": {
+"18": 4
+},
+"manca": []
+},
+{
+"file": "Cisterna d'Asti",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1092",
+"regs": {
+"1": 13
+},
+"manca": []
+},
+{
+"file": "Colli Albani",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0701",
+"regs": {
+"12": 6
+},
+"manca": []
+},
+{
+"file": "Colli Altotiberini",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0838",
+"regs": {
+"10": 8
+},
+"manca": []
+},
+{
+"file": "Colli Berici",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0450",
+"regs": {
+"5": 26
+},
+"manca": []
+},
+{
+"file": "Colli Bolognesi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0289",
+"regs": {
+"8": 11
+},
+"manca": []
+},
+{
+"file": "Colli Bolognesi Pignoletto",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0284",
+"regs": {
+"8": 6
+},
+"manca": []
+},
+{
+"file": "Colli Etruschi Viterbese o Tuscia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0703",
+"regs": {
+"12": 37
+},
+"manca": []
+},
+{
+"file": "Colli Euganei",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0454",
+"regs": {
+"5": 17
+},
+"manca": []
+},
+{
+"file": "Colli Euganei Fior d'Arancio o Fior d'Arancio Colli Euganei",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0455",
+"regs": {
+"5": 17
+},
+"manca": []
+},
+{
+"file": "Colli Lanuvini",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0704",
+"regs": {
+"12": 2
+},
+"manca": []
+},
+{
+"file": "Colli Maceratesi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0443",
+"regs": {
+"11": 56
+},
+"manca": []
+},
+{
+"file": "Colli Martani",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0842",
+"regs": {
+"10": 13
+},
+"manca": []
+},
+{
+"file": "Colli Orientali del Friuli Picolit",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0938",
+"regs": {
+"6": 19
+},
+"manca": []
+},
+{
+"file": "Colli Perugini",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0843",
+"regs": {
+"10": 7
+},
+"manca": []
+},
+{
+"file": "Colli Pesaresi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0458",
+"regs": {
+"11": 29
+},
+"manca": [
+"Monteciccardo"
+]
+},
+{
+"file": "Colli Piacentini",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0312",
+"regs": {
+"8": 6
+},
+"manca": []
+},
+{
+"file": "Colli Romagna Centrale",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0318",
+"regs": {
+"8": 22
+},
+"manca": []
+},
+{
+"file": "Colli Tortonesi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1097",
+"regs": {
+"1": 46
+},
+"manca": []
+},
+{
+"file": "Colli d'Imola",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0290",
+"regs": {
+"8": 6
+},
+"manca": []
+},
+{
+"file": "Colli del Trasimeno o Trasimeno",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0839",
+"regs": {
+"10": 10
+},
+"manca": []
+},
+{
+"file": "Colli dell'Etruria Centrale",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1384",
+"regs": {
+"9": 94
+},
+"manca": []
+},
+{
+"file": "Colli della Sabina",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0702",
+"regs": {
+"12": 25
+},
+"manca": []
+},
+{
+"file": "Colli di Conegliano",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0453",
+"regs": {
+"5": 20
+},
+"manca": []
+},
+{
+"file": "Colli di Faenza",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0291",
+"regs": {
+"8": 7
+},
+"manca": []
+},
+{
+"file": "Colli di Luni",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0353",
+"regs": {
+"7": 14,
+"9": 3
+},
+"manca": []
+},
+{
+"file": "Colli di Parma",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0292",
+"regs": {
+"8": 15
+},
+"manca": []
+},
+{
+"file": "Colli di Scandiano e di Canossa",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0305",
+"regs": {
+"8": 15
+},
+"manca": []
+},
+{
+"file": "Collina Torinese",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1098",
+"regs": {
+"1": 28
+},
+"manca": []
+},
+{
+"file": "Colline Joniche Tarantine",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0546",
+"regs": {
+"16": 10
+},
+"manca": []
+},
+{
+"file": "Colline Lucchesi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1387",
+"regs": {
+"9": 3
+},
+"manca": []
+},
+{
+"file": "Colline Novaresi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1100",
+"regs": {
+"1": 25
+},
+"manca": []
+},
+{
+"file": "Colline Saluzzesi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1106",
+"regs": {
+"1": 13
+},
+"manca": []
+},
+{
+"file": "Colline Teramane Montepulciano d'Abruzzo",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0876",
+"regs": {
+"13": 31
+},
+"manca": []
+},
+{
+"file": "Colline di Levanto",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0354",
+"regs": {
+"7": 4
+},
+"manca": []
+},
+{
+"file": "Collio Goriziano o Collio",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0908",
+"regs": {
+"6": 7
+},
+"manca": [
+"San Floriano Del Collio"
+]
+},
+{
+"file": "Conegliano Valdobbiadene - Prosecco",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0515",
+"regs": {
+"5": 15
+},
+"manca": []
+},
+{
+"file": "Contea di Sclafani o Valledolmo-Contea di Sclafani",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0775",
+"regs": {
+"19": 14
+},
+"manca": []
+},
+{
+"file": "Contessa Entellina",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0776",
+"regs": {
+"19": 1
+},
+"manca": []
+},
+{
+"file": "Controguerra",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0879",
+"regs": {
+"13": 5
+},
+"manca": []
+},
+{
+"file": "Copertino",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0547",
+"regs": {
+"16": 6
+},
+"manca": []
+},
+{
+"file": "Cori",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0706",
+"regs": {
+"12": 2
+},
+"manca": []
+},
+{
+"file": "Cortese dell'Alto Monferrato",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1111",
+"regs": {
+"1": 86
+},
+"manca": []
+},
+{
+"file": "Corti Benedettine del Padovano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0456",
+"regs": {
+"5": 31
+},
+"manca": []
+},
+{
+"file": "Cortona",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1518",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "Costa d'Amalfi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0278",
+"regs": {
+"15": 13
+},
+"manca": []
+},
+{
+"file": "Coste della Sesia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1138",
+"regs": {
+"1": 16
+},
+"manca": []
+},
+{
+"file": "Curtefranca",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1042",
+"regs": {
+"3": 18
+},
+"manca": []
+},
+{
+"file": "Custoza",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0468",
+"regs": {
+"5": 9
+},
+"manca": []
+},
+{
+"file": "Cònero",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0449",
+"regs": {
+"11": 6
+},
+"manca": []
+},
+{
+"file": "DOC Rubino di Cantavenna",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1234",
+"regs": {
+"1": 2
+},
+"manca": []
+},
+{
+"file": "Delia Nivolelli",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0777",
+"regs": {
+"19": 4
+},
+"manca": []
+},
+{
+"file": "Dogliani",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1330",
+"regs": {
+"1": 21
+},
+"manca": []
+},
+{
+"file": "Dolcetto d'Acqui",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1139",
+"regs": {
+"1": 23
+},
+"manca": []
+},
+{
+"file": "Dolcetto d'Alba",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1142",
+"regs": {
+"1": 36
+},
+"manca": []
+},
+{
+"file": "Dolcetto d'Asti",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1174",
+"regs": {
+"1": 24
+},
+"manca": []
+},
+{
+"file": "Dolcetto di Diano d'Alba o Diano d'Alba",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1324",
+"regs": {
+"1": 1
+},
+"manca": []
+},
+{
+"file": "Dolcetto di Ovada",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1176",
+"regs": {
+"1": 22
+},
+"manca": []
+},
+{
+"file": "Dolcetto di Ovada Superiore",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1319",
+"regs": {
+"1": 22
+},
+"manca": []
+},
+{
+"file": "Elba",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1519",
+"regs": {
+"9": 7
+},
+"manca": []
+},
+{
+"file": "Elba Aleatico Passito o Aleatico Passito dell'Elba",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1237",
+"regs": {
+"9": 7
+},
+"manca": []
+},
+{
+"file": "Eloro",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0778",
+"regs": {
+"19": 5
+},
+"manca": []
+},
+{
+"file": "Emilia-Romagna",
+"tipo": "DOC",
+"ds": null,
+"regs": {},
+"manca": []
+},
+{
+"file": "Erbaluce di Caluso o Caluso",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1315",
+"regs": {
+"1": 36
+},
+"manca": []
+},
+{
+"file": "Erice",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0779",
+"regs": {
+"19": 7
+},
+"manca": []
+},
+{
+"file": "Esino",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0434",
+"regs": {
+"11": 53
+},
+"manca": []
+},
+{
+"file": "Est! Est!! Est!!! di Montefiascone",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0705",
+"regs": {
+"12": 7
+},
+"manca": []
+},
+{
+"file": "Etna",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0780",
+"regs": {
+"19": 20
+},
+"manca": []
+},
+{
+"file": "Falanghina del Sannio",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0248",
+"regs": {
+"15": 78
+},
+"manca": []
+},
+{
+"file": "Falerio",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0433",
+"regs": {
+"11": 73
+},
+"manca": []
+},
+{
+"file": "Falerno del Massico",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0249",
+"regs": {
+"15": 5
+},
+"manca": []
+},
+{
+"file": "Fara",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1178",
+"regs": {
+"1": 2
+},
+"manca": []
+},
+{
+"file": "Faro",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0781",
+"regs": {
+"19": 1
+},
+"manca": []
+},
+{
+"file": "Fiano di Avellino",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0232",
+"regs": {
+"15": 26
+},
+"manca": []
+},
+{
+"file": "Franciacorta",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1034",
+"regs": {
+"3": 19
+},
+"manca": []
+},
+{
+"file": "Frascati",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0750",
+"regs": {
+"12": 5
+},
+"manca": [
+"Città Del Vaticano"
+]
+},
+{
+"file": "Frascati Superiore",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0682",
+"regs": {
+"12": 5
+},
+"manca": [
+"Città Del Vaticano"
+]
+},
+{
+"file": "Freisa d'Asti",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1180",
+"regs": {
+"1": 2
+},
+"manca": []
+},
+{
+"file": "Freisa di Chieri",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1181",
+"regs": {
+"1": 13
+},
+"manca": []
+},
+{
+"file": "Friuli Annia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0905",
+"regs": {
+"6": 8
+},
+"manca": []
+},
+{
+"file": "Friuli Aquileia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0950",
+"regs": {
+"6": 15
+},
+"manca": []
+},
+{
+"file": "Friuli Colli Orientali",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0953",
+"regs": {
+"6": 19
+},
+"manca": []
+},
+{
+"file": "Friuli Grave",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0954",
+"regs": {
+"6": 93
+},
+"manca": []
+},
+{
+"file": "Friuli Isonzo o Isonzo del Friuli",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0959",
+"regs": {
+"6": 20
+},
+"manca": [
+"Savogna D'Isonzo"
+]
+},
+{
+"file": "Friuli Latisana",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0976",
+"regs": {
+"6": 11
+},
+"manca": []
+},
+{
+"file": "Friuli o Friuli Venezia Giulia - Furlanija» o «Furlanija Julijska krajina",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-02176",
+"regs": {
+"6": 150
+},
+"manca": [
+"Doberdò Del Lago",
+"Duino-Aurisina",
+"Monrupino",
+"San Floriano Del Collio",
+"Savogna D'Isonzo",
+"Sgonico"
+]
+},
+{
+"file": "Gabiano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1183",
+"regs": {
+"1": 2
+},
+"manca": []
+},
+{
+"file": "Galatina",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0548",
+"regs": {
+"16": 7
+},
+"manca": []
+},
+{
+"file": "Galluccio",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0250",
+"regs": {
+"15": 5
+},
+"manca": []
+},
+{
+"file": "Gambellara",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0469",
+"regs": {
+"5": 4
+},
+"manca": []
+},
+{
+"file": "Garda",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1320",
+"regs": {
+"5": 44,
+"3": 30,
+"1": 1
+},
+"manca": [
+"Puegnago Sul Garda"
+]
+},
+{
+"file": "Garda Colli Mantovani",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1070",
+"regs": {
+"3": 6
+},
+"manca": []
+},
+{
+"file": "Gattinara",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1311",
+"regs": {
+"1": 1
+},
+"manca": []
+},
+{
+"file": "Gavi o Cortese di Gavi",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1310",
+"regs": {
+"1": 11
+},
+"manca": []
+},
+{
+"file": "Genazzano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0751",
+"regs": {
+"12": 5
+},
+"manca": []
+},
+{
+"file": "Ghemme",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1263",
+"regs": {
+"1": 2
+},
+"manca": []
+},
+{
+"file": "Gioia del Colle",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0549",
+"regs": {
+"16": 15
+},
+"manca": []
+},
+{
+"file": "Girò di Cagliari",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1122",
+"regs": {
+"20": 181
+},
+"manca": []
+},
+{
+"file": "Golfo del Tigullio-Portofino o  Portofino",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0355",
+"regs": {
+"7": 36
+},
+"manca": []
+},
+{
+"file": "Grance Senesi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1400",
+"regs": {
+"9": 5
+},
+"manca": []
+},
+{
+"file": "Gravina",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0550",
+"regs": {
+"16": 4
+},
+"manca": []
+},
+{
+"file": "Greco di Bianco",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0617",
+"regs": {
+"18": 1
+},
+"manca": []
+},
+{
+"file": "Greco di Tufo",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0236",
+"regs": {
+"15": 8
+},
+"manca": []
+},
+{
+"file": "Grignolino d'Asti",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1186",
+"regs": {
+"1": 34
+},
+"manca": []
+},
+{
+"file": "Grignolino del Monferrato Casalese",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1187",
+"regs": {
+"1": 34
+},
+"manca": []
+},
+{
+"file": "Grottino di Roccanova",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0528",
+"regs": {
+"17": 3
+},
+"manca": []
+},
+{
+"file": "Gutturnio",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0327",
+"regs": {
+"8": 17
+},
+"manca": []
+},
+{
+"file": "I Terreni di Sanseverino",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0432",
+"regs": {
+"11": 1
+},
+"manca": []
+},
+{
+"file": "Irpinia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0279",
+"regs": {
+"15": 118
+},
+"manca": []
+},
+{
+"file": "Ischia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0251",
+"regs": {
+"15": 6
+},
+"manca": []
+},
+{
+"file": "Lacrima di Morro o Lacrima di Morro d'Alba",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0431",
+"regs": {
+"11": 6
+},
+"manca": []
+},
+{
+"file": "Lago di Caldaro",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0294",
+"regs": {
+"4": 17
+},
+"manca": [
+"Faedo",
+"Montagna#Montan"
+]
+},
+{
+"file": "Lago di Corbara",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0844",
+"regs": {
+"10": 2
+},
+"manca": []
+},
+{
+"file": "Lambrusco Grasparossa di Castelvetro",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0337",
+"regs": {
+"8": 14
+},
+"manca": []
+},
+{
+"file": "Lambrusco Mantovano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1073",
+"regs": {
+"3": 23
+},
+"manca": []
+},
+{
+"file": "Lambrusco Salamino di Santa Croce",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0342",
+"regs": {
+"8": 13
+},
+"manca": []
+},
+{
+"file": "Lambrusco di Sorbara",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0332",
+"regs": {
+"8": 11
+},
+"manca": []
+},
+{
+"file": "Lamezia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0618",
+"regs": {
+"18": 9
+},
+"manca": []
+},
+{
+"file": "Langhe",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1189",
+"regs": {
+"1": 93
+},
+"manca": []
+},
+{
+"file": "Lessini Durello o Durello Lessini",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0447",
+"regs": {
+"5": 26
+},
+"manca": [
+"Gambugliano"
+]
+},
+{
+"file": "Lessona",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1191",
+"regs": {
+"1": 1
+},
+"manca": []
+},
+{
+"file": "Leverano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0563",
+"regs": {
+"16": 1
+},
+"manca": []
+},
+{
+"file": "Lison",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0457",
+"regs": {
+"5": 13,
+"6": 6
+},
+"manca": []
+},
+{
+"file": "Lison-Pramaggiore",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0459",
+"regs": {
+"5": 13,
+"6": 6
+},
+"manca": []
+},
+{
+"file": "Lizzano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0551",
+"regs": {
+"16": 3
+},
+"manca": []
+},
+{
+"file": "Loazzolo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1192",
+"regs": {
+"1": 1
+},
+"manca": []
+},
+{
+"file": "Locorotondo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0552",
+"regs": {
+"16": 3
+},
+"manca": []
+},
+{
+"file": "Lugana",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1322",
+"regs": {
+"3": 4,
+"5": 1
+},
+"manca": []
+},
+{
+"file": "Malvasia delle Lipari",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0782",
+"regs": {
+"19": 4
+},
+"manca": []
+},
+{
+"file": "Malvasia di Bosa",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0907",
+"regs": {
+"20": 7
+},
+"manca": []
+},
+{
+"file": "Malvasia di Casorzo d'Asti o Malvasia di Casorzo o Casorzo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1194",
+"regs": {
+"1": 7
+},
+"manca": []
+},
+{
+"file": "Malvasia di Castelnuovo Don Bosco",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1201",
+"regs": {
+"1": 6
+},
+"manca": []
+},
+{
+"file": "Mamertino di Milazzo o Mamertino",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0783",
+"regs": {
+"19": 30
+},
+"manca": [
+"Tripi"
+]
+},
+{
+"file": "Mandrolisai",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1171",
+"regs": {
+"20": 7
+},
+"manca": []
+},
+{
+"file": "Maremma toscana",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1413",
+"regs": {
+"9": 28
+},
+"manca": []
+},
+{
+"file": "Marino",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0753",
+"regs": {
+"12": 4
+},
+"manca": [
+"Città Del Vaticano"
+]
+},
+{
+"file": "Marsala",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0785",
+"regs": {
+"19": 21
+},
+"manca": []
+},
+{
+"file": "Martina o Martina Franca",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0553",
+"regs": {
+"16": 6
+},
+"manca": []
+},
+{
+"file": "Matera",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0533",
+"regs": {
+"17": 31
+},
+"manca": []
+},
+{
+"file": "Matino",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0554",
+"regs": {
+"16": 8
+},
+"manca": []
+},
+{
+"file": "Melissa",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0619",
+"regs": {
+"18": 14
+},
+"manca": []
+},
+{
+"file": "Menfi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0786",
+"regs": {
+"19": 4
+},
+"manca": []
+},
+{
+"file": "Merlara",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0440",
+"regs": {
+"5": 9
+},
+"manca": []
+},
+{
+"file": "Modena o di Modena",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0347",
+"regs": {
+"8": 33
+},
+"manca": []
+},
+{
+"file": "Molise o del Molise",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0575",
+"regs": {
+"14": 132
+},
+"manca": []
+},
+{
+"file": "Monferrato",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1210",
+"regs": {
+"1": 225
+},
+"manca": []
+},
+{
+"file": "Monica di Sardegna",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1158",
+"regs": {
+"20": 377
+},
+"manca": []
+},
+{
+"file": "Monreale",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0787",
+"regs": {
+"19": 8
+},
+"manca": []
+},
+{
+"file": "Montecarlo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1421",
+"regs": {
+"9": 4
+},
+"manca": []
+},
+{
+"file": "Montecompatri - Colonna o Montecompatri o Colonna",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0757",
+"regs": {
+"12": 3
+},
+"manca": []
+},
+{
+"file": "Montecucco",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1433",
+"regs": {
+"9": 7
+},
+"manca": []
+},
+{
+"file": "Montecucco Sangiovese",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1246",
+"regs": {
+"9": 7
+},
+"manca": []
+},
+{
+"file": "Montefalco",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0845",
+"regs": {
+"10": 5
+},
+"manca": []
+},
+{
+"file": "Montefalco Sagrantino",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0833",
+"regs": {
+"10": 5
+},
+"manca": []
+},
+{
+"file": "Montello Rosso o Montello",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0461",
+"regs": {
+"5": 18
+},
+"manca": []
+},
+{
+"file": "Montepulciano d'Abruzzo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0723",
+"regs": {
+"13": 173
+},
+"manca": [
+"Popoli"
+]
+},
+{
+"file": "Monteregio di Massa Marittima",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1435",
+"regs": {
+"9": 7
+},
+"manca": []
+},
+{
+"file": "Montescudaio",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1437",
+"regs": {
+"9": 7
+},
+"manca": []
+},
+{
+"file": "Monti Lessini",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0462",
+"regs": {
+"5": 26
+},
+"manca": [
+"Gambugliano"
+]
+},
+{
+"file": "Morellino di Scansano",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1260",
+"regs": {
+"9": 7
+},
+"manca": []
+},
+{
+"file": "Moscadello di Montalcino",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1440",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "Moscato di Sardegna",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1147",
+"regs": {
+"20": 377
+},
+"manca": []
+},
+{
+"file": "Moscato di Sorso-Sennori o Moscato di Sorso o Moscato di Sennori",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0909",
+"regs": {
+"20": 2
+},
+"manca": []
+},
+{
+"file": "Moscato di Trani",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0555",
+"regs": {
+"16": 11
+},
+"manca": []
+},
+{
+"file": "Nardò",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0556",
+"regs": {
+"16": 2
+},
+"manca": []
+},
+{
+"file": "Nasco di Cagliari",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1133",
+"regs": {
+"20": 181
+},
+"manca": []
+},
+{
+"file": "Nebbiolo d'Alba",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1213",
+"regs": {
+"1": 32
+},
+"manca": []
+},
+{
+"file": "Negroamaro di Terra d'Otranto",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0557",
+"regs": {
+"16": 145
+},
+"manca": []
+},
+{
+"file": "Nettuno",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0758",
+"regs": {
+"12": 2
+},
+"manca": []
+},
+{
+"file": "Nizza ",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-01896",
+"regs": {
+"1": 18
+},
+"manca": []
+},
+{
+"file": "Noto",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0790",
+"regs": {
+"19": 4
+},
+"manca": []
+},
+{
+"file": "Nuragus di Cagliari",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1164",
+"regs": {
+"20": 190
+},
+"manca": []
+},
+{
+"file": "Offida",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0477",
+"regs": {
+"11": 25
+},
+"manca": []
+},
+{
+"file": "Oltrepò Pavese",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0971",
+"regs": {
+"3": 41
+},
+"manca": []
+},
+{
+"file": "Oltrepò Pavese Pinot grigio",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1010",
+"regs": {
+"3": 41
+},
+"manca": []
+},
+{
+"file": "Oltrepò Pavese metodo classico",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0958",
+"regs": {
+"3": 41
+},
+"manca": []
+},
+{
+"file": "Orcia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1442",
+"regs": {
+"9": 12
+},
+"manca": []
+},
+{
+"file": "Orta Nova",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0558",
+"regs": {
+"16": 7
+},
+"manca": []
+},
+{
+"file": "Ortona",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1184",
+"regs": {
+"13": 1
+},
+"manca": []
+},
+{
+"file": "Ortrugo dei Colli Piacentini o Ortrugo-Colli Piacentini",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0350",
+"regs": {
+"8": 22
+},
+"manca": []
+},
+{
+"file": "Orvieto",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0846",
+"regs": {
+"10": 13,
+"12": 5
+},
+"manca": []
+},
+{
+"file": "Ostuni",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0561",
+"regs": {
+"16": 7
+},
+"manca": []
+},
+{
+"file": "Pantelleria",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0792",
+"regs": {
+"19": 1
+},
+"manca": []
+},
+{
+"file": "Parrina",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1451",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "Penisola Sorrentina",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0280",
+"regs": {
+"15": 13
+},
+"manca": []
+},
+{
+"file": "Pentro di Isernia o Pentro",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0684",
+"regs": {
+"14": 17
+},
+"manca": []
+},
+{
+"file": "Pergola",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0429",
+"regs": {
+"11": 5
+},
+"manca": []
+},
+{
+"file": "Piave",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0464",
+"regs": {
+"5": 62
+},
+"manca": []
+},
+{
+"file": "Piave Malanotte Malanotte del Piave disciplinare",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0463",
+"regs": {
+"5": 62
+},
+"manca": []
+},
+{
+"file": "Piemonte",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1224",
+"regs": {
+"1": 395,
+"4": 1
+},
+"manca": [
+"Casorzo",
+"Grana",
+"Montemagno",
+"Moransengo"
+]
+},
+{
+"file": "Pinerolese",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1232",
+"regs": {
+"1": 34
+},
+"manca": []
+},
+{
+"file": "Pinot nero dell'Oltrepò Pavese",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1001",
+"regs": {
+"3": 41
+},
+"manca": []
+},
+{
+"file": "Pomino",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1453",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "Pornassio o Ormeasco di Pornassio",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0356",
+"regs": {
+"7": 13
+},
+"manca": []
+},
+{
+"file": "Primitivo di Manduria",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0565",
+"regs": {
+"16": 19
+},
+"manca": []
+},
+{
+"file": "Primitivo di Manduria Dolce Naturale",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0535",
+"regs": {
+"16": 19
+},
+"manca": []
+},
+{
+"file": "Prosecco",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0516",
+"regs": {
+"5": 269,
+"6": 125
+},
+"manca": [
+"Alano Di Piave",
+"Carceri",
+"Doberdò Del Lago",
+"Duino-Aurisina",
+"Gambugliano",
+"Monrupino"
+]
+},
+{
+"file": "Ramandolo",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0939",
+"regs": {
+"6": 2
+},
+"manca": []
+},
+{
+"file": "Recioto della Valpolicella",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0441",
+"regs": {
+"5": 19
+},
+"manca": []
+},
+{
+"file": "Recioto di Gambellara",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0470",
+"regs": {
+"5": 4
+},
+"manca": []
+},
+{
+"file": "Recioto di Soave",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0465",
+"regs": {
+"5": 12
+},
+"manca": []
+},
+{
+"file": "Reggiano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0351",
+"regs": {
+"8": 35
+},
+"manca": []
+},
+{
+"file": "Reno",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0506",
+"regs": {
+"8": 32
+},
+"manca": []
+},
+{
+"file": "Riesi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0793",
+"regs": {
+"19": 3
+},
+"manca": []
+},
+{
+"file": "Rimini",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0297",
+"regs": {
+"8": 24
+},
+"manca": []
+},
+{
+"file": "Riviera Ligure di Ponente",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0357",
+"regs": {
+"7": 113
+},
+"manca": []
+},
+{
+"file": "Riviera del Brenta",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0471",
+"regs": {
+"5": 40
+},
+"manca": []
+},
+{
+"file": "Riviera del Garda Classico",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1137",
+"regs": {
+"3": 29
+},
+"manca": [
+"Puegnago Sul Garda"
+]
+},
+{
+"file": "Roero",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1261",
+"regs": {
+"1": 19
+},
+"manca": []
+},
+{
+"file": "Roma",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0759",
+"regs": {
+"12": 64
+},
+"manca": [
+"Città Del Vaticano"
+]
+},
+{
+"file": "Romagna",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0507",
+"regs": {
+"8": 68
+},
+"manca": []
+},
+{
+"file": "Romagna Albana",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0285",
+"regs": {
+"8": 20
+},
+"manca": []
+},
+{
+"file": "Rosazzo",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0367",
+"regs": {
+"6": 3
+},
+"manca": []
+},
+{
+"file": "Rossese di Dolceacqua o Dolceacqua",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0358",
+"regs": {
+"7": 14
+},
+"manca": []
+},
+{
+"file": "Rosso Cònero",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0428",
+"regs": {
+"11": 7
+},
+"manca": []
+},
+{
+"file": "Rosso Orvietano o Orvietano Rosso",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0847",
+"regs": {
+"10": 14
+},
+"manca": []
+},
+{
+"file": "Rosso Piceno o Piceno",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0427",
+"regs": {
+"11": 137
+},
+"manca": []
+},
+{
+"file": "Rosso di Cerignola",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0566",
+"regs": {
+"16": 4
+},
+"manca": []
+},
+{
+"file": "Rosso di Montalcino",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1456",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "Rosso di Montepulciano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1458",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "Ruchè di Castagnole MonferratoDOCG disciplinare di produzione",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1258",
+"regs": {
+"1": 7
+},
+"manca": []
+},
+{
+"file": "S. Anna di Isola Capo Rizzuto",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0629",
+"regs": {
+"18": 3
+},
+"manca": []
+},
+{
+"file": "Salaparuta",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0795",
+"regs": {
+"19": 1
+},
+"manca": []
+},
+{
+"file": "Salice Salentino",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0567",
+"regs": {
+"16": 7
+},
+"manca": []
+},
+{
+"file": "Sambuca di Sicilia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0797",
+"regs": {
+"19": 1
+},
+"manca": []
+},
+{
+"file": "San Colombano al Lambro o San Colombano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1054",
+"regs": {
+"3": 5
+},
+"manca": []
+},
+{
+"file": "San Gimignano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1464",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "San Ginesio",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0426",
+"regs": {
+"11": 9
+},
+"manca": []
+},
+{
+"file": "San Martino della Battaglia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1318",
+"regs": {
+"3": 4,
+"5": 1
+},
+"manca": []
+},
+{
+"file": "San Severo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0568",
+"regs": {
+"16": 9
+},
+"manca": []
+},
+{
+"file": "San Torpè",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1488",
+"regs": {
+"9": 16
+},
+"manca": []
+},
+{
+"file": "Sangue di Giuda dell'Oltrepò Pavese",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0979",
+"regs": {
+"3": 14
+},
+"manca": []
+},
+{
+"file": "Sannio",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0281",
+"regs": {
+"15": 78
+},
+"manca": []
+},
+{
+"file": "Sant'Antimo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1486",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "Santa Margherita di Belice",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0798",
+"regs": {
+"19": 2
+},
+"manca": []
+},
+{
+"file": "Sardegna Semidano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1046",
+"regs": {
+"20": 377
+},
+"manca": []
+},
+{
+"file": "Savuto",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0620",
+"regs": {
+"18": 20
+},
+"manca": []
+},
+{
+"file": "Scanzo o Moscato di Scanzo",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0949",
+"regs": {
+"3": 1
+},
+"manca": []
+},
+{
+"file": "Scavigna",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0621",
+"regs": {
+"18": 2
+},
+"manca": []
+},
+{
+"file": "Sciacca",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0800",
+"regs": {
+"19": 2
+},
+"manca": []
+},
+{
+"file": "Serrapetrona",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0451",
+"regs": {
+"11": 3
+},
+"manca": []
+},
+{
+"file": "Sforzato di Valtellina o Sfursat di Valtellina",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1035",
+"regs": {
+"3": 6
+},
+"manca": []
+},
+{
+"file": "Sicilia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0801",
+"regs": {
+"19": 389
+},
+"manca": [
+"Tripi"
+]
+},
+{
+"file": "Siracusa",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0802",
+"regs": {
+"19": 1
+},
+"manca": []
+},
+{
+"file": "Sizzano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1236",
+"regs": {
+"1": 1
+},
+"manca": []
+},
+{
+"file": "Soave",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0472",
+"regs": {
+"5": 13
+},
+"manca": []
+},
+{
+"file": "Soave Superiore",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0473",
+"regs": {
+"5": 12
+},
+"manca": []
+},
+{
+"file": "Sovana",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1490",
+"regs": {
+"9": 3
+},
+"manca": []
+},
+{
+"file": "Spoleto",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0848",
+"regs": {
+"10": 6
+},
+"manca": []
+},
+{
+"file": "Squinzano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0569",
+"regs": {
+"16": 9
+},
+"manca": []
+},
+{
+"file": "Strevi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1238",
+"regs": {
+"1": 1
+},
+"manca": []
+},
+{
+"file": "Suvereto",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1266",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "Tarquinia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0760",
+"regs": {
+"12": 30
+},
+"manca": [
+"Città Del Vaticano"
+]
+},
+{
+"file": "Taurasi",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0237",
+"regs": {
+"15": 17
+},
+"manca": []
+},
+{
+"file": "Tavoliere delle Puglie o Tavoliere",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0570",
+"regs": {
+"16": 21
+},
+"manca": []
+},
+{
+"file": "Teroldego Rotaliano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0749",
+"regs": {
+"4": 3
+},
+"manca": []
+},
+{
+"file": "Terra d'Otranto",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0572",
+"regs": {
+"16": 145
+},
+"manca": []
+},
+{
+"file": "Terracina o Moscato di Terracina",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0761",
+"regs": {
+"12": 3
+},
+"manca": []
+},
+{
+"file": "Terratico di Bibbona",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1491",
+"regs": {
+"9": 4
+},
+"manca": []
+},
+{
+"file": "Terre Alfieri",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1241",
+"regs": {
+"1": 11
+},
+"manca": []
+},
+{
+"file": "Terre Tollesi o Tullum",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0742",
+"regs": {
+"13": 1
+},
+"manca": []
+},
+{
+"file": "Terre del Colleoni o Colleoni",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1358",
+"regs": {
+"3": 71
+},
+"manca": []
+},
+{
+"file": "Terre dell'Alta Val d'Agri",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0530",
+"regs": {
+"17": 3
+},
+"manca": []
+},
+{
+"file": "Terre di Casole",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1493",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "Terre di Cosenza",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0627",
+"regs": {
+"18": 150
+},
+"manca": []
+},
+{
+"file": "Terre di Offida",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0479",
+"regs": {
+"11": 25
+},
+"manca": []
+},
+{
+"file": "Terre di Pisa",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1495",
+"regs": {
+"9": 15
+},
+"manca": []
+},
+{
+"file": "Tintilia del Molise",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0677",
+"regs": {
+"14": 76
+},
+"manca": []
+},
+{
+"file": "Todi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0849",
+"regs": {
+"10": 4
+},
+"manca": []
+},
+{
+"file": "Torgiano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0851",
+"regs": {
+"10": 1
+},
+"manca": []
+},
+{
+"file": "Torgiano Rosso Riserva",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0834",
+"regs": {
+"10": 1
+},
+"manca": []
+},
+{
+"file": "Trebbiano d'Abruzzo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0728",
+"regs": {
+"13": 173
+},
+"manca": [
+"Popoli"
+]
+},
+{
+"file": "Trentino",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0754",
+"regs": {
+"4": 69
+},
+"manca": [
+"Faedo"
+]
+},
+{
+"file": "Trento",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0752",
+"regs": {
+"4": 63
+},
+"manca": [
+"Faedo"
+]
+},
+{
+"file": "Val Polcèvera",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0359",
+"regs": {
+"7": 7
+},
+"manca": []
+},
+{
+"file": "Val d'Arbia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1496",
+"regs": {
+"9": 11
+},
+"manca": []
+},
+{
+"file": "Val d'Arno di Sopra o Valdarno di Sopra",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1497",
+"regs": {
+"9": 14
+},
+"manca": []
+},
+{
+"file": "Val di Cornia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1498",
+"regs": {
+"9": 6
+},
+"manca": []
+},
+{
+"file": "Val di Cornia Rosso o Rosso della Val di Cornia",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1262",
+"regs": {
+"9": 6
+},
+"manca": []
+},
+{
+"file": "Valcalepio",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1366",
+"regs": {
+"3": 51
+},
+"manca": []
+},
+{
+"file": "Valdadige Terradeiforti o Terradeiforti",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0475",
+"regs": {
+"4": 1,
+"5": 3
+},
+"manca": []
+},
+{
+"file": "Valdadige o Etschtaler",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0474",
+"regs": {
+"4": 66,
+"5": 3
+},
+"manca": [
+"Faedo",
+"Montagna#Montan"
+]
+},
+{
+"file": "Valdichiana toscana",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1510",
+"regs": {
+"9": 12
+},
+"manca": []
+},
+{
+"file": "Valdinievole",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1512",
+"regs": {
+"9": 12
+},
+"manca": []
+},
+{
+"file": "Valle d'Aosta o Vallee d'Aoste",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0296",
+"regs": {
+"2": 38
+},
+"manca": []
+},
+{
+"file": "Valli Ossolane",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1242",
+"regs": {
+"1": 17
+},
+"manca": []
+},
+{
+"file": "Valpolicella",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0442",
+"regs": {
+"5": 19
+},
+"manca": []
+},
+{
+"file": "Valpolicella Ripasso",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0446",
+"regs": {
+"5": 19
+},
+"manca": []
+},
+{
+"file": "Valsusa",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1243",
+"regs": {
+"1": 19
+},
+"manca": []
+},
+{
+"file": "Valtellina rosso o rosso di Valtellina",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1323",
+"regs": {
+"3": 17
+},
+"manca": []
+},
+{
+"file": "Valtellina superiore",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1036",
+"regs": {
+"3": 16
+},
+"manca": []
+},
+{
+"file": "Velletri",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0762",
+"regs": {
+"12": 3
+},
+"manca": []
+},
+{
+"file": "Venezia",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0517",
+"regs": {
+"5": 138
+},
+"manca": []
+},
+{
+"file": "Verdicchio dei Castelli di Jesi",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0482",
+"regs": {
+"11": 24
+},
+"manca": []
+},
+{
+"file": "Verdicchio di Matelica",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0481",
+"regs": {
+"11": 8
+},
+"manca": []
+},
+{
+"file": "Verdicchio di Matelica Riserva",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0480",
+"regs": {
+"11": 8
+},
+"manca": []
+},
+{
+"file": "Verduno Pelaverga o Verduno",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1244",
+"regs": {
+"1": 3
+},
+"manca": []
+},
+{
+"file": "Vermentino di Gallura",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0903",
+"regs": {
+"20": 23
+},
+"manca": []
+},
+{
+"file": "Vermentino di Sardegna",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1169",
+"regs": {
+"20": 377
+},
+"manca": []
+},
+{
+"file": "Vernaccia di Oristano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1170",
+"regs": {
+"20": 17
+},
+"manca": []
+},
+{
+"file": "Vernaccia di San Gimignano",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1292",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "Vernaccia di Serrapetrona",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A0445",
+"regs": {
+"11": 3
+},
+"manca": []
+},
+{
+"file": "Vesuvio",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0252",
+"regs": {
+"15": 15
+},
+"manca": []
+},
+{
+"file": "Vicenza",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0476",
+"regs": {
+"5": 81
+},
+"manca": [
+"Gambugliano"
+]
+},
+{
+"file": "Vignanello",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0763",
+"regs": {
+"12": 7
+},
+"manca": []
+},
+{
+"file": "Vigneti della Serenissima o Serenissima",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0478",
+"regs": {
+"5": 158,
+"4": 1,
+"6": 1
+},
+"manca": [
+"Alano Di Piave",
+"Gambugliano"
+]
+},
+{
+"file": "Villamagna",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0883",
+"regs": {
+"13": 3
+},
+"manca": []
+},
+{
+"file": "Vin Santo del Chianti",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1513",
+"regs": {
+"9": 91
+},
+"manca": []
+},
+{
+"file": "Vin Santo del Chianti Classico",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1514",
+"regs": {
+"9": 8
+},
+"manca": []
+},
+{
+"file": "Vin Santo di Carmignano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1669",
+"regs": {
+"9": 2
+},
+"manca": []
+},
+{
+"file": "Vin Santo di Montepulciano",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A1515",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "Vino Nobile di Montepulciano",
+"tipo": "DOCG",
+"ds": "it-eupdo-PDO-IT-A1308",
+"regs": {
+"9": 1
+},
+"manca": []
+},
+{
+"file": "Vittoria",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0803",
+"regs": {
+"19": 14
+},
+"manca": []
+},
+{
+"file": "Zagarolo",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-A0764",
+"regs": {
+"12": 2
+},
+"manca": []
+},
+{
+"file": "delle Venezie",
+"tipo": "DOC",
+"ds": "it-eupdo-PDO-IT-02360",
+"regs": {
+"5": 236,
+"6": 78,
+"4": 73
+},
+"manca": [
+"Alano Di Piave",
+"Brez",
+"Cagnò",
+"Carano",
+"Carceri",
+"Castelfondo",
+"Cloz",
+"Daiano",
+"Doberdò Del Lago",
+"Duino-Aurisina",
+"Faedo",
+"Fondo",
+"Gambugliano"
+]
+}
+]
