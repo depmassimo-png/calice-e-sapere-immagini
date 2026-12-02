@@ -31,3 +31,12 @@ Fonti e licenze:
   - Comuni -> zona: quota piu' alta della superficie delle AOC di zona; comuni con sole AOC regionali alla zona piu' vicina. AOC regionali = non elencate in una zona (nelle regioni senza zone: elenco esplicito o AOC che copre il 60% dei comuni e la meta' di quelli delle altre).
   - Peso: oltre 380 KB le geometrie si semplificano di piu' (fattore 1,5 alla volta). `geo_francia.py` porta ogni AOC alla tavola della sua zona o alla mappa della regione (ZONA_AOC dalla stessa configurazione).
   - Durata: 1-10 minuti per regione; Languedoc-Roussillon e Bordeaux le piu' lente. Non lanciarne due insieme: la memoria non basta.
+
+## Sezione Francia in /mondo (2/12/2026, laboratorio)
+Richiesta di Massimo: replicare la navigazione dell'Italia (mappa delle regioni, schede, vini della regione).
+Scelte di Massimo: dentro /mondo; Lorena, Savoia e Bugey, Charente senza testi; elenco delle AOC per zona; nessun filtro.
+- `script/sezione_francia.py` legge `francia.json` e le pagine delle regioni e scrive `sezione-francia.json`:
+  sagome delle 15 regioni (unione delle aree delle loro AOC) ed elenco delle AOC per zona con il link alla tavola.
+- `build-geografia-lab.js` lo usa per: /mondo (mappa cliccabile e schede, testi da app.js), elenco «Le AOC» nelle pagine
+  delle regioni (#aoc), briciole Mondo › Regione › Zona, riquadro «La regione sul sito» negli approfondimenti francesi,
+  riquadro «Sulla mappa» nei vini della settimana francesi (Chablis, Champagne, Sauternes).
