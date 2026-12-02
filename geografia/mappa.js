@@ -9,6 +9,11 @@
   var D = JSON.parse(datiEl.textContent);
   var S = M.getAttribute("data-regione");
   var svg = M.querySelector("svg");
+  /* Forme uguali scritte una volta sola nella pagina: si copiano qui. */
+  Array.prototype.slice.call(svg.querySelectorAll("path[data-come]")).forEach(function (p) {
+    var o = svg.querySelector("path[data-z='" + p.getAttribute("data-come") + "']");
+    if (o) p.setAttribute("d", o.getAttribute("d"));
+  });
   var base = svg.getAttribute("viewBox").split(" ").map(Number);
   var vb = base.slice();
   var vista = M.getAttribute("data-vista") || "DOCG";

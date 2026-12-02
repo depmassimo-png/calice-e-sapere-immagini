@@ -41,6 +41,11 @@ async function scarica(nome) {
   return await r.text();
 }
 
+/* Conteggi in parole: "le 4 DOC", "l’unica DOC", ecc. (regioni con una sola DOCG o senza DOCG) */
+function contaDocg(n) { return n === 1 ? "della DOCG" : "delle " + n + " DOCG"; }
+function contaDoc(n) { return n === 1 ? "della DOC" : "delle " + n + " DOC"; }
+function numero(n, t) { return (n === 1 ? "Una " : n + " ") + t; }
+function articolo(n, t) { return n === 1 ? "La " + t : "Le " + n + " " + t; }
 function svgMappa(d) {
   const p = [];
   p.push("<svg viewBox='" + d.viewBox + "' role='img' aria-labelledby='geo-tit'><title id='geo-tit'>Mappa delle denominazioni " + esc(d.prep || ("del " + d.regione)) + "</title>");
@@ -51,9 +56,13 @@ function svgMappa(d) {
   for (const pr of d.province) p.push("<path class='prov' d='" + pr + "'/>");
   p.push("<g class='zone'>");
   const zone = d.zone.slice().sort(function (a, b) { return b.ar - a.ar; });
+  const giaScritte = {};
   for (const z of zone) {
     const cls = "z" + (z.cl ? " " + z.cl : (z.tipo === "DOC" ? " doc via" : "")) + (z.appr ? " appr" : "");
-    p.push("<path class='" + cls + "' data-z='" + z.id + "' d='" + z.d + "'><title>" + esc(z.nome + " " + z.tipo) + "</title></path>");
+    /* Forme uguali (es. le DOC estese a tutta la Sardegna): il disegno si scrive una volta sola e mappa.js lo copia. */
+    const come = z.d && z.d.length > 400 ? giaScritte[z.d] : null;
+    if (z.d && !come) giaScritte[z.d] = z.id;
+    p.push("<path class='" + cls + "' data-z='" + z.id + "'" + (come ? " data-come='" + come + "' d=''" : " d='" + z.d + "'") + "><title>" + esc(z.nome + " " + z.tipo) + "</title></path>");
   }
   p.push("</g><g class='acqua'>");
   for (const l of d.laghi || []) p.push("<path class='lago' d='" + l.d + "'/>");
@@ -85,7 +94,7 @@ function pagina(modello, d, slug) {
   const P = d.prep || ("del " + R);
   const conDoc = d.conteggi.doc > 0;
   const titolo = "Geografia del vino: le denominazioni " + P;
-  const descr = conDoc ? "Mappa " + (d.conteggi.docg === 1 ? "della DOCG" : "delle " + d.conteggi.docg + " DOCG") + " e del relativo disciplinare e delle " + d.conteggi.doc + " DOC " + P + ": dove nascono, su che territorio, in quali province."
+  const descr = conDoc ? "Mappa " + (d.conteggi.docg > 0 ? contaDocg(d.conteggi.docg) + " e del relativo disciplinare e " : "") + contaDoc(d.conteggi.doc) + " " + P + ": dove nascono, su che territorio, in quali province."
     : "Mappa delle DOCG " + P + " verificate sul disciplinare: dove nascono, su colline, pianure o montagne, in quali province e in quali comuni.";
   const url = DOMINIO + "/geografia-del-vino/" + slug;
   const iMain = modello.indexOf("<main>");
@@ -115,12 +124,12 @@ function pagina(modello, d, slug) {
   const dati = {};
   for (const z of d.zone) { dati[z.id] = { n: z.nome, t: z.tipo, p: z.province, c: z.n_comuni, a: z.ancora, l: z.disciplinare }; if (z.regione_slug) dati[z.id].r = z.regione_slug; if (z.nota) dati[z.id].o = esc(z.nota); if (z.appr) dati[z.id].x = 1; }
   const inVer = (d.conteggi.docg_in_verifica || 0);
-  const lead = conDoc ? d.conteggi.docg + " DOCG e " + d.conteggi.doc + " DOC sulla mappa: dove nascono, su colline, pianure o montagne, lungo quali fiumi."
+  const lead = conDoc ? (d.conteggi.docg > 0 ? numero(d.conteggi.docg, "DOCG") + " e " + d.conteggi.doc + " DOC" : numero(d.conteggi.doc, "DOC")) + " sulla mappa: dove nascono, su colline, pianure o montagne, lungo quali fiumi."
     : d.conteggi.docg + " DOCG sulla mappa" + (inVer ? ", altre " + inVer + " in corso di verifica" : "") + ((d.conteggi.docg_non_disegnabili || 0) ? ", " + d.conteggi.docg_non_disegnabili + " fuori mappa perché la zona non è un elenco di comuni" : "") + ((d.conteggi.docg_approssimate || 0) ? " (" + (d.conteggi.docg_approssimate === 1 ? "una disegnata" : d.conteggi.docg_approssimate + " disegnate") + " in modo approssimato)" : "") + ": dove nascono, su colline, pianure o montagne, lungo quali fiumi.";
   const h1 = d.titolo || ("Il " + R + " del vino");
-  const legenda = "<ul class='geo-legenda'><li><i class='l-pianura'></i>Pianura</li><li><i class='l-collina'></i>Collina</li><li><i class='l-montagna'></i>Montagna</li><li><i class='l-fiume'></i>Fiumi e laghi</li><li><i class='l-docg'></i>DOCG</li>" + (conDoc ? "<li><i class='l-doc'></i>DOC</li>" : "") + "</ul>";
-  const filtri = conDoc ? "<div class='geo-filtri' role='group' aria-label='Che cosa mostrare'><button type='button' data-v='DOCG' aria-pressed='true'>DOCG</button><button type='button' data-v='DOC' aria-pressed='false'>DOC</button><button type='button' data-v='tutte' aria-pressed='false'>Tutte</button></div>" : "";
-  const elencoHtml = "<div class='geo-elenco'><div data-gruppo='DOCG'><h3>Le " + d.conteggi.docg + " DOCG" + (conDoc ? "" : " verificate") + "</h3>" + elenco(d, "DOCG") + "</div>" + (conDoc ? "<div data-gruppo='DOC' class='via'><h3>Le " + d.conteggi.doc + " DOC</h3>" + elenco(d, "DOC") + "</div>" : "") + "</div>";
+  const legenda = "<ul class='geo-legenda'><li><i class='l-pianura'></i>Pianura</li><li><i class='l-collina'></i>Collina</li><li><i class='l-montagna'></i>Montagna</li><li><i class='l-fiume'></i>Fiumi e laghi</li>" + (d.conteggi.docg > 0 || !conDoc ? "<li><i class='l-docg'></i>DOCG</li>" : "") + (conDoc ? "<li><i class='l-doc'></i>DOC</li>" : "") + "</ul>";
+  const filtri = conDoc && d.conteggi.docg > 0 ? "<div class='geo-filtri' role='group' aria-label='Che cosa mostrare'><button type='button' data-v='DOCG' aria-pressed='true'>DOCG</button><button type='button' data-v='DOC' aria-pressed='false'>DOC</button><button type='button' data-v='tutte' aria-pressed='false'>Tutte</button></div>" : "";
+  const elencoHtml = "<div class='geo-elenco'>" + (d.conteggi.docg > 0 || !conDoc ? "<div data-gruppo='DOCG'><h3>" + articolo(d.conteggi.docg, "DOCG") + (conDoc ? "" : " verificate") + "</h3>" + elenco(d, "DOCG") + "</div>" : "") + (conDoc ? "<div data-gruppo='DOC' class='via'><h3>" + articolo(d.conteggi.doc, "DOC") + "</h3>" + elenco(d, "DOC") + "</div>" : "") + "</div>";
   const regioni = d.regioni ? "<p class='geo-regioni'><span>Le regioni:</span> " + d.regioni.map(function (x) { return PAGINE.indexOf(x.slug) >= 0 ? "<a href='/geografia-del-vino/" + x.slug + "'>" + esc(x.nome) + "</a>" : "<span class='muted'>" + esc(x.nome) + "</span>"; }).join(" · ") + "</p>" : "";
   const collegamenti = "<p class='geo-link'>" + (d.approfondimento ? "<a href='/approfondimenti/" + esc(d.approfondimento) + "'>Approfondimento sulla regione</a><a href='/docg/" + slug + "'>Le DOCG " + esc(P) + "</a><a href='/geografia-del-vino/italia'>La mappa d’Italia</a>" : "<a href='/docg'>Il catalogo delle DOCG</a>") + "<a href='/italia'>Le regioni d’Italia</a></p>";
   const json = JSON.stringify(dati);
@@ -133,7 +142,7 @@ function pagina(modello, d, slug) {
     "<section class='blk chiaro'><div class='wrap'>",
     "<p style='max-width:820px;margin-bottom:26px'>" + esc(d.intro) + "</p>",
     "<div class='geo'>",
-    "<div><div class='geo-mappa' data-regione='" + slug + "' data-max='" + (d.max || 8) + "' data-soglia='" + (d.soglia || 1.5) + "' data-acqua='" + (d.acqua || 1) + "'>",
+    "<div><div class='geo-mappa' data-regione='" + slug + "' data-max='" + (d.max || 8) + "' data-soglia='" + (d.soglia || 1.5) + "' data-acqua='" + (d.acqua || 1) + "'" + (conDoc && d.conteggi.docg === 0 ? " data-vista='DOC'" : "") + ">",
     "<div class='geo-zoom' role='group' aria-label='Ingrandimento della mappa'><button type='button' data-a='piu' aria-label='Ingrandisci'>+</button><button type='button' data-a='meno' aria-label='Riduci'>&#8722;</button><button type='button' data-a='tutto' aria-label='Vista intera'>TUTTA</button></div>",
     svgMappa(d) + "</div>",
     legenda,
@@ -261,7 +270,7 @@ function rimando(mod, slug, d) {
   if (h.split(segno).length !== 2) return "punto di inserimento non trovato";
   const P = d.prep || ("del " + d.regione);
   const testo = slug === "italia" ? "Guarda sulla mappa d’Italia le DOCG verificate (" + d.conteggi.docg + " su " + d.conteggi.docg_totali + ")"
-    : d.conteggi.doc > 0 ? "Guarda le " + d.conteggi.docg + " DOCG e le " + d.conteggi.doc + " DOC sulla mappa " + P
+    : d.conteggi.doc > 0 ? (d.conteggi.docg > 0 ? "Guarda le " + d.conteggi.docg + " DOCG e le " + d.conteggi.doc + " DOC sulla mappa " + P : "Guarda sulla mappa " + (d.conteggi.doc === 1 ? "la DOC " : "le " + d.conteggi.doc + " DOC ") + P)
     : "Guarda sulla mappa le DOCG " + P + " verificate (" + d.conteggi.docg + " su " + d.conteggi.docg_totali + ")";
   const p = "<p data-geo-rimando style='margin:0 0 26px;font-weight:600'><a href='" + href + "' style='color:#c41e3a'>" + esc(testo) + " &#8594;</a></p>";
   h = h.replace(segno, p + segno);

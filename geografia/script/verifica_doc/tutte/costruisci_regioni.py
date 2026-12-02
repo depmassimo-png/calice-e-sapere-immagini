@@ -9,7 +9,7 @@ from pyproj import Transformer
 laea=Transformer.from_crs("EPSG:4326","EPSG:3035",always_xy=True).transform
 REGF={f["properties"]["reg_istat_code_num"]:shape(f["geometry"]).buffer(0) for f in json.load(open("/home/claude/ext/dati/limits_IT_regions.geojson"))["features"]}
 NOMEREG={2:"Valle d’Aosta",4:"Trentino-Alto Adige",5:"Veneto",6:"Friuli Venezia Giulia",7:"Liguria",8:"Emilia-Romagna",9:"Toscana",10:"Umbria",11:"Marche",12:"Lazio",13:"Abruzzo",14:"Molise",15:"Campania",16:"Puglia",17:"Basilicata",18:"Calabria",19:"Sicilia",20:"Sardegna",1:"Piemonte",3:"Lombardia"}
-SLUG={5:'veneto',6:'friuli-venezia-giulia',8:'emilia-romagna',9:'toscana',10:'umbria',11:'marche',12:'lazio',13:'abruzzo',15:'campania',16:'puglia',17:'basilicata',18:'calabria',19:'sicilia',20:'sardegna',3:'lombardia'}
+SLUG={2:'valle-d-aosta',4:'trentino-alto-adige',7:'liguria',14:'molise',5:'veneto',6:'friuli-venezia-giulia',8:'emilia-romagna',9:'toscana',10:'umbria',11:'marche',12:'lazio',13:'abruzzo',15:'campania',16:'puglia',17:'basilicata',18:'calabria',19:'sicilia',20:'sardegna',3:'lombardia'}
 class PR:
     def __init__(s,area,W,lat0):
         s.minx,s.miny,s.maxx,s.maxy=area.bounds; s.K=math.cos(math.radians(lat0)); s.s=W/((s.maxx-s.minx)*s.K); s.W=W; s.H=(s.maxy-s.miny)*s.s; s.PAD=8
@@ -34,7 +34,7 @@ class PR:
 def slug(s):
     s=unicodedata.normalize("NFD",s.lower().replace("’","-").replace("'","-")); s="".join(ch for ch in s if unicodedata.category(ch)!="Mn"); return re.sub("[^a-z0-9]+","-",s).strip("-")
 NOMEDOC={'Casavecchia di Pomtelatone':'Casavecchia di Pontelatone','Golfo del Tigullio-Portofino o  Portofino':'Golfo del Tigullio-Portofino o Portofino',
- 'Friuli o Friuli Venezia Giulia - Furlanija» o «Furlanija Julijska krajina':'Friuli o Friuli Venezia Giulia','Emilia-Romagna':'Emilia-Romagna'}
+ 'Friuli o Friuli Venezia Giulia - Furlanija» o «Furlanija Julijska krajina':'Friuli o Friuli Venezia Giulia','Emilia-Romagna':'Emilia-Romagna',"Valle d'Aosta o Vallee d'Aoste":"Valle d'Aosta o Vallée d'Aoste"}
 def nome_doc(t): return NOMEDOC.get(t,t.strip())
 AP="Zona disegnata in modo approssimato: il disciplinare la descrive con una linea di confine (strade, torrenti, quote) e non con un elenco di comuni; la mappa colora per intero i comuni che la linea tocca, quindi la zona appare più ampia di quella reale."
 VER=json.load(open('/home/claude/calice-e-sapere-immagini/geografia/script/verifiche.json'))
@@ -95,9 +95,9 @@ def costruisci(code):
     inter=[z['nome'] for z in nuove if z['nota'] and 'continua in' in z['nota']]
     intro=L['intro'].replace(" Le DOC si aggiungeranno più avanti.","")
     intro=intro.replace("Sulla mappa ci sono le DOCG "+L['prep']+" di cui abbiamo controllato i comuni sull’articolo 3 del disciplinare.",
-        "Sulla mappa ci sono "+("l’unica DOCG" if len(docg)==1 else "le "+str(len(docg))+" DOCG")+" e le "+str(len(nuove))+" DOC "+L['prep']+", con i comuni controllati sull’articolo 3 del disciplinare.")
-    intro+=" Le zone si sovrappongono spesso: conviene guardarle una alla volta."
-    if inter: intro+=" "+("La DOC " if len(inter)==1 else "Le DOC ")+", ".join(inter[:-1])+(" e " if len(inter)>1 else "")+inter[-1]+(" continua" if len(inter)==1 else " continuano")+" in altre regioni e "+("è disegnata intera" if len(inter)==1 else "sono disegnate intere")+"."
+        "Sulla mappa ci sono "+("" if len(docg)==0 else ("l’unica DOCG" if len(docg)==1 else "le "+str(len(docg))+" DOCG")+" e ")+("l’unica DOC" if len(nuove)==1 else "le "+str(len(nuove))+" DOC")+" "+L['prep']+", con i comuni controllati sull’articolo 3 del disciplinare.")
+    if len(docg)+len(nuove)>1: intro+=" Le zone si sovrappongono spesso: conviene guardarle una alla volta."
+    if inter: intro+=" "+("La DOC " if len(inter)==1 else "Le DOC ")+", ".join(inter[:-1])+(" e " if len(inter)>1 else "")+inter[-1]+(" continua" if len(inter)==1 else " continuano")+" in altre regioni "+("ed è disegnata intera" if len(inter)==1 else "e sono disegnate intere")+"."
     if appr: intro+=" "+("La DOC " if len(appr)==1 else "Le DOC ")+", ".join(appr[:-1])+(" e " if len(appr)>1 else "")+appr[-1]+(" è disegnata" if len(appr)==1 else " sono disegnate")+" in modo approssimato, con il bordo tratteggiato."
     L['intro']=intro
     if "per le DOC l’archivio" not in L['fonti']:
