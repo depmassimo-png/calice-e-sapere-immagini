@@ -1,0 +1,1829 @@
+{
+ "borgogna": {
+  "prima": [
+   "La Seine",
+   "La Saône",
+   "L'Yonne",
+   "L'Armançon",
+   "Le Serein",
+   "La Cure",
+   "L'Ource",
+   "L'Ouche"
+  ],
+  "ora": [
+   [
+    "Senna",
+    830
+   ],
+   [
+    "Saona",
+    475
+   ],
+   [
+    "Yonne",
+    317
+   ],
+   [
+    "Armançon",
+    225
+   ],
+   [
+    "Serein",
+    209
+   ],
+   [
+    "Cure",
+    121
+   ],
+   [
+    "Ource",
+    112
+   ],
+   [
+    "Ouche",
+    100
+   ]
+  ]
+ },
+ "borgogna-chablis": {
+  "prima": [
+   "L'Yonne",
+   "L'Armançon",
+   "Le Serein",
+   "La Cure"
+  ],
+  "ora": [
+   [
+    "Yonne",
+    317
+   ],
+   [
+    "Armançon",
+    225
+   ],
+   [
+    "Serein",
+    209
+   ],
+   [
+    "Cure",
+    121
+   ]
+  ]
+ },
+ "borgogna-chatillonnais": {
+  "prima": [
+   "La Seine",
+   "L'Ource",
+   "Ruisseau de Marcenay",
+   "La Laignes"
+  ],
+  "ora": [
+   [
+    "Senna",
+    830
+   ],
+   [
+    "Ource",
+    112
+   ],
+   [
+    "Ruisseau de Marcenay",
+    53
+   ],
+   [
+    "Laignes",
+    41
+   ]
+  ]
+ },
+ "borgogna-cote-de-nuits": {
+  "prima": [
+   "L'Ouche",
+   "Le Meuzin"
+  ],
+  "ora": [
+   [
+    "Ouche",
+    100
+   ],
+   [
+    "Meuzin",
+    40
+   ]
+  ]
+ },
+ "borgogna-cote-de-beaune": {
+  "prima": [
+   "La Dheune",
+   "Le Meuzin",
+   "La Vandène",
+   "Le Rhoin"
+  ],
+  "ora": [
+   [
+    "Dheune",
+    77
+   ],
+   [
+    "Meuzin",
+    40
+   ],
+   [
+    "Vandène",
+    25
+   ],
+   [
+    "Rhoin",
+    24
+   ]
+  ]
+ },
+ "borgogna-cote-chalonnaise": {
+  "prima": [
+   "La Dheune",
+   "La Guye",
+   "La Thalie",
+   "L'Orbise"
+  ],
+  "ora": [
+   [
+    "Dheune",
+    77
+   ],
+   [
+    "Guye",
+    48
+   ],
+   [
+    "Thalie",
+    32
+   ],
+   [
+    "Orbise",
+    23
+   ]
+  ]
+ },
+ "borgogna-maconnais": {
+  "prima": [
+   "La Saône",
+   "La Grosne",
+   "La Guye",
+   "La Petite Grosne",
+   "Le Grison",
+   "La Mouge"
+  ],
+  "ora": [
+   [
+    "Saona",
+    475
+   ],
+   [
+    "Grosne",
+    87
+   ],
+   [
+    "Guye",
+    48
+   ],
+   [
+    "Petite Grosne",
+    27
+   ],
+   [
+    "Grison",
+    26
+   ],
+   [
+    "Mouge",
+    21
+   ]
+  ]
+ },
+ "loira": {
+  "prima": [
+   "La Loire",
+   "L'Allier",
+   "Le Cher",
+   "La Vienne",
+   "Le Loir",
+   "L'Indre",
+   "La Creuse",
+   "La Sauldre"
+  ],
+  "ora": [
+   [
+    "Loira",
+    1018
+   ],
+   [
+    "Allier",
+    425
+   ],
+   [
+    "Cher",
+    369
+   ],
+   [
+    "Vienne",
+    367
+   ],
+   [
+    "Loir",
+    321
+   ],
+   [
+    "Indre",
+    287
+   ],
+   [
+    "Creuse",
+    264
+   ],
+   [
+    "Sauldre",
+    191
+   ]
+  ]
+ },
+ "loira-nantais": {
+  "prima": [
+   "La Loire",
+   "La Sèvre Nantaise",
+   "Le Lay",
+   "L'Èvre",
+   "La Boulogne",
+   "La Vendée",
+   "La Moine",
+   "La Maine"
+  ],
+  "ora": [
+   [
+    "Loira",
+    1018
+   ],
+   [
+    "Sèvre Nantaise",
+    144
+   ],
+   [
+    "Lay",
+    122
+   ],
+   [
+    "Èvre",
+    96
+   ],
+   [
+    "Boulogne",
+    88
+   ],
+   [
+    "Vendée",
+    85
+   ],
+   [
+    "Moine",
+    71
+   ],
+   [
+    "Maine",
+    70
+   ]
+  ]
+ },
+ "loira-anjou-saumur": {
+  "prima": [
+   "La Loire",
+   "Le Loir",
+   "Le Thouet",
+   "L'Authion",
+   "L'Èvre",
+   "Le Layon",
+   "L'Argenton",
+   "La Dive"
+  ],
+  "ora": [
+   [
+    "Loira",
+    1018
+   ],
+   [
+    "Loir",
+    321
+   ],
+   [
+    "Thouet",
+    144
+   ],
+   [
+    "Authion",
+    101
+   ],
+   [
+    "Èvre",
+    96
+   ],
+   [
+    "Layon",
+    91
+   ],
+   [
+    "Argenton",
+    74
+   ],
+   [
+    "Dive",
+    73
+   ]
+  ]
+ },
+ "loira-touraine": {
+  "prima": [
+   "La Loire",
+   "Le Cher",
+   "La Vienne",
+   "Le Loir",
+   "L'Indre",
+   "Le Beuvron",
+   "L'Authion",
+   "Le Cosson"
+  ],
+  "ora": [
+   [
+    "Loira",
+    1018
+   ],
+   [
+    "Cher",
+    369
+   ],
+   [
+    "Vienne",
+    367
+   ],
+   [
+    "Loir",
+    321
+   ],
+   [
+    "Indre",
+    287
+   ],
+   [
+    "Beuvron",
+    116
+   ],
+   [
+    "Authion",
+    101
+   ],
+   [
+    "Cosson",
+    96
+   ]
+  ]
+ },
+ "loira-centre-loire": {
+  "prima": [
+   "La Loire",
+   "Le Cher",
+   "L'Arnon",
+   "Bras de l'Arnon",
+   "Le Nohain",
+   "Le Colin",
+   "La Cheuille",
+   "Le Moulon"
+  ],
+  "ora": [
+   [
+    "Loira",
+    1018
+   ],
+   [
+    "Cher",
+    369
+   ],
+   [
+    "Arnon",
+    156
+   ],
+   [
+    "Bras de l'Arnon",
+    51
+   ],
+   [
+    "Nohain",
+    49
+   ],
+   [
+    "Colin",
+    30
+   ],
+   [
+    "Cheuille",
+    29
+   ],
+   [
+    "Moulon",
+    25
+   ]
+  ]
+ },
+ "loira-alta-loira": {
+  "prima": [
+   "La Loire",
+   "L'Allier",
+   "La Sioule",
+   "La Bouble",
+   "Le Lignon",
+   "L'Aix",
+   "La Veyre",
+   "Le Jauron"
+  ],
+  "ora": [
+   [
+    "Loira",
+    1018
+   ],
+   [
+    "Allier",
+    425
+   ],
+   [
+    "Sioule",
+    167
+   ],
+   [
+    "Bouble",
+    68
+   ],
+   [
+    "Lignon",
+    62
+   ],
+   [
+    "Aix",
+    53
+   ],
+   [
+    "Veyre",
+    35
+   ],
+   [
+    "Jauron",
+    31
+   ]
+  ]
+ },
+ "bordeaux": {
+  "prima": [
+   "La Garonne",
+   "La Dordogne",
+   "L'Isle",
+   "La Dronne",
+   "Le Dropt",
+   "Le Ciron",
+   "La Livenne",
+   "Ruisseau de la Saye"
+  ],
+  "ora": [
+   [
+    "Garonna",
+    529
+   ],
+   [
+    "Dordogna",
+    485
+   ],
+   [
+    "Isle",
+    260
+   ],
+   [
+    "Dronne",
+    203
+   ],
+   [
+    "Dropt",
+    133
+   ],
+   [
+    "Ciron",
+    99
+   ],
+   [
+    "Livenne",
+    44
+   ],
+   [
+    "Ruisseau de la Saye",
+    43
+   ]
+  ]
+ },
+ "bordeaux-medoc": {
+  "prima": [
+   "La Garonne",
+   "La Jalle",
+   "Chenal du Gua",
+   "Chenal de Guy"
+  ],
+  "ora": [
+   [
+    "Garonna",
+    529
+   ],
+   [
+    "Jalle",
+    32
+   ],
+   [
+    "Chenal du Gua",
+    22
+   ],
+   [
+    "Chenal de Guy",
+    21
+   ]
+  ]
+ },
+ "bordeaux-graves": {
+  "prima": [
+   "La Garonne",
+   "Le Ciron",
+   "Le Gat Mort",
+   "Le Beuve",
+   "La Bassanne",
+   "Le Saucats"
+  ],
+  "ora": [
+   [
+    "Garonna",
+    529
+   ],
+   [
+    "Ciron",
+    99
+   ],
+   [
+    "Gat Mort",
+    38
+   ],
+   [
+    "Beuve",
+    30
+   ],
+   [
+    "Bassanne",
+    29
+   ],
+   [
+    "Saucats",
+    22
+   ]
+  ]
+ },
+ "bordeaux-sauternais": {
+  "prima": [
+   "La Garonne",
+   "Le Ciron"
+  ],
+  "ora": [
+   [
+    "Garonna",
+    529
+   ],
+   [
+    "Ciron",
+    99
+   ]
+  ]
+ },
+ "bordeaux-libournais": {
+  "prima": [
+   "La Dordogne",
+   "L'Isle",
+   "La Dronne",
+   "Le Lary",
+   "Ruisseau de la Saye",
+   "Le Palais",
+   "La Barbanne"
+  ],
+  "ora": [
+   [
+    "Dordogna",
+    485
+   ],
+   [
+    "Isle",
+    260
+   ],
+   [
+    "Dronne",
+    203
+   ],
+   [
+    "Lary",
+    56
+   ],
+   [
+    "Ruisseau de la Saye",
+    43
+   ],
+   [
+    "Palais",
+    25
+   ],
+   [
+    "Barbanne",
+    25
+   ]
+  ]
+ },
+ "bordeaux-blaye-bourg": {
+  "prima": [
+   "La Garonne",
+   "La Dordogne",
+   "L'Isle",
+   "La Dronne",
+   "La Lidoire",
+   "La Livenne",
+   "Ruisseau de la Saye",
+   "La Barbanne"
+  ],
+  "ora": [
+   [
+    "Garonna",
+    529
+   ],
+   [
+    "Dordogna",
+    485
+   ],
+   [
+    "Isle",
+    260
+   ],
+   [
+    "Dronne",
+    203
+   ],
+   [
+    "Lidoire",
+    52
+   ],
+   [
+    "Livenne",
+    44
+   ],
+   [
+    "Ruisseau de la Saye",
+    43
+   ],
+   [
+    "Barbanne",
+    25
+   ]
+  ]
+ },
+ "bordeaux-entre-deux-mers": {
+  "prima": [
+   "La Garonne",
+   "La Dordogne",
+   "Le Dropt",
+   "La Bassanne",
+   "Le Lisos",
+   "La Vignague",
+   "Ruisseau de l'Engranne",
+   "Le Seignal"
+  ],
+  "ora": [
+   [
+    "Garonna",
+    529
+   ],
+   [
+    "Dordogna",
+    485
+   ],
+   [
+    "Dropt",
+    133
+   ],
+   [
+    "Bassanne",
+    29
+   ],
+   [
+    "Lisos",
+    27
+   ],
+   [
+    "Vignague",
+    26
+   ],
+   [
+    "Ruisseau de l'Engranne",
+    23
+   ],
+   [
+    "Seignal",
+    22
+   ]
+  ]
+ },
+ "rodano": {
+  "prima": [
+   "Le Rhône",
+   "La Durance",
+   "Le Verdon",
+   "La Cèze",
+   "Le Gard",
+   "L'Ardèche",
+   "L'Eygues",
+   "La Drôme"
+  ],
+  "ora": [
+   [
+    "Rodano",
+    545
+   ],
+   [
+    "Durance",
+    325
+   ],
+   [
+    "Verdon",
+    169
+   ],
+   [
+    "Cèze",
+    129
+   ],
+   [
+    "Gard",
+    129
+   ],
+   [
+    "Ardèche",
+    126
+   ],
+   [
+    "Eygues",
+    117
+   ],
+   [
+    "Drôme",
+    113
+   ]
+  ]
+ },
+ "rodano-settentrionale": {
+  "prima": [
+   "Le Rhône",
+   "L'Isère",
+   "La Drôme",
+   "Le Doux",
+   "La Cance",
+   "L'Ouvèze",
+   "L'Ay",
+   "Le Mialan"
+  ],
+  "ora": [
+   [
+    "Rodano",
+    545
+   ],
+   [
+    "Isère",
+    288
+   ],
+   [
+    "Drôme",
+    113
+   ],
+   [
+    "Doux",
+    71
+   ],
+   [
+    "Cance",
+    42
+   ],
+   [
+    "Ouvèze",
+    28
+   ],
+   [
+    "Ay",
+    24
+   ],
+   [
+    "Mialan",
+    20
+   ]
+  ]
+ },
+ "rodano-diois": {
+  "prima": [
+   "La Drôme",
+   "La Roanne",
+   "La Gervanne",
+   "Le Bès"
+  ],
+  "ora": [
+   [
+    "Drôme",
+    113
+   ],
+   [
+    "Roanne",
+    35
+   ],
+   [
+    "Gervanne",
+    30
+   ],
+   [
+    "Bès",
+    26
+   ]
+  ]
+ },
+ "rodano-meridionale": {
+  "prima": [
+   "Le Rhône",
+   "La Durance",
+   "Le Verdon",
+   "La Cèze",
+   "Le Gard",
+   "L'Ardèche",
+   "L'Eygues",
+   "Le Vidourle"
+  ],
+  "ora": [
+   [
+    "Rodano",
+    545
+   ],
+   [
+    "Durance",
+    325
+   ],
+   [
+    "Verdon",
+    169
+   ],
+   [
+    "Cèze",
+    129
+   ],
+   [
+    "Gard",
+    129
+   ],
+   [
+    "Ardèche",
+    126
+   ],
+   [
+    "Eygues",
+    117
+   ],
+   [
+    "Vidourle",
+    97
+   ]
+  ]
+ },
+ "languedoc-roussillon": {
+  "prima": [
+   "L'Aude",
+   "L'Hérault",
+   "L'Orb",
+   "Le Gard",
+   "La Têt",
+   "Le Vidourle",
+   "Le Tech",
+   "L'Orbieu"
+  ],
+  "ora": [
+   [
+    "Aude",
+    227
+   ],
+   [
+    "Hérault",
+    148
+   ],
+   [
+    "Orb",
+    136
+   ],
+   [
+    "Gard",
+    129
+   ],
+   [
+    "Têt",
+    117
+   ],
+   [
+    "Vidourle",
+    97
+   ],
+   [
+    "Tech",
+    88
+   ],
+   [
+    "Orbieu",
+    86
+   ]
+  ]
+ },
+ "languedoc-roussillon-languedoc": {
+  "prima": [
+   "L'Aude",
+   "L'Hérault",
+   "L'Orb",
+   "Le Vidourle",
+   "L'Orbieu",
+   "Le Fresquel",
+   "Le Petit Rhône",
+   "La Cesse"
+  ],
+  "ora": [
+   [
+    "Aude",
+    227
+   ],
+   [
+    "Hérault",
+    148
+   ],
+   [
+    "Orb",
+    136
+   ],
+   [
+    "Vidourle",
+    97
+   ],
+   [
+    "Orbieu",
+    86
+   ],
+   [
+    "Fresquel",
+    63
+   ],
+   [
+    "Petit Rhône",
+    63
+   ],
+   [
+    "Cesse",
+    54
+   ]
+  ]
+ },
+ "languedoc-roussillon-roussillon": {
+  "prima": [
+   "La Têt",
+   "Le Tech",
+   "L'Agly",
+   "La Berre",
+   "Le Verdouble",
+   "El Reart",
+   "El Bolès",
+   "La Boulzane"
+  ],
+  "ora": [
+   [
+    "Têt",
+    117
+   ],
+   [
+    "Tech",
+    88
+   ],
+   [
+    "Agly",
+    80
+   ],
+   [
+    "Berre",
+    54
+   ],
+   [
+    "Verdouble",
+    47
+   ],
+   [
+    "El Reart",
+    43
+   ],
+   [
+    "El Bolès",
+    35
+   ],
+   [
+    "Boulzane",
+    35
+   ]
+  ]
+ },
+ "sud-ovest": {
+  "prima": [
+   "La Garonne",
+   "Le Lot",
+   "La Dordogne",
+   "Le Tarn",
+   "L'Adour",
+   "L'Aveyron",
+   "L'Isle",
+   "La Vézère"
+  ],
+  "ora": [
+   [
+    "Garonna",
+    529
+   ],
+   [
+    "Lot",
+    489
+   ],
+   [
+    "Dordogna",
+    485
+   ],
+   [
+    "Tarn",
+    382
+   ],
+   [
+    "Adour",
+    324
+   ],
+   [
+    "Aveyron",
+    293
+   ],
+   [
+    "Isle",
+    260
+   ],
+   [
+    "Vézère",
+    214
+   ]
+  ]
+ },
+ "sud-ovest-bergerac-duras": {
+  "prima": [
+   "La Dordogne",
+   "Le Dropt",
+   "La Lidoire",
+   "Le Caudeau",
+   "La Gardonnette",
+   "La Conne",
+   "Le Seignal",
+   "L'Eyraud"
+  ],
+  "ora": [
+   [
+    "Dordogna",
+    485
+   ],
+   [
+    "Dropt",
+    133
+   ],
+   [
+    "Lidoire",
+    52
+   ],
+   [
+    "Caudeau",
+    39
+   ],
+   [
+    "Gardonnette",
+    25
+   ],
+   [
+    "Conne",
+    23
+   ],
+   [
+    "Seignal",
+    22
+   ],
+   [
+    "Eyraud",
+    21
+   ]
+  ]
+ },
+ "sud-ovest-media-garonna": {
+  "prima": [
+   "La Garonne",
+   "Le Tarn",
+   "La Baïse",
+   "Le Gers",
+   "La Gimone",
+   "De l'Auroue",
+   "L'Avance",
+   "L'Auvignon"
+  ],
+  "ora": [
+   [
+    "Garonna",
+    529
+   ],
+   [
+    "Tarn",
+    382
+   ],
+   [
+    "Baïse",
+    192
+   ],
+   [
+    "Gers",
+    179
+   ],
+   [
+    "Gimone",
+    135
+   ],
+   [
+    "Auroue",
+    62
+   ],
+   [
+    "Avance",
+    57
+   ],
+   [
+    "Auvignon",
+    56
+   ]
+  ]
+ },
+ "sud-ovest-massiccio-centrale": {
+  "prima": [
+   "Le Lot",
+   "La Dordogne",
+   "Le Tarn",
+   "L'Aveyron",
+   "La Vézère",
+   "L'Agout",
+   "Le Dadou",
+   "Le Cérou"
+  ],
+  "ora": [
+   [
+    "Lot",
+    489
+   ],
+   [
+    "Dordogna",
+    485
+   ],
+   [
+    "Tarn",
+    382
+   ],
+   [
+    "Aveyron",
+    293
+   ],
+   [
+    "Vézère",
+    214
+   ],
+   [
+    "Agout",
+    196
+   ],
+   [
+    "Dadou",
+    118
+   ],
+   [
+    "Cérou",
+    88
+   ]
+  ]
+ },
+ "sud-ovest-pirenei": {
+  "prima": [
+   "L'Adour",
+   "Gave de Pau",
+   "La Baïse",
+   "Le Gers",
+   "L'Arrats",
+   "L'Arros",
+   "La Douze",
+   "L'Osse"
+  ],
+  "ora": [
+   [
+    "Adour",
+    324
+   ],
+   [
+    "Gave de Pau",
+    193
+   ],
+   [
+    "Baïse",
+    192
+   ],
+   [
+    "Gers",
+    179
+   ],
+   [
+    "Arrats",
+    164
+   ],
+   [
+    "Arros",
+    134
+   ],
+   [
+    "Douze",
+    130
+   ],
+   [
+    "Osse",
+    122
+   ]
+  ]
+ },
+ "alsazia": {
+  "prima": [
+   "L'Ill",
+   "La Bruche",
+   "La Thur",
+   "La Fecht",
+   "La Lauch",
+   "La Lauter",
+   "L'Andlau",
+   "Ruisseau la Scheer"
+  ],
+  "ora": [
+   [
+    "Ill",
+    220
+   ],
+   [
+    "Bruche",
+    78
+   ],
+   [
+    "Thur",
+    54
+   ],
+   [
+    "Fecht",
+    49
+   ],
+   [
+    "Lauch",
+    47
+   ],
+   [
+    "Lauter",
+    43
+   ],
+   [
+    "Andlau",
+    42
+   ],
+   [
+    "Ruisseau la Scheer",
+    40
+   ]
+  ]
+ },
+ "lorena": {
+  "prima": [
+   "La Moselle"
+  ],
+  "ora": [
+   [
+    "Mosella",
+    315
+   ]
+  ]
+ },
+ "champagne": {
+  "prima": [
+   "La Seine",
+   "La Marne",
+   "L'Aisne",
+   "L'Aube",
+   "La Vesle",
+   "Le Petit Morin",
+   "La Suippe",
+   "La Somme-Soude"
+  ],
+  "ora": [
+   [
+    "Senna",
+    830
+   ],
+   [
+    "Marna",
+    538
+   ],
+   [
+    "Aisne",
+    382
+   ],
+   [
+    "Aube",
+    277
+   ],
+   [
+    "Vesle",
+    147
+   ],
+   [
+    "Petit Morin",
+    96
+   ],
+   [
+    "Suippe",
+    93
+   ],
+   [
+    "Somme-Soude",
+    64
+   ]
+  ]
+ },
+ "beaujolais": {
+  "prima": [
+   "Le Rhône",
+   "L'Azergues",
+   "Le Gier",
+   "La Brévenne",
+   "Le Garon",
+   "L'Ardière",
+   "La Turdine",
+   "L'Yzeron"
+  ],
+  "ora": [
+   [
+    "Rodano",
+    545
+   ],
+   [
+    "Azergues",
+    63
+   ],
+   [
+    "Gier",
+    42
+   ],
+   [
+    "Brévenne",
+    40
+   ],
+   [
+    "Garon",
+    32
+   ],
+   [
+    "Ardière",
+    30
+   ],
+   [
+    "Turdine",
+    29
+   ],
+   [
+    "Yzeron",
+    27
+   ]
+  ]
+ },
+ "jura": {
+  "prima": [
+   "La Loue",
+   "La Seille",
+   "La Brenne",
+   "La Vallière",
+   "L'Orain",
+   "La Cuisance"
+  ],
+  "ora": [
+   [
+    "Loue",
+    123
+   ],
+   [
+    "Seille",
+    102
+   ],
+   [
+    "Brenne",
+    56
+   ],
+   [
+    "Vallière",
+    53
+   ],
+   [
+    "Orain",
+    40
+   ],
+   [
+    "Cuisance",
+    33
+   ]
+  ]
+ },
+ "savoia-e-bugey": {
+  "prima": [
+   "Le Rhône",
+   "L'Isère",
+   "L'Ain",
+   "L'Arve",
+   "Le Suran",
+   "L'Albarine",
+   "Les Usses",
+   "La Leysse"
+  ],
+  "ora": [
+   [
+    "Rodano",
+    545
+   ],
+   [
+    "Isère",
+    288
+   ],
+   [
+    "Ain",
+    193
+   ],
+   [
+    "Arve",
+    108
+   ],
+   [
+    "Suran",
+    76
+   ],
+   [
+    "Albarine",
+    60
+   ],
+   [
+    "Usses",
+    49
+   ],
+   [
+    "Leysse",
+    47
+   ]
+  ]
+ },
+ "provenza": {
+  "prima": [
+   "La Durance",
+   "L'Argens",
+   "L'Arc",
+   "La Touloubre",
+   "L'Huveaune",
+   "L'Issole",
+   "Le Caramy",
+   "Le Gapeau"
+  ],
+  "ora": [
+   [
+    "Durance",
+    325
+   ],
+   [
+    "Argens",
+    118
+   ],
+   [
+    "Arc",
+    85
+   ],
+   [
+    "Touloubre",
+    60
+   ],
+   [
+    "Huveaune",
+    50
+   ],
+   [
+    "Issole",
+    48
+   ],
+   [
+    "Caramy",
+    47
+   ],
+   [
+    "Gapeau",
+    43
+   ]
+  ]
+ },
+ "corsica": {
+  "prima": [
+   "Le Golo",
+   "Le Tavignano",
+   "Le Taravo",
+   "La Gravona",
+   "U Fium'Orbu",
+   "Le Prunelli",
+   "U Rizzanese",
+   "U Liamone"
+  ],
+  "ora": [
+   [
+    "Golo",
+    90
+   ],
+   [
+    "Tavignano",
+    90
+   ],
+   [
+    "Taravo",
+    66
+   ],
+   [
+    "Gravona",
+    47
+   ],
+   [
+    "U Fium'Orbu",
+    46
+   ],
+   [
+    "Prunelli",
+    45
+   ],
+   [
+    "U Rizzanese",
+    45
+   ],
+   [
+    "U Liamone",
+    41
+   ]
+  ]
+ },
+ "charente": {
+  "prima": [
+   "La Charente",
+   "La Dronne",
+   "La Sèvre Niortaise",
+   "La Tardoire",
+   "La Boutonne",
+   "Le Bandiat",
+   "La Seugne",
+   "La Seudre"
+  ],
+  "ora": [
+   [
+    "Charente",
+    383
+   ],
+   [
+    "Dronne",
+    203
+   ],
+   [
+    "Sèvre Niortaise",
+    161
+   ],
+   [
+    "Tardoire",
+    117
+   ],
+   [
+    "Boutonne",
+    100
+   ],
+   [
+    "Bandiat",
+    95
+   ],
+   [
+    "Seugne",
+    86
+   ],
+   [
+    "Seudre",
+    68
+   ]
+  ]
+ },
+ "alsazia-bas-rhin": {
+  "prima": [
+   "La Bruche",
+   "L'Andlau",
+   "Ruisseau l'Ehn",
+   "La Mossig",
+   "Le Giessen"
+  ],
+  "ora": [
+   [
+    "Bruche",
+    78
+   ],
+   [
+    "Andlau",
+    42
+   ],
+   [
+    "Ruisseau l'Ehn",
+    37
+   ],
+   [
+    "Mossig",
+    35
+   ],
+   [
+    "Giessen",
+    34
+   ]
+  ]
+ },
+ "alsazia-haut-rhin": {
+  "prima": [
+   "La Thur",
+   "La Fecht",
+   "La Lauch",
+   "La Weiss"
+  ],
+  "ora": [
+   [
+    "Thur",
+    54
+   ],
+   [
+    "Fecht",
+    49
+   ],
+   [
+    "Lauch",
+    47
+   ],
+   [
+    "Weiss",
+    24
+   ]
+  ]
+ },
+ "champagne-montagne-de-reims": {
+  "prima": [
+   "La Vesle",
+   "La Suippe",
+   "L'Ardre"
+  ],
+  "ora": [
+   [
+    "Vesle",
+    147
+   ],
+   [
+    "Suippe",
+    93
+   ],
+   [
+    "Ardre",
+    43
+   ]
+  ]
+ },
+ "champagne-vallee-de-la-marne": {
+  "prima": [
+   "La Marne",
+   "Le Surmelin",
+   "La Verdonnelle"
+  ],
+  "ora": [
+   [
+    "Marna",
+    538
+   ],
+   [
+    "Surmelin",
+    44
+   ],
+   [
+    "Verdonnelle",
+    27
+   ]
+  ]
+ },
+ "champagne-cote-des-blancs": {
+  "prima": [
+   "La Marne",
+   "La Saulx",
+   "Le Grand Morin",
+   "Le Petit Morin",
+   "La Chée",
+   "La Somme-Soude",
+   "La Vière",
+   "La Noxe"
+  ],
+  "ora": [
+   [
+    "Marna",
+    538
+   ],
+   [
+    "Saulx",
+    128
+   ],
+   [
+    "Grand Morin",
+    124
+   ],
+   [
+    "Petit Morin",
+    96
+   ],
+   [
+    "Chée",
+    75
+   ],
+   [
+    "Somme-Soude",
+    64
+   ],
+   [
+    "Vière",
+    50
+   ],
+   [
+    "Noxe",
+    36
+   ]
+  ]
+ },
+ "champagne-cote-des-bar": {
+  "prima": [
+   "La Seine",
+   "L'Aube",
+   "L'Ource",
+   "La Laignes",
+   "La Noxe",
+   "La Sarce",
+   "L'Arce",
+   "Le Landion"
+  ],
+  "ora": [
+   [
+    "Senna",
+    830
+   ],
+   [
+    "Aube",
+    277
+   ],
+   [
+    "Ource",
+    112
+   ],
+   [
+    "Laignes",
+    41
+   ],
+   [
+    "Noxe",
+    36
+   ],
+   [
+    "Sarce",
+    33
+   ],
+   [
+    "Arce",
+    28
+   ],
+   [
+    "Landion",
+    24
+   ]
+  ]
+ }
+}

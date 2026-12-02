@@ -179,7 +179,7 @@ for x in idx:
         del c["a"]
     d["comuni"] = out
     scrivi(s, d)
-    esito[s] = {"comuni": len(out), "candidati": len(conta), "scarto_citta": round(res, 2), "citta_usate": len(sel), "aoc_senza_comuni": mancano}
+    esito[s] = {"m": [round(v, 6) for v in proj.m], "comuni": len(out), "candidati": len(conta), "scarto_citta": round(res, 2), "citta_usate": len(sel), "aoc_senza_comuni": mancano}
     print(s, esito[s])
 
 with open(os.path.join(GEO, "comuni-esito.json"), "w", encoding="utf-8") as f:

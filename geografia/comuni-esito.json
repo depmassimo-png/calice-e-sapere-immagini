@@ -1,6 +1,14 @@
 {
  "esito": {
   "borgogna": {
+   "m": [
+    210.085608,
+    0,
+    0,
+    -309.109053,
+    -591.008087,
+    14968.603975
+   ],
    "comuni": 293,
    "candidati": 390,
    "scarto_citta": 0.52,
@@ -8,6 +16,14 @@
    "aoc_senza_comuni": []
   },
   "borgogna-chablis": {
+   "m": [
+    661.790289,
+    0,
+    0,
+    -983.72663,
+    -2141.490883,
+    47300.975624
+   ],
    "comuni": 48,
    "candidati": 390,
    "scarto_citta": 0.08,
@@ -15,6 +31,14 @@
    "aoc_senza_comuni": []
   },
   "borgogna-chatillonnais": {
+   "m": [
+    1220.913358,
+    0,
+    0,
+    -1820.39045,
+    -5231.396304,
+    87374.205845
+   ],
    "comuni": 22,
    "candidati": 390,
    "scarto_citta": 0.07,
@@ -22,6 +46,14 @@
    "aoc_senza_comuni": []
   },
   "borgogna-cote-de-nuits": {
+   "m": [
+    1538.006192,
+    0,
+    0,
+    -2264.617362,
+    -7301.418978,
+    107351.589278
+   ],
    "comuni": 39,
    "candidati": 390,
    "scarto_citta": 0.25,
@@ -29,6 +61,14 @@
    "aoc_senza_comuni": []
   },
   "borgogna-cote-de-beaune": {
+   "m": [
+    1331.317922,
+    0,
+    0,
+    -1950.83624,
+    -6061.096377,
+    92066.697501
+   ],
    "comuni": 52,
    "candidati": 390,
    "scarto_citta": 0.52,
@@ -36,6 +76,14 @@
    "aoc_senza_comuni": []
   },
   "borgogna-cote-chalonnaise": {
+   "m": [
+    1449.317288,
+    0,
+    0,
+    -2116.450373,
+    -6448.540669,
+    99353.16423
+   ],
    "comuni": 57,
    "candidati": 390,
    "scarto_citta": 0.3,
@@ -43,6 +91,14 @@
    "aoc_senza_comuni": []
   },
   "borgogna-maconnais": {
+   "m": [
+    1180.249824,
+    0,
+    0,
+    -1712.613413,
+    -5334.290971,
+    79976.384923
+   ],
    "comuni": 95,
    "candidati": 390,
    "scarto_citta": 0.13,
@@ -50,6 +106,14 @@
    "aoc_senza_comuni": []
   },
   "loira": {
+   "m": [
+    75.792639,
+    0,
+    0,
+    -111.166465,
+    207.07126,
+    5397.45264
+   ],
    "comuni": 300,
    "candidati": 891,
    "scarto_citta": 0.31,
@@ -57,6 +121,14 @@
    "aoc_senza_comuni": []
   },
   "loira-nantais": {
+   "m": [
+    429.42551,
+    0,
+    0,
+    -631.640178,
+    896.577659,
+    30022.900586
+   ],
    "comuni": 85,
    "candidati": 383,
    "scarto_citta": 0.23,
@@ -64,6 +136,14 @@
    "aoc_senza_comuni": []
   },
   "loira-anjou-saumur": {
+   "m": [
+    372.380723,
+    0,
+    0,
+    -548.494471,
+    518.57426,
+    26166.638286
+   ],
    "comuni": 86,
    "candidati": 323,
    "scarto_citta": 0.1,
@@ -71,6 +151,14 @@
    "aoc_senza_comuni": []
   },
   "loira-touraine": {
+   "m": [
+    257.546026,
+    0,
+    0,
+    -380.567507,
+    20.287875,
+    18259.052891
+   ],
    "comuni": 257,
    "candidati": 641,
    "scarto_citta": 0.38,
@@ -78,6 +166,14 @@
    "aoc_senza_comuni": []
   },
   "loira-centre-loire": {
+   "m": [
+    462.541884,
+    0,
+    0,
+    -682.639182,
+    -884.691835,
+    32626.707471
+   ],
    "comuni": 51,
    "candidati": 53,
    "scarto_citta": 0.69,
@@ -85,6 +181,14 @@
    "aoc_senza_comuni": []
   },
   "loira-alta-loira": {
+   "m": [
+    479.474941,
+    0,
+    0,
+    -689.425768,
+    -1412.590764,
+    32091.291763
+   ],
    "comuni": 105,
    "candidati": 109,
    "scarto_citta": 0.22,
@@ -92,6 +196,14 @@
    "aoc_senza_comuni": []
   },
   "bordeaux": {
+   "m": [
+    355.576411,
+    0,
+    0,
+    -501.684963,
+    456.481644,
+    22871.671479
+   ],
    "comuni": 300,
    "candidati": 501,
    "scarto_citta": 1.42,
@@ -99,6 +211,14 @@
    "aoc_senza_comuni": []
   },
   "bordeaux-medoc": {
+   "m": [
+    860.175225,
+    0,
+    0,
+    -1220.468925,
+    1019.423606,
+    55585.515507
+   ],
    "comuni": 40,
    "candidati": 501,
    "scarto_citta": 0.05,
@@ -106,6 +226,14 @@
    "aoc_senza_comuni": []
   },
   "bordeaux-graves": {
+   "m": [
+    722.577914,
+    0,
+    0,
+    -1017.499549,
+    623.892614,
+    45670.884531
+   ],
    "comuni": 69,
    "candidati": 501,
    "scarto_citta": 0.2,
@@ -113,6 +241,14 @@
    "aoc_senza_comuni": []
   },
   "bordeaux-sauternais": {
+   "m": [
+    3897.991662,
+    0,
+    0,
+    -5470.314126,
+    1528.989062,
+    244242.861317
+   ],
    "comuni": 9,
    "candidati": 501,
    "scarto_citta": 2.51,
@@ -120,6 +256,14 @@
    "aoc_senza_comuni": []
   },
   "bordeaux-libournais": {
+   "m": [
+    1509.286457,
+    0,
+    0,
+    -2130.461299,
+    558.469465,
+    96158.547811
+   ],
    "comuni": 69,
    "candidati": 501,
    "scarto_citta": 0.71,
@@ -127,6 +271,14 @@
    "aoc_senza_comuni": []
   },
   "bordeaux-blaye-bourg": {
+   "m": [
+    654.972216,
+    0,
+    0,
+    -927.65088,
+    510.643345,
+    42100.915574
+   ],
    "comuni": 176,
    "candidati": 501,
    "scarto_citta": 0.06,
@@ -134,6 +286,14 @@
    "aoc_senza_comuni": []
   },
   "bordeaux-entre-deux-mers": {
+   "m": [
+    625.033934,
+    0,
+    0,
+    -879.945715,
+    361.626272,
+    39622.470075
+   ],
    "comuni": 247,
    "candidati": 501,
    "scarto_citta": 0.06,
@@ -141,6 +301,14 @@
    "aoc_senza_comuni": []
   },
   "rodano": {
+   "m": [
+    151.736863,
+    0,
+    0,
+    -213.675923,
+    -488.228532,
+    9901.477302
+   ],
    "comuni": 300,
    "candidati": 430,
    "scarto_citta": 1.04,
@@ -148,6 +316,14 @@
    "aoc_senza_comuni": []
   },
   "rodano-settentrionale": {
+   "m": [
+    1684.210936,
+    0,
+    0,
+    -2390.634408,
+    -7801.132873,
+    108882.954078
+   ],
    "comuni": 45,
    "candidati": 172,
    "scarto_citta": 0.61,
@@ -155,6 +331,14 @@
    "aoc_senza_comuni": []
   },
   "rodano-diois": {
+   "m": [
+    1057.410429,
+    0,
+    0,
+    -1488.321202,
+    -5297.8087,
+    66717.458093
+   ],
    "comuni": 28,
    "candidati": 31,
    "scarto_citta": 0.16,
@@ -162,6 +346,14 @@
    "aoc_senza_comuni": []
   },
   "rodano-meridionale": {
+   "m": [
+    244.692586,
+    0,
+    0,
+    -340.540265,
+    -926.339169,
+    15193.129881
+   ],
    "comuni": 300,
    "candidati": 399,
    "scarto_citta": 0.17,
@@ -169,6 +361,14 @@
    "aoc_senza_comuni": []
   },
   "languedoc-roussillon": {
+   "m": [
+    136.3082,
+    0,
+    0,
+    -186.447175,
+    -222.964804,
+    8298.006314
+   ],
    "comuni": 300,
    "candidati": 588,
    "scarto_citta": 0.24,
@@ -176,6 +376,14 @@
    "aoc_senza_comuni": []
   },
   "languedoc-roussillon-languedoc": {
+   "m": [
+    205.199175,
+    0,
+    0,
+    -282.013664,
+    -387.480677,
+    12419.124092
+   ],
    "comuni": 300,
    "candidati": 587,
    "scarto_citta": 1.54,
@@ -183,6 +391,14 @@
    "aoc_senza_comuni": []
   },
   "languedoc-roussillon-roussillon": {
+   "m": [
+    628.195907,
+    0,
+    0,
+    -854.121478,
+    -1437.808939,
+    36749.285957
+   ],
    "comuni": 137,
    "candidati": 531,
    "scarto_citta": 1.48,
@@ -190,6 +406,14 @@
    "aoc_senza_comuni": []
   },
   "sud-ovest": {
+   "m": [
+    106.873772,
+    0,
+    0,
+    -149.036822,
+    199.389615,
+    6828.638847
+   ],
    "comuni": 300,
    "candidati": 856,
    "scarto_citta": 0.15,
@@ -197,6 +421,14 @@
    "aoc_senza_comuni": []
   },
   "sud-ovest-bergerac-duras": {
+   "m": [
+    618.265122,
+    0,
+    0,
+    -870.945461,
+    38.778208,
+    39234.883692
+   ],
    "comuni": 101,
    "candidati": 105,
    "scarto_citta": 0.07,
@@ -204,6 +436,14 @@
    "aoc_senza_comuni": []
   },
   "sud-ovest-media-garonna": {
+   "m": [
+    347.156037,
+    0,
+    0,
+    -482.925039,
+    21.553373,
+    21580.361481
+   ],
    "comuni": 117,
    "candidati": 119,
    "scarto_citta": 0.52,
@@ -211,6 +451,14 @@
    "aoc_senza_comuni": []
   },
   "sud-ovest-massiccio-centrale": {
+   "m": [
+    240.388896,
+    0,
+    0,
+    -335.967301,
+    -215.146168,
+    15242.477422
+   ],
    "comuni": 205,
    "candidati": 219,
    "scarto_citta": 0.69,
@@ -218,6 +466,14 @@
    "aoc_senza_comuni": []
   },
   "sud-ovest-pirenei": {
+   "m": [
+    248.822907,
+    0,
+    0,
+    -343.123384,
+    363.160759,
+    15183.472882
+   ],
    "comuni": 300,
    "candidati": 417,
    "scarto_citta": 0.23,
@@ -225,6 +481,14 @@
    "aoc_senza_comuni": []
   },
   "alsazia": {
+   "m": [
+    401.057255,
+    0,
+    0,
+    -604.061778,
+    -2734.964168,
+    29653.946806
+   ],
    "comuni": 119,
    "candidati": 129,
    "scarto_citta": 0.29,
@@ -232,6 +496,14 @@
    "aoc_senza_comuni": []
   },
   "lorena": {
+   "m": [
+    672.993407,
+    0,
+    0,
+    -1022.356935,
+    -3859.397048,
+    50598.77082
+   ],
    "comuni": 26,
    "candidati": 27,
    "scarto_citta": 0.25,
@@ -239,6 +511,14 @@
    "aoc_senza_comuni": []
   },
   "champagne": {
+   "m": [
+    159.861766,
+    0,
+    0,
+    -242.961929,
+    -373.792722,
+    12173.189586
+   ],
    "comuni": 300,
    "candidati": 635,
    "scarto_citta": 1.34,
@@ -246,6 +526,14 @@
    "aoc_senza_comuni": []
   },
   "beaujolais": {
+   "m": [
+    1243.621049,
+    0,
+    0,
+    -1789.524048,
+    -5467.389539,
+    82864.055793
+   ],
    "comuni": 139,
    "candidati": 145,
    "scarto_citta": 0.16,
@@ -253,6 +541,14 @@
    "aoc_senza_comuni": []
   },
   "jura": {
+   "m": [
+    791.693656,
+    0,
+    0,
+    -1156.150597,
+    -4174.790464,
+    54418.272456
+   ],
    "comuni": 99,
    "candidati": 143,
    "scarto_citta": 0.25,
@@ -260,6 +556,14 @@
    "aoc_senza_comuni": []
   },
   "savoia-e-bugey": {
+   "m": [
+    422.415503,
+    0,
+    0,
+    -606.412289,
+    -2216.47927,
+    28157.778768
+   ],
    "comuni": 114,
    "candidati": 123,
    "scarto_citta": 0.25,
@@ -267,6 +571,14 @@
    "aoc_senza_comuni": []
   },
   "provenza": {
+   "m": [
+    225.446759,
+    0,
+    0,
+    -310.037758,
+    -1037.748039,
+    13652.56651
+   ],
    "comuni": 133,
    "candidati": 136,
    "scarto_citta": 0.41,
@@ -274,6 +586,14 @@
    "aoc_senza_comuni": []
   },
   "corsica": {
+   "m": [
+    533.336785,
+    0,
+    0,
+    -719.580935,
+    -4538.496068,
+    30980.522244
+   ],
    "comuni": 157,
    "candidati": 189,
    "scarto_citta": 0.32,
@@ -281,6 +601,14 @@
    "aoc_senza_comuni": []
   },
   "charente": {
+   "m": [
+    265.310812,
+    0,
+    0,
+    -379.831252,
+    426.76463,
+    17610.467627
+   ],
    "comuni": 300,
    "candidati": 764,
    "scarto_citta": 0.2,
@@ -288,6 +616,14 @@
    "aoc_senza_comuni": []
   },
   "alsazia-bas-rhin": {
+   "m": [
+    688.033629,
+    0,
+    0,
+    -1037.861556,
+    -4993.57948,
+    50941.06034
+   ],
    "comuni": 61,
    "candidati": 129,
    "scarto_citta": 0.54,
@@ -295,6 +631,14 @@
    "aoc_senza_comuni": []
   },
   "alsazia-haut-rhin": {
+   "m": [
+    1249.44303,
+    0,
+    0,
+    -1868.762336,
+    -8782.920823,
+    90231.867455
+   ],
    "comuni": 48,
    "candidati": 129,
    "scarto_citta": 0.26,
@@ -302,6 +646,14 @@
    "aoc_senza_comuni": []
   },
   "champagne-montagne-de-reims": {
+   "m": [
+    763.778353,
+    0,
+    0,
+    -1167.62564,
+    -2770.063819,
+    57715.308714
+   ],
    "comuni": 142,
    "candidati": 635,
    "scarto_citta": 0.12,
@@ -309,6 +661,14 @@
    "aoc_senza_comuni": []
   },
   "champagne-vallee-de-la-marne": {
+   "m": [
+    540.436776,
+    0,
+    0,
+    -824.739928,
+    -1692.223888,
+    40599.220706
+   ],
    "comuni": 141,
    "candidati": 635,
    "scarto_citta": 0.04,
@@ -316,6 +676,14 @@
    "aoc_senza_comuni": []
   },
   "champagne-cote-des-blancs": {
+   "m": [
+    447.666342,
+    0,
+    0,
+    -680.339965,
+    -1581.84664,
+    33382.093847
+   ],
    "comuni": 122,
    "candidati": 635,
    "scarto_citta": 0.72,
@@ -323,6 +691,14 @@
    "aoc_senza_comuni": []
   },
   "champagne-cote-des-bar": {
+   "m": [
+    363.805347,
+    0,
+    0,
+    -545.94882,
+    -1260.98174,
+    26560.573132
+   ],
    "comuni": 63,
    "candidati": 635,
    "scarto_citta": 0.05,
