@@ -217,10 +217,11 @@ const PORTE = [
     txt: "Come si ragiona un abbinamento e, ogni settimana, un piatto con il vino che gli sta meglio, spiegato passo per passo.",
     link: [["/piatti", "Il piatto e il suo vino"], ["/abbinamento", "L'abbinamento"]] },
   { cls: "p-studio", tit: "Studiare il vino", href: "/vigna",
-    txt: "Dieci tappe dalla vigna al calice, il glossario, i numeri da ricordare e le app per allenarsi all'esame.",
-    // le dieci tappe (stesso ordine delle tessere di app.js) si aprono dentro la porta (30/11/2026, Massimo:
-    // un solo link "Le dieci tappe" portava soltanto alla prima)
-    tappe: [["/vigna", "La vigna"], ["/cantina", "La cantina"], ["/bollicine", "Bollicine"], ["/speciali", "Passiti e liquorosi"], ["/degustazione", "Degustazione"], ["/italia", "Italia"], ["/mondo", "Mondo"], ["/abbinamento", "Abbinamento"], ["/responsabile", "Bere responsabile"], ["/quiz", "Quiz"]],
+    txt: "Il percorso tappa per tappa dalla vigna al calice, il glossario, i numeri da ricordare e le app per allenarsi all'esame.",
+    // le tappe del percorso si aprono dentro la porta (30/11/2026, Massimo: un solo link portava soltanto alla prima).
+    // Dall'8/12/2026 nuovo percorso (content/percorso.json del sito, solo le tappe visibili, etichetta "Tappa N"):
+    // quando una tappa nascosta diventa visibile (distillati, birra) va aggiunta anche qui.
+    tappe: [["/vigna", "La vigna"], ["/vitigni", "I vitigni"], ["/cantina", "La cantina"], ["/bollicine", "Gli spumanti"], ["/speciali", "I vini speciali"], ["/degustazione", "La degustazione"], ["/servizio", "Il servizio"], ["/regole", "Le regole del vino"], ["/italia", "L'Italia"], ["/mondo", "Il mondo"], ["/abbinamento", "L'abbinamento"]],
     link: [["/glossario", "Glossario"], ["/numeri", "Numeri da ricordare"], ["/in-vigna", "In vigna questo mese"], ["/quiz-sommelier", "Quiz Sommelier"], ["/cantinapp", "CantinApp"]] }
 ];
 
@@ -232,13 +233,13 @@ const PORTE_TITOLO = {
   "p-vini": "Un vitigno, cento vini",
   "p-cultura": "Chi ha fatto la storia del vino, e chi l&rsquo;ha raccontata",
   "p-tavola": "Il piatto giusto per ogni bicchiere",
-  "p-studio": "Dalla vigna al calice, in dieci tappe"
+  "p-studio": "Dalla vigna al calice, tappa per tappa"
 };
 function htmlPorte() {
   const schede = PORTE.map(function (p, i) {
     const voci = p.link.map(l => '<li><a href="' + l[0] + '">' + esc(l[1]).split("'").join("&rsquo;") + "</a></li>").join("");
     const richiami = p.link.map(l => '<a href="' + l[0] + '">' + esc(l[1]).split("'").join("&rsquo;") + "</a>").join('<span class="psep"> · </span>');
-    const tappe = p.tappe ? '<details class="porta-tappe"><summary>Le dieci tappe</summary><ol>' + p.tappe.map(l => '<li><a href="' + l[0] + '">' + esc(l[1]) + "</a></li>").join("") + "</ol></details>" : "";
+    const tappe = p.tappe ? '<details class="porta-tappe"><summary>Le tappe del percorso</summary><ol>' + p.tappe.map(l => '<li><a href="' + l[0] + '">' + esc(l[1]) + "</a></li>").join("") + "</ol></details>" : "";
     return '<article class="porta"><a class="pimg ' + p.cls + '" href="' + p.href + '" aria-hidden="true" tabindex="-1"></a>' +
       '<span class="pnum" aria-hidden="true">0' + (i + 1) + "</span>" +
       '<p class="pkick">' + esc(p.tit) + "</p>" +
