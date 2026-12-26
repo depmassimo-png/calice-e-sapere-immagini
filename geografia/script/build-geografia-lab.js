@@ -8,7 +8,7 @@
 const fs = require("fs");
 const path = require("path");
 const PUB = "public";
-const COMMIT = "3c30221ccea06602c96f21ef05f339fe4abf267e";
+const COMMIT = "b26340f1fd8faea7b661a75660885959929d4ddc";
 const BASE = "https://raw.githubusercontent.com/depmassimo-png/calice-e-sapere-immagini/" + COMMIT + "/geografia/";
 const DOMINIO = "https://caliceesapere.it";
 const Q = String.fromCharCode(34);
